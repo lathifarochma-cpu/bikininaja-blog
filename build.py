@@ -113,8 +113,8 @@ a{color:var(--bl)}img{max-width:100%;height:auto;border-radius:12px}
 header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 header.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
 header.top img{height:36px;width:auto;border-radius:0;display:block}
-header.top nav{margin-left:auto;display:flex;gap:22px;align-items:center;font-size:15px}
-header.top nav a{color:var(--mut);text-decoration:none;font-weight:500}header.top nav a:hover{color:var(--navy)}header.top nav a.btn{color:#fff}
+header.top nav{margin-left:auto;display:flex;gap:18px;align-items:center;font-size:14.5px}.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}.burger span{display:block;width:20px;height:2px;background:var(--navy);border-radius:2px}
+header.top nav a.cur{color:var(--navy);font-weight:700}header.top nav a{color:var(--mut);text-decoration:none;font-weight:500}header.top nav a:hover{color:var(--navy)}header.top nav a.btn{color:#fff}
 .btn{display:inline-block;background:var(--or);color:#fff!important;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none;font-size:15px}
 .hero{padding:48px 0 12px}.hero h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 10px;color:var(--navy);letter-spacing:-.5px}
 .hero p{margin:0;color:var(--mut);max-width:640px}
@@ -144,7 +144,8 @@ article blockquote{border-left:4px solid var(--or);margin:1.2em 0;padding:.2em 1
 .pager span{background:var(--navy);color:#fff;border-color:var(--navy)}
 footer{background:var(--navy);color:#c9d3f2;margin-top:40px;padding:30px 0;font-size:14.5px}footer a{color:#fff}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
-@media(max-width:640px){header.top nav a.hide{display:none}header.top nav{gap:14px}body{font-size:16.5px}.hero{padding-top:30px}}"""
+@media(max-width:980px){.burger{display:flex}header.top nav{display:none;position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 16px;margin:0;font-size:16px}header.top.open nav{display:flex}header.top nav a{padding:12px 0;border-bottom:1px solid var(--line)}header.top nav a.btn{margin-top:12px;text-align:center;border:0;padding:12px 16px}}
+@media(max-width:640px){body{font-size:16.5px}.hero{padding-top:30px}}"""
 
 def head(title, desc, canon, og_type="website", extra="", img=None):
     img = img or f"{BASE}/aset/og.png"
@@ -157,8 +158,10 @@ def head(title, desc, canon, og_type="website", extra="", img=None):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/aset/blog.css">{extra}</head><body>
-<header class="top"><div class="wrap"><a href="/" aria-label="{BRAND} Blog"><img src="/aset/logo.png" alt="{BRAND}" width="112" height="36"></a>
-<nav><a href="/">Blog</a><a class="hide" href="{MAIN}/#/iklan">Jasa iklan</a><a class="hide" href="{MAIN}/#/faq">FAQ</a><a class="btn" href="{MAIN}/">Pesan sekarang</a></nav></div></header>"""
+<header class="top"><div class="wrap"><a href="{MAIN}/" aria-label="{BRAND}"><img src="/aset/logo.png" alt="{BRAND}" width="112" height="36"></a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+<nav id="mnav" aria-label="Menu utama"><a href="{MAIN}/#layanan">Layanan</a><a href="{MAIN}/#contoh">Contoh</a><a href="{MAIN}/jasa-iklan">Jasa iklan</a><a href="{MAIN}/studi-kasus">Studi kasus</a><a href="{MAIN}/faq">FAQ</a><a href="/" class="cur" aria-current="page">Blog</a><a href="{MAIN}/lacak">Lacak pesanan</a><a class="btn" href="{MAIN}/">Pesan sekarang</a></nav></div></header>
+<script>document.getElementById('burger').addEventListener('click',function(){{var h=document.querySelector('header.top'),o=h.classList.toggle('open');this.setAttribute('aria-expanded',o)}})</script>"""
 
 def foot():
     y = datetime.now(WIB).year
@@ -204,7 +207,7 @@ def article_page(a, arts):
     rel_html = ""
     if rel: rel_html = '<section class="rel"><h2>Baca juga</h2><div class="grid">' + "".join(card(b, "h3") for b in rel) + "</div></section>"
     upd = f' · diperbarui {tgl_id(a["upd"])}' if a["upd"].date() != a["dt"].date() else ""
-    cta = f"""<aside class="cta"><div><h3>Mau dibikinin langsung?</h3><p>Ceritakan kebutuhanmu, kami kerjakan sampai jalan dan rawat setelahnya. Paket mulai Rp 300.000 untuk UMKM.</p></div><a class="btn" href="{MAIN}/">Lihat paket</a></aside>"""
+    cta = f"""<aside class="cta"><div><h3>Mau dibikinin langsung?</h3><p>Ceritakan kebutuhanmu, kami kerjakan sampai jalan dan rawat setelahnya. Chat dulu, harga disesuaikan kebutuhanmu.</p></div><a class="btn" href="{MAIN}/">Pesan sekarang</a></aside>"""
     body = f"""{head(page_title(m['judul']), m['ringkas'], canon, 'article', extra)}
 <article><p class="crumb"><a href="/">Blog</a> › <a href="/kategori/{slugify(m['kategori'])}/">{esc(m['kategori'])}</a></p>
 <h1>{esc(m['judul'])}</h1><div class="meta"><span>{tgl_id(a['dt'])}{upd}</span><span>{max(1, round(a['n']/200))} menit baca</span><span>Oleh {BRAND}</span></div>
