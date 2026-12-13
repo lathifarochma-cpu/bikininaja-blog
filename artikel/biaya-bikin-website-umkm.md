@@ -6,7 +6,7 @@ tanggal: 2026-12-14 08:00
 kategori: Website
 tag: website umkm, biaya website, domain, hosting
 kata_kunci: biaya bikin website umkm
-status: terbit
+status: draf
 ---
 
 Biaya bikin website UMKM ternyata bisa dimulai dari kurang dari Rp50 ribu per tahun, kalau kamu mengerjakannya sendiri dan memakai domain Indonesia yang murah ditambah hosting gratis. Angka itu hanya cukup untuk kerangka dasarnya: nama alamat dan tempat website tayang. Kalau kamu ingin dibikinkan supaya rapi, cepat di HP, dan bisa dilacak untuk iklan, biayanya berbeda. Artikel ini menjelaskan keduanya, jadi kamu bisa memilih sesuai kondisi usahamu.
@@ -57,7 +57,7 @@ Mengerjakan sendiri cocok kalau kamu punya waktu dan mau belajar. Dibikinkan leb
 - Kamu butuh fitur seperti form pesanan, lacak status, atau dashboard.
 - Kamu tidak mau mengurus domain, hosting, dan perbaikan sendiri.
 
-Sebagai gambaran, di BikininAja harga paket website per Desember 2026 adalah: UMKM Rp300.000, Kecil Rp500.000, Sedang Rp2.450.000, dan Besar mulai Rp5.250.000. Itu harga promo awal dan sudah termasuk pembuatan, pemasangan, serta perawatan: 3 bulan untuk paket Kecil sampai Besar, dan 1 bulan untuk paket UMKM. Domain dan layanan pihak ketiga dibayar sendiri oleh pemilik usaha dan dipasang atas namamu.
+Kalau kamu memilih dibikinkan, di BikininAja biaya disesuaikan dengan kebutuhan dan dibahas lewat chat, jadi kamu tidak perlu menebak dari tabel harga. Untuk memulai cukup DP Rp20.000 sebagai tanda jadi, yang nanti dipotong dari harga akhir. Biaya sudah termasuk pembuatan, pemasangan, dan perawatan awal: 3 bulan untuk paket Kecil sampai Besar, dan 1 bulan untuk paket UMKM. Domain dan layanan pihak ketiga dibayar sendiri oleh pemilik usaha dan dipasang atas namamu.
 
 ## Kesalahan yang sering terjadi
 
