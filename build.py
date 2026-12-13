@@ -158,7 +158,7 @@ def head(title, desc, canon, og_type="website", extra="", img=None):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/aset/blog.css">{extra}</head><body>
-<header class="top"><div class="wrap"><a href="{MAIN}/" aria-label="{BRAND}"><img src="/aset/logo.png" alt="{BRAND}" width="112" height="36"></a>
+<header class="top"><div class="wrap"><a href="{MAIN}/" aria-label="{BRAND}"><img src="/aset/logo-header.png" alt="{BRAND}" width="182" height="36"></a>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 <nav id="mnav" aria-label="Menu utama"><a href="{MAIN}/#layanan">Layanan</a><a href="{MAIN}/#contoh">Contoh</a><a href="{MAIN}/jasa-iklan">Jasa iklan</a><a href="{MAIN}/studi-kasus">Studi kasus</a><a href="{MAIN}/faq">FAQ</a><a href="/" class="cur" aria-current="page">Blog</a><a href="{MAIN}/lacak">Lacak pesanan</a><a class="btn" href="{MAIN}/">Pesan sekarang</a></nav></div></header>
 <script>document.getElementById('burger').addEventListener('click',function(){{var h=document.querySelector('header.top'),o=h.classList.toggle('open');this.setAttribute('aria-expanded',o)}})</script>"""
