@@ -7,7 +7,7 @@ kategori: Iklan
 tag: meta ads, whatsapp, iklan facebook, iklan instagram, click to whatsapp
 kata_kunci: iklan klik ke whatsapp
 penulis: BikininAja
-status: terbit
+status: draf
 ---
 
 Iklan klik ke WhatsApp adalah iklan Facebook atau Instagram yang langsung membuka chat WhatsApp dengan bisnis Anda saat diklik. Cara pasangnya lewat Meta Ads Manager: buat kampanye, pilih aplikasi perpesanan sebagai lokasi konversi, pilih WhatsApp, atur anggaran dan audiens, lalu buat iklannya. Jenis iklan ini cocok untuk usaha yang menutup penjualan lewat percakapan, seperti jasa, produk custom, atau barang dengan banyak pilihan. Bagian yang sering terlupa justru setelah iklan jalan: siapa yang membalas chat, seberapa cepat, dan apa yang dikatakan.
