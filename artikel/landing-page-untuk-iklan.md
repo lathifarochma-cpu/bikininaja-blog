@@ -7,7 +7,7 @@ kategori: Website
 tag: landing page, google ads, meta ads, kecepatan website, konversi
 kata_kunci: landing page untuk iklan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Landing page untuk iklan adalah halaman yang dibuka orang setelah mengklik iklan Anda. Halaman yang baik punya tiga sifat: isinya sama dengan janji di iklan, cepat dibuka di HP, dan langkah berikutnya jelas, biasanya lewat satu tombol utama. Kalau salah satunya hilang, anggaran iklan bisa habis untuk klik yang tidak berlanjut menjadi chat, pendaftaran, atau pesanan. Artikel ini membahas 7 hal yang perlu ada di landing page sebelum iklan dinyalakan, lengkap dengan cara memeriksanya sendiri.

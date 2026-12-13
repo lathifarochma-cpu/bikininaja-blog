@@ -6,7 +6,7 @@ tanggal: 2026-12-14 08:00
 kategori: Website
 tag: website umkm, biaya website, domain, hosting
 kata_kunci: biaya bikin website umkm
-status: draf
+status: terbit
 ---
 
 Biaya bikin website UMKM ternyata bisa dimulai dari kurang dari Rp50 ribu per tahun, kalau kamu mengerjakannya sendiri dan memakai domain Indonesia yang murah ditambah hosting gratis. Angka itu hanya cukup untuk kerangka dasarnya: nama alamat dan tempat website tayang. Kalau kamu ingin dibikinkan supaya rapi, cepat di HP, dan bisa dilacak untuk iklan, biayanya berbeda. Artikel ini menjelaskan keduanya, jadi kamu bisa memilih sesuai kondisi usahamu.
