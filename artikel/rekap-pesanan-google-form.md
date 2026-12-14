@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: google form, google sheets, otomatisasi, pencatatan pesanan, umkm
 kata_kunci: rekap pesanan google form
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Rekap pesanan Google Form bisa berjalan otomatis: pelanggan mengisi formulir pesanan, jawabannya langsung masuk ke satu Google Sheets, dan kamu mendapat email setiap ada pesanan baru. Semua fitur itu sudah tersedia di Google Forms dan Google Sheets tanpa aplikasi tambahan. Cocok untuk usaha yang pesanannya masih dicatat manual dari chat, misalnya katering, kue pesanan, sablon, atau jasa servis.

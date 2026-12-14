@@ -7,7 +7,7 @@ kategori: Website
 tag: seo, google search console, sitemap, website umkm
 kata_kunci: cara agar website muncul di google
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cara agar website muncul di Google pada dasarnya ada empat: pastikan Google bisa membaca halamanmu, daftarkan website ke Google Search Console, kirim sitemap, lalu pantau laporannya. Kabar baiknya, menurut panduan resmi Google, Google mencari website baru secara otomatis dan kamu biasanya tidak perlu melakukan apa pun selain menayangkannya di internet. Kabar kurang enaknya, Google juga menyebut butuh waktu beberapa minggu untuk menyadari website baru, dan tidak ada jaminan semua halaman masuk. Jadi tugasmu adalah memperbesar peluang dan memperbaiki penghalangnya.

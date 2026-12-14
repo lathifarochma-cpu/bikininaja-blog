@@ -7,7 +7,7 @@ kategori: Iklan
 tag: meta ads, meta pixel, iklan facebook, iklan instagram, pelacakan konversi
 kata_kunci: cara pasang meta pixel
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cara pasang Meta Pixel ada tiga langkah inti: ambil kode dasar Pixel di Events Manager, tempel kode itu di bagian `<head>` setiap halaman website, lalu pastikan event `PageView` muncul di Events Manager. Setelah itu, tambahkan event untuk tindakan yang penting bagi usahamu, misalnya klik tombol WhatsApp atau isi formulir. Tanpa Pixel, iklan Facebook dan Instagram yang mengarah ke website hanya bisa melaporkan klik, tidak bisa melaporkan apa yang terjadi setelah orang tiba di halamanmu.

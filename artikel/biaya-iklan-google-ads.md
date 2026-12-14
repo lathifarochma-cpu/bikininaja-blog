@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, anggaran iklan, biaya per klik, iklan google, umkm
 kata_kunci: biaya iklan google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Biaya iklan Google Ads tidak punya tarif tetap: kamu sendiri yang menentukan anggarannya lewat anggaran harian rata-rata per kampanye, dan kamu umumnya membayar saat iklan diklik. Yang perlu dipahami adalah aturan mainnya. Menurut Google, pengeluaran per hari bisa naik sampai dua kali anggaran harian, tapi tagihan sebulan untuk kebanyakan kampanye tidak melebihi 30,4 kali anggaran harian. Dengan memahami dua batas ini, kamu bisa menghitung pengeluaran maksimal sebelum iklan mulai jalan.

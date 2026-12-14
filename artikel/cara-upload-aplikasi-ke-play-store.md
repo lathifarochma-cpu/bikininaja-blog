@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: play store, google play console, aplikasi android, uji tertutup, umkm
 kata_kunci: cara upload aplikasi ke play store
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cara upload aplikasi ke Play Store dengan akun pribadi terdiri dari empat tahap besar: daftar akun Google Play Console dan membayar biaya pendaftaran sekali, menyelesaikan verifikasi, menjalankan uji tertutup dengan minimal 12 penguji selama 14 hari berturut-turut, lalu mengajukan akses rilis produksi. Tahap uji tertutup inilah yang paling sering membuat pemilik usaha kaget, karena aplikasi tidak bisa langsung tayang untuk umum begitu file diunggah.
