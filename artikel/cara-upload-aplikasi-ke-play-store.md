@@ -1,6 +1,6 @@
 ---
 judul: Cara Upload Aplikasi ke Play Store: Panduan Akun Pribadi
-ringkas: Cara upload aplikasi ke Play Store pakai akun pribadi: daftar Play Console, verifikasi identitas, uji tertutup 12 penguji selama 14 hari, lalu ajukan rilis.
+ringkas: Cara upload aplikasi ke Play Store pakai akun pribadi: daftar Play Console, verifikasi, uji tertutup 12 penguji selama 14 hari, lalu ajukan rilis.
 slug: cara-upload-aplikasi-ke-play-store
 tanggal: 2026-12-15 15:00
 kategori: Aplikasi
