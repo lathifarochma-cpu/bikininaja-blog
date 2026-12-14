@@ -2,12 +2,12 @@
 judul: Pesan Otomatis WhatsApp Business: Cara Setel untuk UMKM
 ringkas: Pesan otomatis WhatsApp Business bisa disetel tanpa aplikasi tambahan: sambutan, di luar jam kerja, dan balasan cepat. Ini langkah dan contohnya.
 slug: pesan-otomatis-whatsapp-business
-tanggal: 2026-12-14 17:00
+tanggal: 2026-12-14 13:10
 kategori: Otomatisasi
 tag: whatsapp business, otomatisasi, balasan cepat, layanan pelanggan
 kata_kunci: pesan otomatis whatsapp business
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Pesan otomatis WhatsApp Business bisa disetel langsung di aplikasi WhatsApp Business lewat menu Alat Bisnis (Tools), tanpa aplikasi tambahan. Ada tiga fitur utama: pesan sambutan untuk pelanggan yang baru menghubungi, pesan di luar jam kerja (away message) yang membalas saat Anda tutup atau sibuk, dan balasan cepat yang dipanggil dengan mengetik "/" di chat. Ketiganya membantu pelanggan mendapat respons pertama tanpa menunggu, sementara Anda tetap membalas sendiri untuk pertanyaan yang butuh jawaban personal.
