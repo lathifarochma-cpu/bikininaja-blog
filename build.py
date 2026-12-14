@@ -107,7 +107,7 @@ def load():
     return arts, skipped
 
 # ---------- render ----------
-CSS = """:root{--navy:#0F1B3D;--or:#FF8A2B;--bl:#2F6BFF;--bg:#FAF6F0;--card:#fff;--tx:#1b2440;--mut:#5b6580;--line:#e6e0d6}
+CSS = """:root{--navy:#0F1B3D;--or:#FF8A2B;--bl:#1B2F6E;--serif:'Cormorant Garamond','Iowan Old Style',Georgia,serif;--bg:#FAF6F0;--card:#fff;--tx:#1b2440;--mut:#5b6580;--line:#e6e0d6}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font:17px/1.75 'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--tx);background:var(--bg);-webkit-font-smoothing:antialiased}
 a{color:var(--bl)}img{max-width:100%;height:auto;border-radius:12px}
@@ -118,8 +118,15 @@ header.top img{height:36px;width:auto;border-radius:0;display:block}
 header.top nav{margin-left:auto;display:flex;gap:18px;align-items:center;font-size:14.5px}.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}.burger span{display:block;width:20px;height:2px;background:var(--navy);border-radius:2px}
 header.top nav a.cur{color:var(--navy);font-weight:700}header.top nav a{color:var(--mut);text-decoration:none;font-weight:500}header.top nav a:hover{color:var(--navy)}header.top nav a.btn{color:#fff}
 .btn{display:inline-block;background:var(--or);color:#fff!important;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none;font-size:15px}
-.hero{padding:48px 0 12px}.hero h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 10px;color:var(--navy);letter-spacing:-.5px}
-.hero p{margin:0;color:var(--mut);max-width:640px}
+.hero{margin-top:16px;padding:56px 48px;border-radius:28px;background:linear-gradient(135deg,#fff8f0 0%,#fdece1 58%,#f7e6ea 100%)}.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(38px,5.4vw,62px);line-height:1.02;margin:0 0 12px;color:var(--navy);letter-spacing:-.3px}
+.hero p{margin:0;color:var(--mut);max-width:560px;font-size:17px}
+h1,h2,.card h2,.cta h3{font-family:var(--serif);font-weight:700;font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}
+.card{border-radius:20px}.card h2,.card h3{font-size:25px;line-height:1.15}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(27,47,110,.1)}
+.btn{border-radius:12px;box-shadow:0 8px 20px rgba(255,138,43,.25)}
+article h1{font-size:clamp(34px,5vw,50px);line-height:1.06}article h2{font-size:32px;line-height:1.12}
+.cta{background:linear-gradient(120deg,#0F1B3D,#1B2A5C);border-radius:22px}.cta h3{font-size:26px}
+.rel h2{font-size:30px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding:24px 0 8px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;transition:.15s}
 .card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(15,27,61,.08)}
@@ -147,7 +154,7 @@ article blockquote{border-left:4px solid var(--or);margin:1.2em 0;padding:.2em 1
 footer{background:var(--navy);color:#c9d3f2;margin-top:40px;padding:30px 0;font-size:14.5px}footer a{color:#fff}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:980px){.burger{display:flex}header.top nav{display:none;position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 16px;margin:0;font-size:16px}header.top.open nav{display:flex}header.top nav a{padding:12px 0;border-bottom:1px solid var(--line)}header.top nav a.btn{margin-top:12px;text-align:center;border:0;padding:12px 16px}}
-@media(max-width:640px){body{font-size:16.5px}.hero{padding-top:30px}}"""
+@media(max-width:640px){body{font-size:16.5px}.hero{padding:34px 22px;border-radius:22px}.hero h1{font-size:40px}}"""
 
 def head(title, desc, canon, og_type="website", extra="", img=None):
     img = img or f"{BASE}/aset/og.png"
@@ -158,7 +165,7 @@ def head(title, desc, canon, og_type="website", extra="", img=None):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{img}">
 <link rel="icon" type="image/png" href="/aset/favicon.png"><link rel="alternate" type="application/rss+xml" title="{BRAND} Blog" href="{BASE}/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/aset/blog.css">{extra}</head><body>
 <header class="top"><div class="wrap"><a href="{MAIN}/" aria-label="{BRAND}"><img src="/aset/logo-header.png" alt="{BRAND}" width="182" height="36"></a>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
