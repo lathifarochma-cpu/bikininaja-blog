@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: looker studio, data studio, laporan marketing, google ads, dashboard
 kata_kunci: dashboard laporan marketing
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Dashboard laporan marketing di Looker Studio adalah laporan yang mengambil data langsung dari sumbernya, misalnya Google Ads, lalu memperbaruinya sendiri dan bisa dikirim otomatis sebagai PDF ke email direksi sesuai jadwal. Dengan begitu, tim tidak perlu lagi menyalin angka dari beberapa platform ke spreadsheet setiap minggu. Caranya: sambungkan sumber data, susun halaman laporan sesuai pertanyaan manajemen, lalu atur jadwal pengiriman.

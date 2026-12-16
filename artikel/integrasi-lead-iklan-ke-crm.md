@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: integrasi crm, lead form, google ads, meta lead ads, webhook
 kata_kunci: integrasi lead iklan ke crm
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Integrasi lead iklan ke CRM adalah penyambungan formulir prospek di iklan, seperti formulir prospek Google Ads dan Meta Lead Ads, ke sistem yang dipakai tim penjualan, sehingga setiap prospek masuk otomatis dalam hitungan menit tanpa diunduh manual. Pilihannya ada tiga: integrasi partner yang sudah tersedia, webhook yang dibangun tim pengembang, atau penghubung pihak ketiga. Unduhan manual masih bisa dipakai, tetapi ada batas waktunya dan mudah terlupa.

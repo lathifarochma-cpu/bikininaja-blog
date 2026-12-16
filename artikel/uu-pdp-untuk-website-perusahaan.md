@@ -7,7 +7,7 @@ kategori: Website
 tag: uu pdp, pelindungan data pribadi, kebijakan privasi, website perusahaan, formulir
 kata_kunci: uu pdp untuk website perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 UU PDP untuk website perusahaan berarti setiap data pribadi yang dikumpulkan lewat website, seperti nama, nomor telepon, dan email dari formulir permintaan penawaran, harus diproses dengan dasar hukum yang jelas, dijelaskan tujuannya kepada pemilik data, dijaga keamanannya, dan bisa diakses atau dihapus atas permintaan pemiliknya. Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi disahkan dan diundangkan pada 17 Oktober 2022, dengan masa penyesuaian paling lama dua tahun sejak diundangkan.

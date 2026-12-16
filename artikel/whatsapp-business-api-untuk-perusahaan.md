@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: whatsapp business api, whatsapp business platform, cloud api, crm, layanan pelanggan
 kata_kunci: whatsapp business api untuk perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 WhatsApp Business API untuk perusahaan, yang resminya bernama WhatsApp Business Platform, adalah cara memakai WhatsApp lewat sistem, bukan lewat aplikasi di satu ponsel. Dengan API, banyak agen bisa membalas dari satu nomor, percakapan bisa masuk ke CRM, dan pesan seperti konfirmasi pesanan atau pengingat bisa dikirim otomatis. Biayanya dihitung per pesan yang terkirim, dengan tarif berbeda menurut kategori pesan dan kode negara penerima.

@@ -7,7 +7,7 @@ kategori: Iklan
 tag: linkedin ads, iklan b2b, pengambil keputusan, targeting, anggaran iklan
 kata_kunci: linkedin ads untuk perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 LinkedIn Ads untuk perusahaan cocok kalau pembeli Anda bisa digambarkan lewat jabatan, fungsi kerja, industri, dan ukuran perusahaan, misalnya manajer pengadaan di pabrik atau direktur operasional di perusahaan logistik. Kekuatannya ada di penargetan berbasis data profesional, bukan di biaya murah. Anggaran harian minimal untuk memulai adalah 10 dolar AS menurut LinkedIn, dan audiens yang disarankan untuk iklan konten di atas 50.000 orang.

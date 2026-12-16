@@ -7,7 +7,7 @@ kategori: Iklan
 tag: customer match, google ads, data pihak pertama, retargeting, b2b
 kata_kunci: customer match google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Customer Match Google Ads adalah fitur untuk mengunggah daftar data pelanggan yang Anda kumpulkan sendiri, misalnya email dari CRM, lalu memakainya untuk menampilkan iklan kepada pelanggan yang cocok saat mereka masuk ke akun Google, atau justru mengecualikan mereka dari kampanye. Semua pengiklan yang patuh kebijakan bisa memakainya untuk pengamatan (observation) dan pengecualian. Untuk penargetan dan penyesuaian tawaran manual, Google mensyaratkan riwayat akun 90 hari dan total belanja seumur akun lebih dari 50.000 dolar AS.

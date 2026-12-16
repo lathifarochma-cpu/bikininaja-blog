@@ -7,7 +7,7 @@ kategori: Website
 tag: website multi bahasa, hreflang, ekspor, seo internasional, website perusahaan
 kata_kunci: website multi bahasa perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Website multi bahasa perusahaan sebaiknya memakai satu URL terpisah untuk setiap versi bahasa, menandai hubungan antarversi dengan anotasi `hreflang`, menyediakan tautan pindah bahasa yang terlihat di setiap halaman, dan tidak mengalihkan pengunjung secara otomatis berdasarkan perkiraan bahasa atau lokasi. Dengan begitu, pembeli dari luar negeri dan mesin pencari bisa menemukan versi yang tepat.

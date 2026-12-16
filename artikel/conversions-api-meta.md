@@ -7,7 +7,7 @@ kategori: Iklan
 tag: conversions api, meta pixel, meta ads, deduplikasi, pelacakan server
 kata_kunci: conversions api meta
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Conversions API Meta adalah cara mengirim event, misalnya pengisian formulir atau pembelian, langsung dari server atau sistem Anda ke Meta, bukan hanya dari browser pengunjung lewat Meta Pixel. Meta merekomendasikan memakai keduanya bersamaan, yang disebut penyiapan redundan, agar event yang hilang di browser tetap tercatat. Kuncinya ada pada deduplikasi: event yang sama dari Pixel dan dari server harus memakai nama event dan ID event yang sama supaya tidak dihitung dua kali.

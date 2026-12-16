@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, konversi offline, enhanced conversions for leads, crm, b2b
 kata_kunci: konversi offline google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Konversi offline Google Ads adalah cara memberi tahu Google Ads penjualan mana yang benar-benar terjadi dari iklan, walaupun transaksinya selesai di luar website, misalnya lewat telepon, rapat, kunjungan lokasi, atau penandatanganan kontrak. Caranya, setiap prospek dari iklan disimpan bersama penanda kliknya di CRM, lalu ketika prospek itu menjadi penjualan, datanya dikirim kembali ke Google Ads. Hasilnya, laporan dan strategi tawaran otomatis bisa belajar dari penjualan, bukan hanya dari jumlah formulir.

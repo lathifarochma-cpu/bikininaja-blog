@@ -7,7 +7,7 @@ kategori: Website
 tag: company profile, website perusahaan, b2b, seo, data terstruktur
 kata_kunci: website company profile perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Website company profile perusahaan adalah halaman resmi yang dipakai calon klien, tim pengadaan, dan calon mitra untuk memeriksa siapa Anda sebelum mengirim pertanyaan atau undangan penawaran. Isi yang wajib ada: identitas legal yang jelas, layanan atau produk dengan bukti kemampuan, portofolio dan sertifikasi, cara menghubungi tim yang tepat, serta struktur halaman yang mudah dibaca mesin pencari. Website seperti ini bukan brosur yang dipindah ke internet, melainkan alat verifikasi.
