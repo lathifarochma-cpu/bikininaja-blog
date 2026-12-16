@@ -78,7 +78,7 @@ Setelah syarat uji tertutup terpenuhi, kamu bisa mengajukan akses produksi dari 
 
 Google menyebut peninjauan biasanya selesai dalam tujuh hari atau kurang, tapi kadang bisa lebih lama. Peninjau tidak membantu memperbaiki aplikasi, jadi pastikan aplikasi sudah berjalan baik dan mematuhi kebijakan sebelum mengajukan.
 
-## Ringkasan waktu yang perlu disiapkan
+## Ringkasan waktu cara upload aplikasi ke Play Store
 
 Kalau dijumlahkan, jalur akun pribadi baru butuh waktu untuk pendaftaran dan verifikasi, minimal 14 hari uji tertutup, ditambah waktu peninjauan akses produksi. Jadi jangan menjanjikan tanggal peluncuran ke pelanggan atau tim sebelum uji tertutup benar-benar berjalan. Rencanakan peluncuran setidaknya beberapa minggu dari hari kamu mendaftar akun.
 

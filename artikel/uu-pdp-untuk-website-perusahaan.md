@@ -60,7 +60,7 @@ Pengendali dan prosesor wajib menunjuk pejabat atau petugas pelindungan data dal
 
 Sanksi administratif mencakup peringatan tertulis, penghentian sementara pemrosesan, penghapusan atau pemusnahan data, dan denda administratif paling tinggi 2 persen dari pendapatan atau penerimaan tahunan terhadap variabel pelanggaran.
 
-## Daftar periksa website untuk dibahas bersama tim legal
+## Daftar periksa UU PDP untuk website perusahaan, untuk dibahas bersama tim legal
 
 1. **Inventaris formulir dan alat pelacak.** Catat semua formulir, tombol chat, piksel iklan, dan alat analitik yang terpasang.
 2. **Kumpulkan data seperlunya.** Hapus kolom yang tidak dipakai tim penjualan. Semakin sedikit data, semakin kecil risikonya.

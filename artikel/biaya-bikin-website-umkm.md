@@ -13,7 +13,7 @@ Biaya bikin website UMKM ternyata bisa dimulai dari kurang dari Rp50 ribu per ta
 
 Rincian di bawah memakai harga yang tampil di situs penyedia domain saat artikel ini ditulis, Desember 2026. Harga promo bisa berubah dan sering naik di tahun kedua, jadi cek ulang sebelum membeli.
 
-## Komponen biaya website UMKM
+## Komponen biaya bikin website UMKM
 
 Sebuah website punya empat jenis biaya. Tidak semuanya wajib, tetapi semuanya perlu kamu ketahui.
 

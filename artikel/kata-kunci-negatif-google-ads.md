@@ -73,7 +73,7 @@ Kalau kamu punya beberapa kampanye, simpan kata yang sama di satu daftar kata ku
 
 Google Ads juga menyediakan kata kunci negatif tingkat akun. Menurut panduan yang sama, daftar di tingkat akun otomatis berlaku untuk inventaris Search dan Shopping yang memenuhi syarat di jenis kampanye terkait. Cocok untuk kata yang tidak pernah relevan bagi usahamu, misalnya "loker".
 
-## Kesalahan umum saat memakai kata kunci negatif
+## Kesalahan umum saat memakai kata kunci negatif Google Ads
 
 - **Terlalu banyak mengecualikan.** Google sendiri mengingatkan bahwa terlalu banyak kata kunci negatif bisa membuat iklan menjangkau lebih sedikit calon pelanggan. Jangan mengecualikan kata yang mungkin dipakai pembeli.
 - **Bentrok dengan kata kunci sendiri.** Kalau kata kunci negatifmu sama dengan kata kunci yang kamu targetkan, iklan untuk kata kunci itu bisa berhenti tampil.
