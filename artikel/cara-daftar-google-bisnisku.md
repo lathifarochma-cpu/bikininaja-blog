@@ -7,7 +7,7 @@ kategori: Website
 tag: google bisnisku, google business profile, google maps, seo lokal, umkm
 kata_kunci: cara daftar google bisnisku
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cara daftar Google Bisnisku, yang sekarang bernama Profil Bisnis Google (Google Business Profile), adalah membuka halaman pendaftaran Profil Bisnis Google, mengisi nama, kategori, lokasi atau area layanan, dan kontak usaha, lalu menyelesaikan verifikasi. Pendaftarannya gratis. Setelah terverifikasi, kamu bisa mengatur bagaimana informasi usahamu tampil di Google Search dan Google Maps, termasuk jam buka, nomor telepon, dan tautan website.

@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: whatsapp business, katalog whatsapp, keranjang whatsapp, umkm, pesanan online
 kata_kunci: katalog whatsapp business
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Katalog WhatsApp Business adalah etalase produk atau layanan di dalam aplikasi WhatsApp Business. Katalog tampil di profil usahamu, jadi pelanggan bisa melihat daftar produk lengkap dengan foto, harga, dan deskripsi tanpa keluar dari WhatsApp. Kamu cukup menyusunnya sekali, lalu membagikan seluruh katalog atau satu produk tertentu lewat chat, status, atau media sosial. Dengan katalog, admin tidak perlu lagi mengirim foto produk satu per satu setiap ada yang bertanya.

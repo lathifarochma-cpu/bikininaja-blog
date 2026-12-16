@@ -7,7 +7,7 @@ kategori: Website
 tag: kecepatan website, pagespeed insights, core web vitals, website umkm, search console
 kata_kunci: cara cek kecepatan website
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cara cek kecepatan website paling mudah dan gratis adalah memakai PageSpeed Insights dari Google: buka alatnya, tempel alamat halamanmu, lalu baca dua bagian hasilnya, yaitu data pengunjung asli dan hasil uji simulasi. Yang perlu kamu perhatikan pertama bukan skor besar di tengah layar, melainkan tiga ukuran Core Web Vitals: LCP, INP, dan CLS. Kalau ketiganya masuk kategori baik, halamanmu sudah dianggap cukup cepat oleh standar Google.

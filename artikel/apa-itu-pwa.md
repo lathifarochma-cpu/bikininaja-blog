@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: pwa, progressive web app, aplikasi umkm, aplikasi web, play store
 kata_kunci: apa itu pwa
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 PWA (Progressive Web App) adalah aplikasi yang dibuat dengan teknologi web, tapi bisa dipasang di HP atau laptop dan dipakai seperti aplikasi biasa: punya ikon di layar utama, terbuka di jendela sendiri tanpa bilah alamat browser, dan bisa tetap berjalan saat sinyal lemah atau tanpa internet bila dirancang untuk itu. Satu PWA bisa dipakai di Android, iPhone, dan komputer dari satu kode yang sama. Untuk banyak UMKM, PWA adalah cara paling hemat untuk punya aplikasi sendiri sebelum memutuskan masuk Play Store.

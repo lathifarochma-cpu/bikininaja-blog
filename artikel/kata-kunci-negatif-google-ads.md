@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, kata kunci negatif, istilah penelusuran, iklan umkm, anggaran iklan
 kata_kunci: kata kunci negatif google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Kata kunci negatif Google Ads adalah daftar kata yang kamu masukkan supaya iklan tidak tampil saat orang mencari kata tersebut. Fungsinya menjaga anggaran agar tidak habis untuk klik dari orang yang sebenarnya tidak mencari produkmu, misalnya pencari lowongan kerja, tutorial gratis, atau barang yang tidak kamu jual. Cara menemukannya paling mudah lewat laporan istilah penelusuran, dan cara memasangnya perlu memperhatikan jenis pencocokan karena aturannya berbeda dengan kata kunci biasa.
