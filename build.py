@@ -156,6 +156,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:640px){body{font-size:16.5px}.hero{padding:34px 22px;border-radius:22px}.hero h1{font-size:36px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}"""
 
+import hashlib
+CSS_V = hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8]
+
 def head(title, desc, canon, og_type="website", extra="", img=None):
     img = img or f"{BASE}/aset/og.png"
     return f"""<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -166,7 +169,7 @@ def head(title, desc, canon, og_type="website", extra="", img=None):
 <meta name="theme-color" content="#ffffff"><link rel="icon" type="image/png" href="/aset/favicon.png"><link rel="apple-touch-icon" href="/aset/favicon.png"><link rel="alternate" type="application/rss+xml" title="{BRAND} Blog" href="{BASE}/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/aset/blog.css">{extra}</head><body>
+<link rel="stylesheet" href="/aset/blog.css?v={CSS_V}">{extra}</head><body>
 <header class="top"><div class="wrap"><a href="{MAIN}/" aria-label="{BRAND}"><img src="/aset/logo.svg" alt="{BRAND}" width="150" height="36"></a>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 <nav id="mnav" aria-label="Menu utama"><a href="{MAIN}/#layanan">Layanan</a><a href="{MAIN}/#contoh">Contoh</a><a href="{MAIN}/jasa-iklan">Jasa iklan</a><a href="{MAIN}/studi-kasus">Studi kasus</a><a href="{MAIN}/faq">FAQ</a><a href="/" class="cur" aria-current="page">Blog</a><a href="{MAIN}/lacak">Lacak pesanan</a><a class="btn" href="{MAIN}/">Pesan sekarang</a></nav></div></header>
