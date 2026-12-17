@@ -274,6 +274,7 @@ def main():
     urls = [(BASE + "/", max((a["upd"] for a in arts), default=datetime.now(WIB)))] + [(f"{BASE}/{a['slug']}/", a["upd"]) for a in arts] + [(f"{BASE}/kategori/{slugify(c)}/", max(x["upd"] for x in v)) for c, v in cats.items()]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc><lastmod>{d.date().isoformat()}</lastmod></url>" for u, d in urls) + "</urlset>")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    write("6656b9205cbc40359e0ed0bb0abeece8.txt", "6656b9205cbc40359e0ed0bb0abeece8")
     ll = [f"# {BRAND} Blog", "", f"> Blog resmi {BRAND} ({MAIN}): panduan praktis seputar website, landing page, aplikasi, dan iklan digital untuk UMKM dan perusahaan di Indonesia. Penulis: {BRAND} (Surabaya, Jawa Timur).", "", "Fakta singkat:", f"- Situs utama: {MAIN}", "- Kontak: WhatsApp +62 877-8172-5268 (https://wa.me/6287781725268)", f"- Tentang kami: {MAIN}/tentang", f"- Kontak dan lokasi: {MAIN}/kontak", f"- Peta situs: {BASE}/sitemap.xml", f"- RSS: {BASE}/rss.xml", "", "## Artikel"]
     for a in sorted(arts, key=lambda x: x["dt"], reverse=True):
         ll.append(f"- [{a['meta']['judul']}]({BASE}/{a['slug']}/): {a['meta'].get('ringkas') or ''}".rstrip(": ").rstrip())
