@@ -116,4 +116,4 @@ Pilihan yang praktis untuk banyak UMKM adalah keduanya: website utama sebagai pr
 
 Mulailah dari landing page yang sudah ada. Buka dari HP, cocokkan dengan iklan yang sedang berjalan, lalu jalankan daftar cek di atas. Perbaikan kecil seperti mengganti judul atau mengompres foto bisa dikerjakan hari ini.
 
-Kalau Anda butuh bantuan membuat landing page atau mengelola iklannya, lihat layanan di [BikininAja](https://bikininaja.com/) dan [jasa iklan BikininAja](https://bikininaja.com/#/iklan). Pertanyaan yang sering muncul soal proses kerja ada di [halaman FAQ BikininAja](https://bikininaja.com/#/faq).
+Kalau Anda butuh bantuan membuat landing page atau mengelola iklannya, lihat layanan di [BikininAja](https://bikininaja.com/) dan [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan). Pertanyaan yang sering muncul soal proses kerja ada di [halaman FAQ BikininAja](https://bikininaja.com/faq).

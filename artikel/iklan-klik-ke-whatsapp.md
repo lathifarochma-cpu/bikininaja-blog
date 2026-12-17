@@ -90,8 +90,16 @@ Cara sederhana untuk mengisinya:
 
 Dari catatan ini, Anda bisa melihat apakah masalahnya di iklan (chat sedikit) atau di percakapan (chat banyak tetapi jarang menjadi pesanan). Keduanya butuh perbaikan yang berbeda. Hasil setiap usaha berbeda, jadi jadikan catatan Anda sendiri sebagai acuan utama, bukan angka dari usaha lain.
 
+## Pertanyaan yang sering muncul
+
+**Apakah iklan klik ke WhatsApp punya dua jenis biaya?** Ya. Ada anggaran iklan di Meta dan, tergantung ketentuan Meta, biaya pesan WhatsApp. Keduanya perlu dibedakan sejak awal.
+
+**Bagaimana agar chat dari iklan tidak hilang?** Siapkan pesan sambutan dan balasan cepat, lalu balas secepat mungkin karena orang baru saja melihat penawaran Anda.
+
+**Bagaimana mengukur hasilnya?** Ads Manager menunjukkan hasil dan biaya iklan, tetapi belum menjawab berapa chat yang menjadi pesanan. Catat sumber dan hasil tiap chat sendiri.
+
 ## Langkah berikutnya
 
 Kalau Anda baru mau mencoba, mulailah dengan satu produk atau satu layanan yang paling sering ditanyakan, siapkan pesan sambutan dan balasan cepat, lalu jalankan iklan kecil selama seminggu sambil mencatat hasilnya.
 
-Kalau ingin dibantu menyusun dan mengelola iklannya, lihat [jasa iklan BikininAja](https://bikininaja.com/#/iklan). Informasi layanan lain ada di [BikininAja](https://bikininaja.com/), dan jawaban untuk pertanyaan umum ada di [halaman FAQ](https://bikininaja.com/#/faq).
+Kalau ingin dibantu menyusun dan mengelola iklannya, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan). Informasi layanan lain ada di [BikininAja](https://bikininaja.com/), dan jawaban untuk pertanyaan umum ada di [halaman FAQ](https://bikininaja.com/faq).

@@ -1,6 +1,6 @@
 ---
 judul: Katalog WhatsApp Business: Cara Membuat dan Memakainya
-ringkas: Katalog WhatsApp Business memajang produk di profil usahamu. Ini cara menyusunnya, data tiap item, cara berbagi tautan katalog, dan alur pesanan yang rapi.
+ringkas: Katalog WhatsApp Business memajang produk di profil usaha Anda. Ini cara menyusunnya, data tiap item, cara berbagi tautan, dan alur pesanan.
 slug: katalog-whatsapp-business
 tanggal: 2026-12-16 17:00
 kategori: Otomatisasi
@@ -10,7 +10,7 @@ penulis: BikininAja
 status: terbit
 ---
 
-Katalog WhatsApp Business adalah etalase produk atau layanan di dalam aplikasi WhatsApp Business. Katalog tampil di profil usahamu, jadi pelanggan bisa melihat daftar produk lengkap dengan foto, harga, dan deskripsi tanpa keluar dari WhatsApp. Kamu cukup menyusunnya sekali, lalu membagikan seluruh katalog atau satu produk tertentu lewat chat, status, atau media sosial. Dengan katalog, admin tidak perlu lagi mengirim foto produk satu per satu setiap ada yang bertanya.
+Katalog WhatsApp Business adalah etalase produk atau layanan di dalam aplikasi WhatsApp Business. Katalog tampil di profil usaha Anda, jadi pelanggan bisa melihat daftar produk lengkap dengan foto, harga, dan deskripsi tanpa keluar dari WhatsApp. Anda cukup menyusunnya sekali, lalu membagikan seluruh katalog atau satu produk tertentu lewat chat, status, atau media sosial. Dengan katalog, admin tidak perlu lagi mengirim foto produk satu per satu setiap ada yang bertanya.
 
 Artikel ini membahas isi katalog, cara menyusunnya, cara membagikannya, dan cara memadukannya dengan fitur WhatsApp Business lain agar pesanan lebih rapi.
 
@@ -34,7 +34,7 @@ Menurut [halaman bantuan WhatsApp tentang katalog](https://faq.whatsapp.com/4059
 | Tautan website | Tidak wajib | Halaman produk atau halaman pemesanan |
 | Kode produk | Tidak wajib | Kode internal supaya admin cepat mencocokkan stok |
 
-Halaman yang sama menyebut satu katalog bisa memuat hingga 500 item, dan kolom harga hanya tersedia di negara tertentu. Kalau kolom harga tidak muncul di aplikasimu, tulis kisaran harga di deskripsi atau arahkan ke halaman website.
+Halaman yang sama menyebut satu katalog bisa memuat hingga 500 item, dan kolom harga hanya tersedia di negara tertentu. Kalau kolom harga tidak muncul di aplikasi Anda, tulis kisaran harga di deskripsi atau arahkan ke halaman website.
 
 ## Cara menyusun katalog WhatsApp Business
 
@@ -45,7 +45,7 @@ Menu katalog berada di alat bisnis aplikasi WhatsApp Business. Letak dan nama me
 3. Simpan, lalu ulangi untuk produk lain.
 4. Kelompokkan item yang mirip ke dalam koleksi. [Halaman fitur WhatsApp Business](https://www.whatsappbusiness.com/products/business-app-features/) menyebut item serupa bisa dikelompokkan menjadi koleksi, misalnya "Kue ulang tahun", "Hampers", dan "Kue kering".
 
-Sebelum mulai, pastikan profil bisnismu sudah lengkap. Langkahnya ada di artikel [pesan otomatis WhatsApp Business](/pesan-otomatis-whatsapp-business/), bagian melengkapi profil.
+Sebelum mulai, pastikan profil bisnis Anda sudah lengkap. Langkahnya ada di artikel [pesan otomatis WhatsApp Business](/pesan-otomatis-whatsapp-business/), bagian melengkapi profil.
 
 ### Tips foto dan teks katalog
 
@@ -58,11 +58,11 @@ Sebelum mulai, pastikan profil bisnismu sudah lengkap. Langkahnya ada di artikel
 
 Halaman bantuan WhatsApp menyebut beberapa cara berbagi:
 
-- **Kirim seluruh katalog** ke pelanggan yang sudah terhubung denganmu.
+- **Kirim seluruh katalog** ke pelanggan yang sudah terhubung dengan Anda.
 - **Bagikan tautan katalog** di media sosial dan platform lain supaya orang baru bisa menemukannya.
 - **Bagikan tautan satu item** saat pelanggan menanyakan produk tertentu.
 
-Halaman fitur WhatsApp Business juga menyebut tautan katalog atau item bisa dibagikan ke WhatsApp, Facebook, dan Instagram langsung dari aplikasi. Kamu bisa menaruh tautan katalog di bio Instagram, di status WhatsApp, atau di website. Kalau websitemu sudah punya [tombol WhatsApp di website](/tombol-whatsapp-di-website/), katalog melengkapi alur itu: pengunjung chat, admin mengirim tautan item yang ditanyakan.
+Halaman fitur WhatsApp Business juga menyebut tautan katalog atau item bisa dibagikan ke WhatsApp, Facebook, dan Instagram langsung dari aplikasi. Anda bisa menaruh tautan katalog di bio Instagram, di status WhatsApp, atau di website. Kalau website Anda sudah punya [tombol WhatsApp di website](/tombol-whatsapp-di-website/), katalog melengkapi alur itu: pengunjung chat, admin mengirim tautan item yang ditanyakan.
 
 ## Keranjang: pelanggan memilih, admin tinggal memproses
 
@@ -83,12 +83,20 @@ Label seperti "pesanan baru", "menunggu bayar", dan "dikirim" membantu admin men
 
 Katalog dan keranjang bekerja di dalam satu aplikasi WhatsApp Business. Saat pesanan makin banyak, biasanya muncul kebutuhan baru:
 
-- **Rekap pesanan.** Pesanan dari keranjang masih perlu dicatat. Kalau pencatatannya mulai berantakan, kamu bisa memakai formulir dan sheet seperti di panduan [rekap pesanan Google Form ke Google Sheets](/rekap-pesanan-google-form/).
+- **Rekap pesanan.** Pesanan dari keranjang masih perlu dicatat. Kalau pencatatannya mulai berantakan, Anda bisa memakai formulir dan sheet seperti di panduan [rekap pesanan Google Form ke Google Sheets](/rekap-pesanan-google-form/).
 - **Banyak admin.** Aplikasi WhatsApp Business dirancang untuk usaha kecil. Kalau beberapa admin perlu membalas dari satu nomor dengan pembagian chat, pertimbangkan sistem inbox bersama.
 - **Stok berubah cepat.** Katalog perlu segera diperbarui saat item habis, supaya pelanggan tidak memesan barang yang tidak ada.
+
+## Pertanyaan yang sering muncul
+
+**Berapa produk yang sebaiknya dimasukkan dulu?** Mulailah dari lima sampai sepuluh produk yang paling sering ditanyakan, lalu tambah bertahap.
+
+**Apa fungsi keranjang di katalog?** Pelanggan bisa memilih beberapa item lalu mengirimnya sebagai satu pesan pesanan, sehingga admin tidak perlu bolak-balik menanyakan item yang mana.
+
+**Kapan katalog saja tidak cukup?** Saat pesanan makin banyak dan butuh pencatatan, pembagian tim, atau otomatisasi yang lebih lengkap.
 
 ## Langkah berikutnya
 
 Mulailah dari lima sampai sepuluh produk yang paling sering ditanyakan. Foto dengan rapi, isi nama dan deskripsi yang jelas, lalu bagikan tautan katalog di bio dan status. Setelah seminggu, lihat pertanyaan apa yang masih sering muncul dan tambahkan jawabannya ke deskripsi item.
 
-Kalau kamu ingin alur chat dan pesanan yang lebih rapi, termasuk otomatisasi dan pencatatan pesanan, lihat [layanan BikininAja](https://bikininaja.com/) atau baca dulu [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin alur chat dan pesanan yang lebih rapi, termasuk otomatisasi dan pencatatan pesanan, lihat [layanan BikininAja](https://bikininaja.com/) atau baca dulu [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

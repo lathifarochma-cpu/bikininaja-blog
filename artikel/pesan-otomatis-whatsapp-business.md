@@ -95,7 +95,7 @@ Gabungan label dan balasan cepat sudah cukup untuk banyak usaha kecil: setiap ch
 
 ## Kapan perlu lebih dari aplikasi WhatsApp Business
 
-Aplikasi WhatsApp Business cukup untuk banyak usaha yang dibalas oleh satu atau dua orang. Tanda-tanda Anda mungkin perlu sistem yang lebih besar:
+Aplikasi WhatsApp Business cukup untuk banyak usaha yang dibalas oleh satu atau dua orang. Tanda bahwa Anda mungkin perlu sistem yang lebih besar:
 
 - **Beberapa admin perlu membalas dari satu nomor.** Halaman fitur WhatsApp Business menyebut langganan Meta Verified memungkinkan menautkan hingga 10 perangkat dan agen ke satu akun.
 - **Chat datang dari iklan dalam jumlah banyak** dan perlu dibagi otomatis ke beberapa admin. Kalau Anda sedang menyiapkan iklan seperti ini, baca juga [cara pasang iklan klik ke WhatsApp](https://blog.bikininaja.com/iklan-klik-ke-whatsapp).
@@ -103,8 +103,16 @@ Aplikasi WhatsApp Business cukup untuk banyak usaha yang dibalas oleh satu atau 
 
 Untuk kebutuhan seperti ini, biasanya dipakai WhatsApp Business Platform (API) lewat penyedia layanan atau aplikasi inbox. Perlu diingat, platform ini punya aturan biaya sendiri. Menurut halaman harga resmi WhatsApp Business Platform di situs pengembang Meta (per Desember 2026), sejak 1 Juli 2025 Meta menagih per pesan templat sesuai kategori dan negara, sementara pesan non-templat di dalam jendela 24 jam setelah pelanggan mengirim pesan tidak dikenai biaya. Cek halaman resminya sebelum memutuskan, karena aturan ini bisa berubah.
 
+## Pertanyaan yang sering muncul
+
+**Berapa panjang pesan sambutan yang baik?** Cukup dua sampai tiga kalimat. Pelanggan ingin bertanya, bukan membaca brosur.
+
+**Kenapa away message tidak boleh aktif terus?** Kalau jadwalnya "selalu kirim", pelanggan yang menghubungi di jam kerja juga menerima pesan bahwa Anda sedang tutup. Atur sesuai jam buka.
+
+**Kapan perlu lebih dari aplikasi WhatsApp Business?** Saat pesan dibalas banyak orang atau butuh otomatisasi lebih lengkap, misalnya kotak masuk bersama untuk tim.
+
 ## Langkah berikutnya
 
 Mulailah dari yang paling sederhana hari ini: lengkapi profil bisnis, aktifkan pesan sambutan, atur away message sesuai jam buka, dan simpan lima balasan cepat untuk pertanyaan yang paling sering muncul. Setelah seminggu, baca ulang chat yang masuk dan perbarui balasan yang masih kurang jelas.
 
-Kalau pelanggan datang dari website, pastikan tombol WhatsApp di halaman Anda mudah ditemukan. Panduannya ada di artikel [landing page untuk iklan](https://blog.bikininaja.com/landing-page-untuk-iklan). Kalau Anda butuh otomatisasi yang lebih jauh, seperti menghubungkan chat dengan spreadsheet atau membuat alat kerja sendiri, lihat layanan [BikininAja](https://bikininaja.com/) atau baca [pertanyaan umum di halaman FAQ](https://bikininaja.com/#/faq).
+Kalau pelanggan datang dari website, pastikan tombol WhatsApp di halaman Anda mudah ditemukan. Panduannya ada di artikel [landing page untuk iklan](https://blog.bikininaja.com/landing-page-untuk-iklan). Kalau Anda butuh otomatisasi yang lebih jauh, seperti menghubungkan chat dengan spreadsheet atau membuat alat kerja sendiri, lihat layanan [BikininAja](https://bikininaja.com/) atau baca [pertanyaan umum di halaman FAQ](https://bikininaja.com/faq).

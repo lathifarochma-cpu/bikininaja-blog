@@ -96,8 +96,16 @@ Website multi bahasa perusahaan baru berguna kalau calon pembeli yang menghubung
 
 Versi bahasa yang tampil rapi tetapi dijawab lambat atau dengan bahasa lain justru bisa menurunkan kepercayaan calon pembeli.
 
+## Pertanyaan yang sering muncul
+
+**Apakah semua perusahaan butuh website multi bahasa?** Tidak. Pilih satu bahasa tambahan yang paling dibutuhkan pembeli Anda, dan siapkan tim yang bisa menjawab dalam bahasa itu.
+
+**Apa fungsi hreflang?** Anotasi hreflang memberi tahu Google bahwa beberapa halaman adalah versi bahasa atau wilayah dari konten yang sama, supaya hasil pencarian menampilkan versi yang tepat.
+
+**Bolehkah pengunjung dialihkan otomatis ke bahasa tertentu?** Panduan Google menyarankan menghindarinya, karena bisa mencegah pengguna dan mesin pencari melihat semua versi situs.
+
 ## Langkah berikutnya
 
 Pilih satu bahasa tambahan yang paling dibutuhkan pembeli Anda, lalu mulai dari halaman yang paling sering dikunjungi: beranda, halaman layanan utama, dan halaman kontak. Tambahkan halaman lain secara bertahap setelah tim siap menangani pertanyaan dalam bahasa tersebut.
 
-Kalau Anda ingin dibantu menyiapkan website perusahaan dalam lebih dari satu bahasa, lihat [layanan website dan landing page BikininAja](https://bikininaja.com/layanan/website-landing-page) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu menyiapkan website perusahaan dalam lebih dari satu bahasa, lihat [layanan website dan landing page BikininAja](https://bikininaja.com/layanan/website-landing-page) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

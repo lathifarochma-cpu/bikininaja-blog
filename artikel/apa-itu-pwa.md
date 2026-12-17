@@ -33,7 +33,7 @@ PWA cocok untuk alat kerja sehari-hari yang dipakai tim kecil atau pelanggan set
 - **Pencatatan kas sederhana** untuk pemilik usaha yang ingin mencatat pemasukan dan pengeluaran dari HP.
 - **Aplikasi internal** seperti daftar tugas kurir atau absensi sederhana.
 
-Kalau pesanan masih dicatat lewat formulir, kamu bisa mulai dari yang lebih ringan dulu, seperti [rekap pesanan Google Form ke Google Sheets](/rekap-pesanan-google-form/). Setelah alurnya jelas, barulah alur itu dijadikan aplikasi.
+Kalau pesanan masih dicatat lewat formulir, Anda bisa mulai dari yang lebih ringan dulu, seperti [rekap pesanan Google Form ke Google Sheets](/rekap-pesanan-google-form/). Setelah alurnya jelas, barulah alur itu dijadikan aplikasi.
 
 ## Syarat agar website bisa dipasang sebagai aplikasi
 
@@ -66,7 +66,7 @@ Keduanya bukan pilihan yang saling meniadakan. Berikut perbandingan praktisnya:
 
 Dari pengalaman kami membangun aplikasi kecil, banyak usaha memulai dengan PWA untuk menguji apakah aplikasinya benar-benar dipakai. Setelah terbukti dipakai rutin, barulah mereka mempertimbangkan masuk Play Store. Manifest PWA bahkan bisa menunjuk ke aplikasi Play Store bila nanti versi Android tersedia.
 
-Kalau kamu memang perlu hadir di Play Store, baca panduan [cara upload aplikasi ke Play Store](/cara-upload-aplikasi-ke-play-store/) untuk memahami prosesnya.
+Kalau Anda memang perlu hadir di Play Store, baca panduan [cara upload aplikasi ke Play Store](/cara-upload-aplikasi-ke-play-store/) untuk memahami prosesnya.
 
 ## Hal yang perlu diperhatikan sebelum membuat PWA
 
@@ -77,8 +77,16 @@ Kalau kamu memang perlu hadir di Play Store, baca panduan [cara upload aplikasi 
 - **Siapa yang merawat.** Aplikasi butuh perawatan: memperbaiki bug, menyesuaikan dengan pembaruan browser, dan mencadangkan data. Sepakati dari awal siapa yang mengerjakannya.
 - **Perilaku saat offline.** Putuskan fitur mana yang harus jalan tanpa internet dan mana yang cukup menampilkan pesan "sedang offline".
 
+## Pertanyaan yang sering muncul
+
+**Apakah PWA sama dengan aplikasi di Play Store?** Bukan. PWA adalah website yang bisa dipasang ke layar utama HP dan berjalan seperti aplikasi. Aplikasi Play Store diunggah lewat Play Console. Keduanya tidak saling meniadakan, jadi banyak usaha memulai dari PWA lalu menyusul ke Play Store kalau memang perlu.
+
+**Apakah PWA bisa dipakai tanpa login?** Bisa, tergantung isinya. Untuk alat internal yang berisi data pelanggan atau keuangan, sebaiknya tetap pakai login dan tentukan siapa yang boleh mengakses.
+
+**Di mana data PWA disimpan?** Itu harus ditentukan sejak awal: di HP saja, di Google Sheets, atau di database. Data yang hanya ada di satu HP bisa hilang kalau HP rusak atau diganti.
+
 ## Langkah berikutnya
 
-Tulis satu pekerjaan berulang di usahamu yang paling menyita waktu, misalnya mencatat pesanan atau mengecek stok. Lalu jawab tiga pertanyaan: siapa yang memakai, dari perangkat apa, dan data apa yang perlu disimpan. Jawaban itu cukup untuk menentukan apakah PWA sudah memadai atau perlu aplikasi Play Store.
+Tulis satu pekerjaan berulang di usaha Anda yang paling menyita waktu, misalnya mencatat pesanan atau mengecek stok. Lalu jawab tiga pertanyaan: siapa yang memakai, dari perangkat apa, dan data apa yang perlu disimpan. Jawaban itu cukup untuk menentukan apakah PWA sudah memadai atau perlu aplikasi Play Store.
 
-Kalau kamu ingin dibantu merancang aplikasi sederhana untuk usahamu, lihat [layanan BikininAja](https://bikininaja.com/) atau baca dulu [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu merancang aplikasi sederhana untuk usaha Anda, lihat [layanan BikininAja](https://bikininaja.com/) atau baca dulu [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

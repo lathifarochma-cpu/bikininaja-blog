@@ -85,8 +85,16 @@ Conversions API melibatkan lebih dari satu tim, sehingga pembagian peran sebaikn
 
 Setelah berjalan, tentukan juga siapa yang memantau. Event server bisa berhenti terkirim tanpa terlihat dari sisi iklan, misalnya setelah website diperbarui atau token akses diganti. Pemeriksaan rutin di Events Manager membantu masalah seperti ini ketahuan lebih cepat.
 
+## Pertanyaan yang sering muncul
+
+**Apakah Conversions API menggantikan Pixel?** Tidak. Keduanya dipakai bersama, dan event yang sama harus diberi ID yang sama supaya Meta bisa menghapus duplikat.
+
+**Apa risikonya kalau event tidak dideduplikasi?** Event bisa dihitung dua kali dan laporan terlihat lebih bagus dari kenyataan.
+
+**Siapa yang biasanya mengerjakan Conversions API?** Pekerjaannya melibatkan lebih dari satu tim, misalnya tim iklan, pengembang, dan legal. Bagi perannya sejak awal.
+
 ## Langkah berikutnya
 
 Buka Events Manager dan lihat event apa saja yang sekarang masuk dari Pixel. Pilih satu event yang paling penting untuk bisnis Anda, biasanya `Lead` atau `Purchase`, lalu rencanakan pengirimannya lewat Conversions API dengan ID event yang sama.
 
-Kalau Anda ingin dibantu merapikan pelacakan iklan perusahaan, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu merapikan pelacakan iklan perusahaan, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

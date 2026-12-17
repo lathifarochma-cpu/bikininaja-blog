@@ -93,8 +93,16 @@ Di B2B, klik dan formulir baru langkah awal. Yang penting adalah berapa prospek 
 - **Menilai terlalu cepat.** Kampanye dengan audiens kecil butuh waktu untuk mengumpulkan data.
 - **Tidak menyambungkan hasil ke tim penjualan.** Formulir yang masuk tanpa ditindaklanjuti cepat akan terbuang.
 
+## Pertanyaan yang sering muncul
+
+**Apakah LinkedIn Ads menggantikan Google atau Meta?** Tidak. Masing-masing menjangkau orang pada momen berbeda, dan LinkedIn masuk akal terutama untuk B2B.
+
+**Kriteria penargetan apa yang wajib diisi?** Menurut panduan LinkedIn, hanya lokasi yang wajib. Sisanya dipilih sesuai siapa pembeli Anda.
+
+**Bagaimana mengukur hasil LinkedIn Ads?** Catat sumber setiap prospek di CRM atau spreadsheet, lalu bandingkan per kanal setiap bulan sampai ke prospek yang lolos kualifikasi dan kontrak.
+
 ## Langkah berikutnya
 
 Tulis profil pembeli Anda dalam satu kalimat: jabatan, industri, ukuran perusahaan, dan lokasi. Lalu buka Campaign Manager dan cek perkiraan ukuran audiensnya. Kalau di bawah angka yang disarankan, longgarkan satu kriteria.
 
-Kalau Anda ingin dibantu menyusun strategi iklan lintas kanal, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu menyusun strategi iklan lintas kanal, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

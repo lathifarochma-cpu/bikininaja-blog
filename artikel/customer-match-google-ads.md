@@ -98,8 +98,16 @@ Tentukan juga siapa di perusahaan yang boleh mengunggah daftar, karena file ini 
 - **Daftar tidak diperbarui.** Keanggotaan berakhir setelah 540 hari, dan daftar perlu pembaruan minimal 100 anggota dalam periode itu agar tetap memenuhi syarat.
 - **Materi iklan terlalu personal.** Iklan tidak boleh terkesan mengetahui data pribadi penontonnya.
 
+## Pertanyaan yang sering muncul
+
+**Apakah boleh mengunggah daftar yang dibeli dari pihak lain?** Tidak. Itu bertentangan dengan aturan data pihak pertama. Pakai data pelanggan yang Anda kumpulkan sendiri.
+
+**Apa yang harus disiapkan sebelum memakai Customer Match?** Pastikan kebijakan privasi sudah menjelaskan pembagian data ke penyedia layanan iklan, dan minta tim legal memeriksanya.
+
+**Seberapa sering daftar harus diperbarui?** Rutin. Keanggotaan daftar berakhir setelah 540 hari, dan Google mensyaratkan jumlah anggota minimal agar daftar bisa dipakai.
+
 ## Langkah berikutnya
 
 Mulai dari penggunaan paling aman: unggah daftar pelanggan aktif sebagai pengecualian di kampanye akuisisi. Sebelum itu, minta tim legal memastikan kebijakan privasi sudah mencakup penggunaan data untuk iklan.
 
-Kalau Anda ingin dibantu menyusun strategi Google Ads yang memakai data pelanggan dengan benar, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq). Untuk dasar anggarannya, baca juga [biaya iklan Google Ads](/biaya-iklan-google-ads/).
+Kalau Anda ingin dibantu menyusun strategi Google Ads yang memakai data pelanggan dengan benar, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq). Untuk dasar anggarannya, baca juga [biaya iklan Google Ads](/biaya-iklan-google-ads/).

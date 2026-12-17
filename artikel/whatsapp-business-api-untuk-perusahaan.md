@@ -90,8 +90,16 @@ Sebelum memilih, siapkan:
 - **Percakapan tidak tercatat ke CRM.** Manfaat terbesar API ada pada data, bukan hanya pada kotak masuk bersama.
 - **Tanpa aturan penanganan.** Banyak agen di satu nomor tetap butuh pembagian tugas dan standar waktu respons.
 
+## Pertanyaan yang sering muncul
+
+**Kapan perusahaan perlu pindah ke WhatsApp Business API?** Saat aplikasi WhatsApp Business di ponsel tidak lagi cukup untuk volume, tim pembalas, atau otomatisasi. Tanda-tandanya dibahas di bagian awal artikel.
+
+**Bagaimana biaya pesannya dihitung?** Menurut halaman harga Meta, penagihan dihitung per pesan yang terkirim berdasarkan kategori pesan, bukan per percakapan. Cek halaman harga resmi Meta untuk angka terbaru.
+
+**Apakah API cocok hanya untuk broadcast promosi?** Tidak disarankan. Pesan marketing berbayar, dan kualitas nomor bisa turun kalau banyak penerima merasa terganggu.
+
 ## Langkah berikutnya
 
 Hitung dulu kebutuhan Anda: berapa orang yang membalas WhatsApp, berapa percakapan per hari, dan pesan otomatis apa yang ingin dikirim sistem. Dari situ, tentukan apakah cukup aplikasi WhatsApp Business atau sudah perlu API.
 
-Kalau Anda ingin dibantu merancang alur WhatsApp perusahaan, termasuk kotak masuk tim, lihat [layanan BikininAja](https://bikininaja.com/) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu merancang alur WhatsApp perusahaan, termasuk kotak masuk tim, lihat [layanan BikininAja](https://bikininaja.com/) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

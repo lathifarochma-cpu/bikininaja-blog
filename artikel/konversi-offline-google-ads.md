@@ -75,8 +75,16 @@ Kalau Anda juga beriklan di Meta, prinsip serupa berlaku lewat Meta Pixel. Dasar
 - **Unggahan berhenti diam-diam.** Integrasi gagal dan tidak ada yang memeriksa. Buat pengecekan rutin bulanan.
 - **Data CRM tidak rapi.** Prospek ganda atau status yang tidak diperbarui membuat data yang dikirim ke Google Ads tidak akurat.
 
+## Pertanyaan yang sering muncul
+
+**Apa itu GCLID?** Google Click ID, ID unik yang diberikan Google Ads untuk setiap klik iklan yang masuk ke website Anda. Formulir perlu menyimpannya supaya penjualan bisa dikaitkan ke klik.
+
+**Berapa tahap penjualan yang sebaiknya dikirim sebagai konversi?** Mulai dari satu atau dua tahap yang paling bermakna. Mengirim setiap perubahan status bisa membingungkan strategi tawaran.
+
+**Apa bedanya impor GCLID dengan enhanced conversions for leads?** Impor GCLID memakai ID klik dari URL, sedangkan enhanced conversions for leads memakai data yang diberikan pengguna, seperti email atau telepon yang di-hash. Perbandingannya ada di tabel artikel ini.
+
 ## Langkah berikutnya
 
 Cek satu hal hari ini: apakah formulir di website Anda menyimpan GCLID dan mengirimkannya ke tempat tim sales mencatat prospek? Kalau belum, itu langkah pertama sebelum bicara otomatisasi unggahan.
 
-Kalau Anda ingin dibantu menyambungkan iklan dengan data penjualan, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu menyambungkan iklan dengan data penjualan, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

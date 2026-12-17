@@ -81,8 +81,16 @@ Integrasi lead iklan ke CRM hanya memindahkan data. Hasilnya tetap bergantung pa
 
 Tanpa aturan ini, CRM hanya menjadi tempat penyimpanan baru dan prospek tetap bisa terlewat.
 
+## Pertanyaan yang sering muncul
+
+**Apa risiko kalau formulir prospek iklan tidak diunduh rutin?** Data prospek tersimpan di platform iklan, bukan di sistem Anda. Kalau tidak diunduh rutin, prospek bisa terlambat dihubungi atau hilang.
+
+**Bagaimana kalau belum punya CRM?** Spreadsheet bersama yang rapi bisa menjadi langkah awal, asalkan kolomnya konsisten dan hanya tim terkait yang punya akses.
+
+**Apa yang perlu dicek setelah integrasi berjalan?** Uji dengan prospek percobaan, cek kolom yang hilang, dan pasang peringatan kalau integrasi berhenti.
+
 ## Langkah berikutnya
 
 Cek dulu bagaimana prospek dari formulir iklan sampai ke tim sales hari ini: siapa yang mengunduh, seberapa sering, dan ke mana datanya disimpan. Kalau jawabannya masih manual, mulai dari integrasi partner atau penghubung yang paling sederhana sebelum membangun webhook sendiri.
 
-Kalau Anda ingin dibantu menyambungkan iklan, formulir, dan tim penjualan, lihat [layanan BikininAja](https://bikininaja.com/) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu menyambungkan iklan, formulir, dan tim penjualan, lihat [layanan BikininAja](https://bikininaja.com/) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

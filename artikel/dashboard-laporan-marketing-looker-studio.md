@@ -87,8 +87,16 @@ Dengan aturan ini, laporan tetap bisa dipakai walaupun ada pergantian karyawan a
 - **Laporan di akun pribadi.** Saat karyawan pindah, akses laporan ikut hilang.
 - **Tidak ada catatan analisis.** Tambahkan kotak teks berisi penjelasan singkat setiap bulan.
 
+## Pertanyaan yang sering muncul
+
+**Berapa halaman dashboard yang ideal untuk direksi?** Mulai dari satu halaman ringkasan yang menjawab tiga pertanyaan utama. Direksi butuh jawaban cepat, bukan puluhan grafik.
+
+**Bisakah laporan dikirim otomatis ke email?** Bisa. Looker Studio punya jadwal pengiriman PDF berkala ke penerima yang Anda tentukan.
+
+**Kenapa laporan sebaiknya tidak dibuat di akun pribadi?** Saat karyawan pindah, akses laporan ikut hilang. Atur kepemilikan dan akses sejak awal.
+
 ## Langkah berikutnya
 
 Tulis tiga pertanyaan yang paling sering diajukan direksi tentang iklan, lalu susun satu halaman dashboard yang menjawab ketiganya. Setelah itu baru tambahkan halaman lain.
 
-Kalau Anda ingin dibantu menyusun laporan iklan yang rapi dan otomatis, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu menyusun laporan iklan yang rapi dan otomatis, lihat [jasa iklan BikininAja](https://bikininaja.com/jasa-iklan) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).

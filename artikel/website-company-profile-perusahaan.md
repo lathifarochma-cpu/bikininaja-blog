@@ -93,8 +93,16 @@ Google juga mengingatkan agar logo terlihat jelas di latar putih polos, karena l
 - **Semua orang diarahkan ke satu nomor.** Pertanyaan teknis, penawaran, dan keluhan bercampur, sehingga respons lambat.
 - **Tidak ada ajakan yang jelas.** Pembaca yang sudah yakin harus tahu langkah berikutnya: minta penawaran, jadwalkan kunjungan, atau unduh katalog.
 
+## Pertanyaan yang sering muncul
+
+**Apakah cukup mengunggah PDF company profile?** Tidak. PDF sulit dibaca di ponsel dan sulit dipahami mesin pencari. Taruh isinya sebagai halaman web, lalu sediakan PDF sebagai unduhan tambahan.
+
+**Apa yang dicari tim pengadaan di website perusahaan?** Identitas perusahaan yang bisa diverifikasi, seperti nama badan usaha, alamat, kontak resmi, dan bukti proyek.
+
+**Seberapa sering informasi perlu diperbarui?** Rutin. Alamat kantor yang sudah pindah atau nomor yang tidak aktif membuat tim pengadaan ragu.
+
 ## Langkah berikutnya
 
 Buka website Anda sekarang dan cek dari sudut pandang tim pengadaan: apakah nama badan usaha, alamat, kontak resmi, dan bukti proyek bisa ditemukan dalam satu menit? Kalau belum, mulai dari halaman layanan dan halaman tentang perusahaan. Kalau website juga dipakai untuk iklan, pastikan halaman tujuan iklan dibuat khusus, seperti dijelaskan di [landing page untuk iklan](/landing-page-untuk-iklan/).
 
-Kalau Anda ingin dibantu menyusun atau memperbarui website perusahaan, lihat [layanan website dan landing page BikininAja](https://bikininaja.com/layanan/website-landing-page) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/#/faq).
+Kalau Anda ingin dibantu menyusun atau memperbarui website perusahaan, lihat [layanan website dan landing page BikininAja](https://bikininaja.com/layanan/website-landing-page) atau baca [pertanyaan yang sering diajukan](https://bikininaja.com/faq).
