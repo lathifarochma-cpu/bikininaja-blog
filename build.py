@@ -125,6 +125,7 @@ header.top nav a.cur{color:var(--navy);font-weight:800}header.top nav a.btn{colo
 h1,h2,h3{font-family:inherit;font-weight:800;letter-spacing:-.02em}
 .hero{margin-top:18px;padding:58px 48px;border-radius:28px;border:1px solid var(--line);background:radial-gradient(560px 300px at 92% 8%,rgba(255,138,43,.20),transparent 70%),radial-gradient(520px 320px at 4% 100%,rgba(99,102,241,.13),transparent 70%),radial-gradient(420px 260px at 55% 0,rgba(244,114,182,.10),transparent 70%),#fff;box-shadow:var(--glow)}
 .hero h1{font-weight:800;font-size:clamp(34px,5vw,56px);line-height:1.06;margin:0 0 14px;color:var(--navy);letter-spacing:-.035em}
+.aja{color:var(--or)}
 .hero p{margin:0;color:var(--mut);max-width:580px;font-size:17.5px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding:26px 0 8px}
 .card{background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;transition:.18s}
@@ -236,7 +237,7 @@ def list_page(arts, title, desc, canon_path, heading, sub, page=1, pages=1, base
         pager = '<div class="pager">' + "".join(f'<span>{i}</span>' if i == page else f'<a href="{link(i)}">{i}</a>' for i in range(1, pages + 1)) + "</div>"
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": f"{BRAND} Blog", "url": BASE + "/", "inLanguage": "id-ID", "publisher": {"@type": "Organization", "name": BRAND, "url": MAIN}}
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if canon_path == "/" else ""
-    return f"""{head(title, desc, canon, 'website', extra)}<main class="wrap"><div class="hero"><h1>{esc(heading)}</h1><p>{esc(sub)}</p></div>
+    return f"""{head(title, desc, canon, 'website', extra)}<main class="wrap"><div class="hero"><h1>{esc(heading).replace(BRAND, "Bikinin<span class=aja>Aja</span>")}</h1><p>{esc(sub)}</p></div>
 <div class="grid">{cards}</div>{pager}</main>{foot()}"""
 
 def write(path, content):
