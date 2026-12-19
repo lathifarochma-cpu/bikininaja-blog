@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: absensi, android, izin lokasi, play integrity, data pribadi
 kata_kunci: aplikasi absensi karyawan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Aplikasi absensi karyawan berbasis lokasi dan foto bekerja dengan mencatat posisi ponsel dan swafoto saat karyawan menekan tombol masuk atau pulang, lalu mengirimkannya ke server bersama waktu kejadian. Agar adil dan aman, aplikasi seperti ini perlu tiga hal: izin lokasi Android yang sesuai kebutuhan (biasanya cukup saat aplikasi digunakan), lapisan pengecekan untuk lokasi palsu dan perangkat yang dimodifikasi, serta pengelolaan data pribadi karyawan yang jelas.

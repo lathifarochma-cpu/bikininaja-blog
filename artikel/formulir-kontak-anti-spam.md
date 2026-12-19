@@ -7,7 +7,7 @@ kategori: Website
 tag: recaptcha, cloudflare turnstile, keamanan website, formulir kontak, lead
 kata_kunci: formulir kontak anti spam
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Formulir kontak anti spam adalah formulir yang bisa membedakan kiriman calon pelanggan asli dari kiriman bot, tanpa membuat pengunjung asli repot. Caranya dengan menggabungkan beberapa lapisan: pemeriksaan otomatis seperti reCAPTCHA atau Cloudflare Turnstile, kolom jebakan (honeypot), validasi di sisi server, dan batas laju pengiriman. Satu lapisan saja jarang cukup, dan lapisan yang paling sering terlupa justru validasi di server.

@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: firebase cloud messaging, android, ios, aplikasi internal, notifikasi
 kata_kunci: push notification aplikasi
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Push notification aplikasi adalah pesan singkat yang dikirim server Anda ke ponsel pengguna dan muncul di layar walaupun aplikasi sedang tidak dibuka. Di balik layar, pesan itu biasanya dikirim lewat Firebase Cloud Messaging (FCM), yang meneruskannya ke Android lewat layanan Google Play dan ke iPhone lewat Apple Push Notification service (APNs). Sejak Android 13, dan sejak lama di iOS, pengguna harus memberi izin dulu, jadi kapan dan bagaimana Anda meminta izin sama pentingnya dengan isi notifikasinya.

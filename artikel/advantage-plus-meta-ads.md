@@ -7,7 +7,7 @@ kategori: Iklan
 tag: meta ads, facebook ads, instagram ads, conversions api, b2b
 kata_kunci: advantage+ meta
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Advantage+ Meta adalah rangkaian fitur otomatisasi di Meta Ads Manager yang memakai AI Meta untuk mengatur audiens, penempatan, anggaran, dan kreatif iklan di Facebook dan Instagram. Alih-alih menyusun banyak set iklan dengan penargetan berbeda, Anda memberi tujuan, aset, dan batasan, lalu sistem mencari orang yang paling mungkin berkonversi. Untuk perusahaan B2B, fitur ini bisa membantu, asalkan data konversinya benar dan batasan pentingnya tetap dijaga.

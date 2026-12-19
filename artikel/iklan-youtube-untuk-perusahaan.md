@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, youtube, video marketing, remarketing, b2b
 kata_kunci: iklan youtube
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Iklan YouTube adalah iklan video yang dipasang lewat Google Ads dan tampil di YouTube serta situs dan aplikasi mitra video Google. Untuk perusahaan B2B, iklan YouTube paling berguna untuk dua hal: menjelaskan produk atau proses yang sulit dijelaskan lewat teks, dan menjangkau ulang orang yang sudah pernah menonton video atau mengunjungi website Anda. Kuncinya adalah memilih format dan tujuan kampanye yang sesuai, lalu mengukur hasilnya sampai ke prospek, bukan hanya jumlah tayangan.

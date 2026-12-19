@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, penargetan geografis, radius, laporan lokasi, b2b
 kata_kunci: target lokasi google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Target lokasi Google Ads adalah pengaturan yang menentukan di wilayah mana iklan Anda boleh tampil: negara, provinsi, kota, kode pos, atau radius di sekitar satu titik. Pengaturan ini terlihat sepele, tetapi salah atur bisa membuat anggaran terpakai untuk klik dari kota yang tidak Anda layani. Ada tiga hal yang perlu dipahami: opsi kehadiran dan minat, cara memakai radius dan pengecualian, serta cara membaca laporan lokasi.

@@ -7,7 +7,7 @@ kategori: Website
 tag: ai overviews, seo, robots.txt, llms.txt, website perusahaan
 kata_kunci: optimasi website untuk ai
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Optimasi website untuk AI pada dasarnya tetap SEO yang rapi: halaman bisa dirayapi, terindeks, berisi informasi yang jelas dan asli, serta tidak memblokir crawler yang dipakai fitur pencarian AI. Google sendiri menyatakan bahwa fitur seperti AI Overviews dan AI Mode dibangun di atas sistem peringkat dan kualitas Penelusuran yang sama, jadi tidak ada trik khusus yang menggantikan dasar-dasarnya. Yang perlu Anda atur tambahan adalah file robots.txt untuk crawler AI dan beberapa pengaturan di Search Console.

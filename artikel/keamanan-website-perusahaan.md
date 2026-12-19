@@ -7,7 +7,7 @@ kategori: Website
 tag: website perusahaan, owasp, autentikasi dua langkah, backup website, cms
 kata_kunci: keamanan website perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Keamanan website perusahaan pada dasarnya adalah kebiasaan, bukan proyek sekali jadi. Lima hal paling mendasar: website memakai HTTPS, CMS dan plugin selalu diperbarui, akun admin dibatasi dan memakai autentikasi dua langkah, ada cadangan yang benar-benar bisa dipulihkan, dan ada satu orang yang jelas bertanggung jawab memeriksanya setiap bulan. Tidak ada website yang bisa dijamin seratus persen aman, tetapi kebiasaan ini menutup celah yang paling sering dipakai penyerang.

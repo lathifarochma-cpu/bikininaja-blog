@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: otomatisasi dokumen, google document ai, google drive, faktur, spreadsheet
 kata_kunci: ocr dokumen
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 OCR dokumen (optical character recognition) adalah teknologi yang membaca teks dari gambar atau PDF hasil scan, sehingga faktur, surat jalan, atau purchase order (PO) tidak perlu diketik ulang. Untuk perusahaan, manfaat terbesarnya bukan sekadar mengubah gambar menjadi teks, tetapi mengubah dokumen menjadi data terstruktur: nomor dokumen, tanggal, pemasok, dan nilai, yang langsung masuk ke spreadsheet atau sistem. Kuncinya ada tiga: memilih alat yang sesuai jenis dokumen, menyiapkan tinjauan manusia, dan merancang alur data sampai tujuan akhirnya.

@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, kualitas iklan, landing page, ctr, iklan penelusuran
 kata_kunci: quality score google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Quality score google ads adalah nilai 1 sampai 10 di level kata kunci yang menunjukkan seberapa baik kualitas iklan Anda dibandingkan pengiklan lain untuk pencarian yang sama. Nilainya disusun dari tiga komponen: CTR yang diharapkan, relevansi iklan, dan pengalaman halaman landing. Google sendiri menyebutnya alat diagnosis, bukan target yang harus dikejar, jadi cara terbaik memakainya adalah melihat komponen mana yang lemah lalu memperbaiki penyebabnya.

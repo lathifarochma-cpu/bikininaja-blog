@@ -7,7 +7,7 @@ kategori: Website
 tag: gtm, tag website, pelacakan konversi, governance, google analytics
 kata_kunci: google tag manager
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Google Tag Manager (GTM) adalah sistem pengelolaan tag dari Google untuk memasang dan mengelola tag pelacakan di website, misalnya tag Google Analytics, Google Ads, dan Meta Pixel, tanpa harus mengubah kode website setiap kali ada tag baru. Untuk perusahaan, manfaat terbesarnya bukan hanya kecepatan, tetapi kendali: siapa boleh mengubah apa, perubahan apa yang sedang tayang, dan bagaimana kembali ke versi sebelumnya bila ada yang rusak.

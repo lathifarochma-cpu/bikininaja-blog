@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, iklan penelusuran, copywriting iklan, kekuatan iklan, b2b
 kata_kunci: responsive search ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Responsive search ads adalah format iklan teks utama di jaringan penelusuran Google Ads. Anda menulis beberapa judul dan deskripsi, lalu Google menyusunnya menjadi berbagai kombinasi dan menampilkan kombinasi yang dinilai paling cocok dengan pencarian. Kuncinya ada pada aset yang Anda tulis: cukup banyak, berbeda satu sama lain, dan tetap masuk akal dalam urutan apa pun.

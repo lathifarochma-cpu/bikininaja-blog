@@ -7,7 +7,7 @@ kategori: Website
 tag: portofolio, website perusahaan, studi kasus, seo gambar, kontraktor
 kata_kunci: halaman portofolio proyek
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Halaman portofolio proyek adalah halaman di website perusahaan yang menampilkan pekerjaan yang sudah selesai, satu proyek per halaman, lengkap dengan masalah awal, ruang lingkup, dan hasil yang bisa diverifikasi. Untuk kontraktor, pabrik, dan penyedia jasa B2B, halaman ini sering menjadi alasan calon klien berani meminta penawaran. Kuncinya ada tiga: cerita proyek yang jelas, foto asli dengan teks alt yang deskriptif, dan izin klien sebelum apa pun ditampilkan.

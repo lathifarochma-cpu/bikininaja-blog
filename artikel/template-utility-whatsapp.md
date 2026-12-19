@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: whatsapp business platform, templat pesan, notifikasi pesanan, otomatisasi, cloud api
 kata_kunci: template utility whatsapp
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Template utility WhatsApp adalah templat pesan di WhatsApp Business Platform untuk pesan transaksional, misalnya konfirmasi pesanan, jadwal pengiriman, pengingat tagihan, atau status servis. Syarat utamanya: isinya tidak boleh promosi dan harus berkaitan dengan pesanan, akun, layanan, atau transaksi milik penerima. Kalau templat utility diselipi penawaran, Meta bisa mengubah kategorinya menjadi pemasaran, dan cara penagihannya ikut berubah.

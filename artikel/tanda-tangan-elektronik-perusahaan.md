@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: dokumen digital, alur persetujuan, psre, jejak audit, legal
 kata_kunci: tanda tangan elektronik
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Tanda tangan elektronik di Indonesia diakui dalam peraturan, dan ada dua jenisnya: tersertifikasi dan tidak tersertifikasi. Yang tersertifikasi memakai sertifikat elektronik dari Penyelenggara Sertifikasi Elektronik (PSrE) Indonesia, sedangkan yang tidak tersertifikasi dibuat tanpa jasa PSrE Indonesia. Bagi perusahaan, pilihan jenis ini sebaiknya mengikuti risiko dokumennya: persetujuan internal rutin berbeda kebutuhannya dengan kontrak bernilai besar.

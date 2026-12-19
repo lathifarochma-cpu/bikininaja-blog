@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: crm, whatsapp business platform, email sales, otomatisasi sales, lead
 kata_kunci: follow up lead otomatis
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Follow up lead otomatis adalah rangkaian pesan dan pengingat yang berjalan sendiri setelah prospek masuk, misalnya email terima kasih, pesan WhatsApp yang sudah disetujui, lalu tugas telepon untuk sales. Tujuannya sederhana: tidak ada prospek yang terlupa hanya karena tim sedang sibuk. Agar berhasil, urutannya perlu jelas, mengikuti aturan setiap kanal, dan berhenti tepat waktu ketika prospek sudah membalas.

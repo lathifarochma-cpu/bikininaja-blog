@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: google play, play console, aplikasi android, pemeliharaan aplikasi, targetsdkversion
 kata_kunci: target api level
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Target API level adalah versi Android yang dinyatakan didukung oleh aplikasi Anda lewat pengaturan `targetSdkVersion`. Google Play mewajibkan angka ini terus diperbarui. Menurut halaman resmi Google per Desember 2026, aplikasi baru dan pembaruan aplikasi untuk ponsel dan tablet harus menargetkan Android 16 (API level 36) atau lebih tinggi agar bisa dikirim ke Google Play. Aplikasi lama yang tidak diperbarui tidak akan bisa ditemukan oleh pengguna baru di perangkat dengan versi Android yang lebih baru.

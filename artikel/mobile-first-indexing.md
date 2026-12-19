@@ -7,7 +7,7 @@ kategori: Website
 tag: seo teknis, website seluler, desain responsif, data terstruktur, search console
 kata_kunci: mobile first indexing
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Mobile first indexing artinya Google memakai versi seluler website Anda, yang dirayapi dengan Googlebot versi ponsel, untuk mengindeks dan menentukan peringkat halaman. Jadi yang dinilai bukan tampilan di laptop direksi, tetapi apa yang muncul di layar ponsel. Kalau versi seluler website perusahaan Anda lebih ringkas, kehilangan tabel spesifikasi, atau tidak punya judul dan deskripsi yang sama, bagian yang hilang itu ikut hilang dari penilaian Google.

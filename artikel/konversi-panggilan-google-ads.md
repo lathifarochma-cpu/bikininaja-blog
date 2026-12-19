@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, aset panggilan, nomor penerusan google, b2b, pelacakan konversi
 kata_kunci: konversi panggilan google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Konversi panggilan Google Ads adalah cara mencatat telepon yang datang dari iklan sebagai konversi, sehingga Anda tahu kampanye, kata kunci, dan iklan mana yang benar-benar membuat calon pembeli menelepon. Google Ads menyediakan beberapa jenis: panggilan langsung dari iklan, panggilan ke nomor di website setelah klik iklan, klik nomor telepon di website seluler, dan panggilan yang diimpor dari sistem lain. Untuk perusahaan yang banyak menerima pesanan lewat telepon, pengukuran ini penting supaya anggaran tidak hanya dinilai dari jumlah formulir.

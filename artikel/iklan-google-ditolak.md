@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, kebijakan iklan, disapproved, banding iklan, verifikasi pengiklan
 kata_kunci: iklan google ditolak
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Iklan Google ditolak (status Disapproved) berarti iklan melanggar kebijakan Google Ads dan tidak akan tayang sampai pelanggarannya diperbaiki dan iklan ditinjau ulang. Langkah pertamanya selalu sama: lihat alasan penolakan di kolom Status atau Policy details, perbaiki iklan atau halaman tujuannya, lalu simpan agar ditinjau ulang. Kalau Anda yakin keputusan itu keliru, ajukan banding lewat Policy manager.

@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: crm, kualifikasi prospek, tim sales, otomatisasi marketing, b2b
 kata_kunci: lead scoring
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Lead scoring adalah cara memberi nilai angka pada setiap prospek supaya tim sales tahu siapa yang perlu dihubungi lebih dulu. Nilainya biasanya gabungan dua hal: **skor kecocokan**, yaitu seberapa mirip prospek dengan pembeli ideal Anda (ukuran perusahaan, industri, jabatan), dan **skor perilaku**, yaitu seberapa aktif prospek menunjukkan minat (meminta penawaran, membuka email, mengunjungi halaman harga). Anda tidak perlu langsung membeli sistem mahal. Banyak perusahaan bisa memulainya di spreadsheet, lalu memindahkannya ke CRM ketika aturannya sudah teruji.

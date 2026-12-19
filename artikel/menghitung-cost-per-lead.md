@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, meta ads, cpl, crm, b2b
 kata_kunci: cost per lead
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cost per lead (CPL) adalah total biaya iklan dibagi jumlah prospek yang dihasilkan dalam periode yang sama. Sebagai contoh ilustrasi, biaya Rp10.000.000 yang menghasilkan 100 prospek berarti CPL Rp100.000. Angka ini berguna untuk membandingkan kampanye, tetapi di B2B CPL saja tidak cukup. Anda juga perlu menghitung biaya per prospek berkualitas dan biaya per penjualan, karena CPL murah bisa saja berasal dari prospek yang tidak pernah membeli.

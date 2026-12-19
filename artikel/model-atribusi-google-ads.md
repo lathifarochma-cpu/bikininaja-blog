@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, atribusi, data-driven attribution, smart bidding, b2b
 kata_kunci: model atribusi google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Model atribusi Google Ads adalah aturan yang menentukan klik iklan mana yang mendapat kredit ketika terjadi konversi. Saat ini Google Ads hanya menyediakan dua pilihan: **berbasis data** (data-driven), yang membagi kredit ke beberapa interaksi berdasarkan data akun Anda, dan **klik terakhir** (last click), yang memberikan seluruh kredit ke klik terakhir. Model lama berbasis aturan seperti klik pertama, linear, peluruhan waktu, dan berbasis posisi sudah tidak didukung Google.

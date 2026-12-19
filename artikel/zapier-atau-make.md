@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: zapier, make, n8n, otomatisasi alur kerja, integrasi aplikasi
 kata_kunci: zapier atau make
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Zapier atau Make sama-sama alat untuk menyambungkan aplikasi tanpa harus menulis program dari nol, misalnya meneruskan prospek dari formulir iklan ke spreadsheet dan mengirim notifikasi ke tim sales. Bedanya ada pada cara membangun alur, cara menghitung pemakaian, dan seberapa jauh logikanya bisa diatur. Secara umum, Zapier terasa lebih sederhana untuk alur lurus, sedangkan Make menampilkan alur sebagai rangkaian modul yang bisa bercabang. Untuk kebutuhan yang menyangkut data sensitif atau volume besar, perusahaan juga perlu mempertimbangkan opsi self-host seperti n8n atau integrasi kustom.

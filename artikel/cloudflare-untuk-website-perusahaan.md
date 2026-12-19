@@ -7,7 +7,7 @@ kategori: Website
 tag: dns, ssl, keamanan website, ddos, website perusahaan
 kata_kunci: cloudflare
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cloudflare adalah layanan yang duduk di antara pengunjung dan server website Anda. Setelah domain disambungkan, layanan ini bisa mengelola DNS, menyimpan salinan konten agar halaman lebih cepat dimuat, memasang enkripsi HTTPS, dan menyaring lalu lintas berbahaya seperti serangan DDoS. Untuk website perusahaan, manfaatnya besar, asalkan pengaturannya benar, terutama mode enkripsi SSL/TLS dan siapa yang memegang akunnya.

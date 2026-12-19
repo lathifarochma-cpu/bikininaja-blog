@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: app store, apple developer program, testflight, d-u-n-s, aplikasi ios
 kata_kunci: cara publish aplikasi ke app store
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cara publish aplikasi ke App Store atas nama perusahaan terdiri dari empat tahap besar: mendaftarkan perusahaan ke Apple Developer Program sebagai organisasi (dengan nomor D-U-N-S), membuat catatan aplikasi di App Store Connect dan mengunggah build, menguji lewat TestFlight, lalu mengirim aplikasi ke App Review. Tahap yang paling sering memakan waktu justru bukan teknis, melainkan verifikasi badan usaha dan perbaikan setelah review.

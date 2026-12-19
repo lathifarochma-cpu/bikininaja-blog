@@ -7,7 +7,7 @@ kategori: Website
 tag: seo, website perusahaan, search console, konten b2b, tautan internal
 kata_kunci: seo b2b
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 SEO B2B adalah upaya agar website perusahaan muncul di Google saat calon pembeli bisnis mencari solusi, membandingkan vendor, atau memeriksa spesifikasi teknis. Bedanya dengan SEO untuk toko ritel: pembelinya sedikit, keputusannya melibatkan beberapa orang, dan prosesnya bisa berminggu-minggu. Karena itu, kuncinya adalah halaman yang menjawab pertanyaan di setiap tahap pembelian, struktur website yang rapi, dan pengukuran rutin lewat Search Console.

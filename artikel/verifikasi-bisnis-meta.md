@@ -7,7 +7,7 @@ kategori: Iklan
 tag: meta business suite, business portfolio, whatsapp business platform, meta ads, keamanan akun
 kata_kunci: verifikasi bisnis meta
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Verifikasi bisnis Meta adalah proses di Meta Business Suite untuk membuktikan bahwa business portfolio Anda milik perusahaan yang sah dan terdaftar. Prosesnya dilakukan lewat Security Center: Anda mengisi nama hukum, alamat, telepon, dan website perusahaan, mengunggah dokumen resmi bila diminta, lalu mengonfirmasi lewat email, telepon, pesan, atau verifikasi domain. Verifikasi ini dibutuhkan untuk mengakses sejumlah fitur iklan, developer, penagihan, dan WhatsApp Business Platform.

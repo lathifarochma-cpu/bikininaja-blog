@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, segmen data, youtube, b2b, kebijakan iklan
 kata_kunci: remarketing google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Remarketing Google Ads adalah cara menampilkan iklan lagi kepada orang yang sudah pernah berinteraksi dengan bisnis Anda, misalnya mengunjungi website, menonton video YouTube, atau tercatat di daftar pelanggan. Di Google Ads, kumpulan orang ini disebut segmen data (your data segments). Untuk perusahaan B2B yang keputusan pembeliannya bisa makan waktu berminggu-minggu sampai berbulan-bulan, remarketing membantu nama Anda tetap muncul selama calon pembeli membandingkan penawaran.

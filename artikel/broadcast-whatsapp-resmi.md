@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: whatsapp business platform, templat pemasaran, opt-in, pesan massal, lead router
 kata_kunci: broadcast whatsapp resmi
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Broadcast WhatsApp resmi adalah pengiriman pesan ke banyak pelanggan sekaligus lewat WhatsApp Business Platform, memakai templat pesan yang disetujui, kepada orang yang sudah menyatakan setuju (opt-in) menerima pesan dari bisnis Anda. Biayanya dihitung per pesan yang terkirim, dengan tarif menurut kategori pesan dan negara penerima. Jumlah penerima juga dibatasi oleh batas pengiriman dan kualitas pesan Anda, jadi broadcast resmi bukan soal mengirim sebanyak-banyaknya.

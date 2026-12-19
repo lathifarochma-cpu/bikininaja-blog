@@ -7,7 +7,7 @@ kategori: Iklan
 tag: meta ads, iklan prospek, lead ads, crm, b2b
 kata_kunci: formulir instan meta
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Formulir instan Meta adalah formulir yang terbuka langsung dari iklan prospek di Facebook atau Instagram, tanpa pengguna harus pindah ke website Anda. Sebagian kolom bisa terisi otomatis dari data yang sudah dibagikan pengguna, sehingga mengisinya cepat. Untuk perusahaan B2B, kuncinya ada pada tiga keputusan: memilih tipe formulir volume atau niat lebih tinggi, menyusun pertanyaan yang menyaring, dan memastikan prospek langsung sampai ke tim sales lalu segera dihubungi.

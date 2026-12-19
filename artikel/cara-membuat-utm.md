@@ -7,7 +7,7 @@ kategori: Iklan
 tag: utm, google analytics 4, pelacakan kampanye, auto-tagging, laporan marketing
 kata_kunci: cara membuat utm
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Cara membuat UTM pada dasarnya sederhana: tambahkan parameter seperti utm_source, utm_medium, dan utm_campaign di belakang URL yang Anda pasang di iklan, email, atau pesan, supaya Google Analytics bisa mencatat dari mana setiap kunjungan berasal. Yang sulit adalah menjaga konsistensinya. Satu orang menulis "Facebook", yang lain "fb", yang lain lagi "meta-ads", dan laporan akhirnya terpecah menjadi tiga baris yang seharusnya satu.

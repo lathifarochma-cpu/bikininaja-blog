@@ -7,7 +7,7 @@ kategori: Website
 tag: wcag, desain web, ux, website perusahaan, lighthouse
 kata_kunci: aksesibilitas website
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Aksesibilitas website berarti situs Anda bisa dibaca, dinavigasi, dan dipakai oleh sebanyak mungkin orang, termasuk pengunjung dengan gangguan penglihatan, pendengaran, gerak, atau kognitif. Acuan yang dipakai secara internasional adalah WCAG (Web Content Accessibility Guidelines) dari W3C. Kabar baiknya, sebagian besar perbaikan dasarnya sederhana: kontras warna yang cukup, teks alt pada gambar, navigasi dengan keyboard, label pada formulir, dan teks yang bisa diperbesar.

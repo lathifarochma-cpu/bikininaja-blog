@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: managed google play, apple business, pwa, aplikasi karyawan, saas
 kata_kunci: aplikasi internal perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Aplikasi internal perusahaan adalah aplikasi yang hanya dipakai karyawan atau mitra, misalnya untuk persetujuan pengeluaran, laporan inspeksi lapangan, atau pencatatan stok. Pilihannya ada dua: memakai layanan SaaS yang sudah jadi, atau membuat aplikasi sendiri yang sesuai alur kerja perusahaan. Kalau memilih membuat sendiri, aplikasi itu tidak harus tampil di Play Store atau App Store untuk umum. Google dan Apple sama-sama menyediakan jalur distribusi khusus organisasi, dan ada juga opsi aplikasi web yang bisa dipasang di ponsel.

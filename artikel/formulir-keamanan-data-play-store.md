@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: google play, play console, data safety, kebijakan privasi, aplikasi android
 kata_kunci: formulir keamanan data
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Formulir keamanan data, yang di Play Console bernama Data safety, adalah pernyataan resmi Anda kepada Google Play tentang data pengguna apa saja yang dikumpulkan dan dibagikan oleh aplikasi, serta bagaimana data itu dilindungi. Isinya ditampilkan di halaman aplikasi Anda di Play Store, sehingga calon pengguna bisa membacanya sebelum memasang. Formulir ini wajib, juga untuk aplikasi yang tidak mengumpulkan data sama sekali, dan jawabannya harus mencakup data yang dikumpulkan oleh SDK pihak ketiga di dalam aplikasi.

@@ -7,7 +7,7 @@ kategori: Website
 tag: ga4, analitik website, key events, google ads, akses pengguna
 kata_kunci: google analytics 4
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Google Analytics 4 (GA4) yang disiapkan dengan benar untuk website perusahaan setidaknya punya lima hal: properti dan aliran data web yang rapi, peristiwa utama (key events) untuk setiap jenis lead, retensi data yang sudah diatur, tautan ke Google Ads, dan akses pengguna yang dipegang oleh perusahaan sendiri. Banyak perusahaan sudah memasang tag GA4, tetapi melewatkan beberapa langkah ini, sehingga laporan ada tetapi tidak menjawab pertanyaan penting: dari mana prospek datang.

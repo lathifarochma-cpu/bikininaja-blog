@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: hak cipta, program komputer, kontrak vendor, pencatatan ciptaan, djki
 kata_kunci: hak cipta source code
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Hak cipta source code aplikasi yang dibuat vendor tidak otomatis menjadi milik perusahaan yang membayar. Menurut Undang-Undang Hak Cipta, program komputer adalah ciptaan yang dilindungi, dan untuk ciptaan yang dibuat berdasarkan pesanan, pihak yang membuatnya dianggap sebagai pencipta dan pemegang hak cipta, kecuali diperjanjikan lain. Karena itu, kontrak dengan vendor perlu mengatur pengalihan hak cipta dan akses ke repositori kode secara tertulis.

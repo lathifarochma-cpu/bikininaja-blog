@@ -7,7 +7,7 @@ kategori: Website
 tag: website perusahaan, keamanan website, backup, domain, kontrak vendor
 kata_kunci: maintenance website
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Maintenance website adalah pekerjaan rutin untuk menjaga website perusahaan tetap aktif, aman, cepat, dan isinya akurat setelah selesai dibuat. Cakupannya meliputi pembaruan perangkat lunak, cadangan data, pemantauan uptime, pemeriksaan keamanan, pengecekan kecepatan, pembaruan konten, serta perpanjangan domain dan sertifikat SSL. Tanpa perawatan, website yang awalnya bagus bisa berubah menjadi lambat, rentan diretas, atau bahkan mati karena domain lupa diperpanjang.

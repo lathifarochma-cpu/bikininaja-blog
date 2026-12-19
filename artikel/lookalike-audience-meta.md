@@ -7,7 +7,7 @@ kategori: Iklan
 tag: meta ads, audiens serupa, advantage+ audience, custom audience, meta pixel
 kata_kunci: lookalike audience meta
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Lookalike audience Meta, atau audiens serupa, adalah audiens yang dibuat Meta dengan mencari orang yang karakteristiknya mirip dengan sebuah audiens sumber, misalnya daftar pelanggan atau pengunjung website Anda. Kualitas sumber jauh lebih menentukan daripada jumlahnya: sumber yang berisi pelanggan bernilai tinggi biasanya memberi sinyal yang lebih jelas daripada daftar besar yang campur aduk. Saat ini, lookalike juga semakin sering berperan sebagai saran untuk Advantage+ audience, bukan batas yang kaku.

@@ -7,7 +7,7 @@ kategori: Website
 tag: email perusahaan, deliverability, google workspace, gmail, keamanan domain
 kata_kunci: spf dkim dmarc
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Kalau penawaran, invoice, atau balasan tim sales sering mendarat di folder spam klien, salah satu penyebab yang paling sering adalah domain email perusahaan belum memasang SPF DKIM DMARC dengan benar. Ketiganya adalah catatan DNS yang membuktikan bahwa email memang dikirim oleh server yang berhak memakai domain Anda. Tanpa bukti itu, penyedia email seperti Gmail bisa menandai email sebagai spam atau menolaknya.

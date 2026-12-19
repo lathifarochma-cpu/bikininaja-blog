@@ -7,7 +7,7 @@ kategori: Website
 tag: website perusahaan, lowongan kerja, data terstruktur, google search, rekrutmen
 kata_kunci: halaman karier
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Halaman karier adalah bagian website perusahaan yang memuat lowongan yang sedang dibuka, informasi tentang bekerja di perusahaan Anda, dan cara melamar. Kalau setiap lowongan punya halaman sendiri yang ditandai dengan data terstruktur JobPosting, lowongan itu bisa memenuhi syarat untuk tampil di pengalaman pencarian lowongan Google. Hasilnya, kandidat bisa menemukan lowongan langsung dari pencarian, bukan hanya dari portal lowongan pihak ketiga.

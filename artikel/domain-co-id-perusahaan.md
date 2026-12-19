@@ -7,7 +7,7 @@ kategori: Website
 tag: domain, pandi, website perusahaan, nama domain, identitas bisnis
 kata_kunci: domain co.id
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Domain co.id adalah nama domain Indonesia yang menurut kebijakan PANDI diperuntukkan bagi badan hukum, badan usaha, organisasi, atau entitas bisnis yang beroperasi di Indonesia. Untuk mendaftarkannya, perusahaan perlu menyiapkan NIB dan identitas penanggung jawab. Karena ada pemeriksaan dokumen, alamat seperti namaperusahaan.co.id memberi sinyal bahwa pemiliknya adalah usaha yang terdaftar di Indonesia, bukan sekadar orang yang kebetulan membeli nama tersebut.

@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: no-code, google sheets, google workspace, aplikasi internal, otomatisasi
 kata_kunci: appsheet
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 AppSheet adalah platform pembuatan aplikasi tanpa kode dari Google yang bisa mengubah data di Google Sheets menjadi aplikasi kerja di ponsel, tablet, atau browser. Untuk perusahaan, platform ini cocok untuk aplikasi internal sederhana seperti formulir inspeksi lapangan, pencatatan stok gudang, atau alur permintaan barang, terutama bila datanya selama ini sudah tersimpan di spreadsheet. Batasnya muncul ketika aplikasi harus melayani pelanggan, punya alur yang rumit, atau butuh kendali penuh atas tampilan dan data.

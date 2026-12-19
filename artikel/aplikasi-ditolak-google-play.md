@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: google play console, kebijakan google play, keamanan data, izin aplikasi, banding
 kata_kunci: aplikasi ditolak google play
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Aplikasi ditolak Google Play berarti aplikasi baru atau pembaruan yang Anda kirim tidak diterbitkan karena dinilai melanggar kebijakan program developer. Kabar baiknya, penolakan tidak sama dengan penangguhan: kalau yang ditolak adalah pembaruan, versi terakhir yang sudah terbit tetap tersedia, dan menurut Google penolakan tidak memengaruhi reputasi akun developer. Langkahnya adalah membaca alasan penolakan, memperbaiki semua pelanggaran, lalu mengirim ulang atau mengajukan banding bila Anda yakin ada kekeliruan.

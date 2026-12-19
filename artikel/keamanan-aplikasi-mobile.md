@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: owasp masvs, mastg, android, aplikasi perusahaan, vendor aplikasi
 kata_kunci: keamanan aplikasi mobile
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Keamanan aplikasi mobile untuk perusahaan sebaiknya diukur dengan standar yang jelas, bukan sekadar janji vendor bahwa aplikasinya "aman". Standar yang paling banyak dirujuk adalah OWASP MASVS, yang membagi keamanan aplikasi ke beberapa area seperti penyimpanan data, komunikasi jaringan, dan autentikasi, serta OWASP MASTG sebagai panduan pengujiannya. Dengan dua acuan ini, perusahaan bisa menanyakan hal yang tepat ke vendor dan meminta bukti pengujian sebelum aplikasi dirilis.

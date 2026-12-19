@@ -7,7 +7,7 @@ kategori: Iklan
 tag: tiktok ads, b2b, perolehan prospek, events api, rekrutmen
 kata_kunci: tiktok ads untuk perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 TikTok Ads untuk perusahaan cocok bila produk atau pesan Anda mudah ditunjukkan lewat video pendek, atau bila tujuannya menjangkau banyak orang, misalnya rekrutmen dan membangun citra sebagai tempat kerja. Untuk penjualan B2B yang sangat spesifik ke jabatan tertentu, TikTok biasanya bukan kanal pertama. Kuncinya adalah menyiapkan struktur akun lewat Business Center, memilih tujuan kampanye yang tepat, dan memasang pengukuran dengan Pixel serta Events API.

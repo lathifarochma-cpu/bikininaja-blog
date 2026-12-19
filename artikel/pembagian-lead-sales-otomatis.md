@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: crm, round robin, tim sales, lead management, whatsapp
 kata_kunci: pembagian lead sales
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Pembagian lead sales adalah aturan siapa di tim penjualan yang menangani setiap calon pembeli yang masuk, dari formulir website, iklan, telepon, atau WhatsApp. Kalau pembagiannya masih manual, misalnya admin meneruskan satu per satu ke grup chat, lead bisa menunggu berjam-jam sebelum disentuh. Dengan aturan otomatis, lead langsung punya pemilik begitu masuk, sehingga tim bisa merespon lebih cepat dan beban kerja lebih adil.

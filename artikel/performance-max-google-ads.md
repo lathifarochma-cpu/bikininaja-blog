@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, kampanye otomatis, smart bidding, konversi offline, b2b
 kata_kunci: performance max
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Performance Max adalah jenis kampanye Google Ads berbasis tujuan yang menayangkan iklan di banyak saluran Google, seperti Search, YouTube, Display, Discover, Gmail, dan Maps, dari satu kampanye. Anda menentukan tujuan konversi, menyediakan aset seperti judul, gambar, dan video, lalu sistem Google mengatur tawaran dan penempatan secara otomatis. Untuk perusahaan B2B, kampanye ini bisa menghasilkan prospek, tetapi hanya sebaik data konversi yang Anda berikan.

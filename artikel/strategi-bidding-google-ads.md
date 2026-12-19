@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, smart bidding, cpa target, roas target, lead b2b
 kata_kunci: strategi bidding google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Strategi bidding Google Ads adalah aturan yang dipakai Google Ads untuk menentukan tawaran Anda di setiap lelang iklan. Pilihannya mengikuti tujuan: klik, konversi, atau nilai konversi. Untuk perusahaan B2B yang mengejar prospek, urutan yang umum adalah mulai dari strategi yang mengejar klik atau konversi tanpa target, lalu beralih ke CPA target setelah data konversi cukup dan, yang paling penting, akurat.

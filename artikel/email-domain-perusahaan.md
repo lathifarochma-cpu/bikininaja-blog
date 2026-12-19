@@ -7,7 +7,7 @@ kategori: Website
 tag: email bisnis, google workspace, microsoft 365, record mx, offboarding
 kata_kunci: email domain perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Email domain perusahaan adalah alamat email yang memakai nama domain milik perusahaan, misalnya sales@namaperusahaan.co.id, bukan alamat dari layanan email gratis. Manfaat utamanya dua: pembeli lebih mudah percaya bahwa email benar-benar dari perusahaan Anda, dan akun email beserta isinya dikendalikan perusahaan, bukan oleh masing-masing karyawan. Untuk menjalankannya, Anda perlu domain, layanan email (misalnya Google Workspace, Microsoft 365, atau email bawaan hosting), dan pengaturan record MX di DNS domain.

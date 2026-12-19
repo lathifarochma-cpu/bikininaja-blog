@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, youtube ads, audiens serupa, performance max, b2b
 kata_kunci: demand gen google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Demand Gen Google Ads adalah jenis kampanye yang menayangkan iklan gambar, video, dan carousel di permukaan Google yang paling visual, seperti YouTube (termasuk Shorts), Discover, Gmail, Maps, dan Jaringan Display Google. Tujuannya menjangkau orang yang mungkin tertarik dengan produk Anda walaupun belum mencarinya. Untuk perusahaan B2B, Demand Gen lebih cocok sebagai pelengkap kampanye pencarian, bukan pengganti, karena kampanye pencarian menangkap orang yang sudah mencari, sedangkan Demand Gen membangun minat.

@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, aset formulir prospek, webhook, crm, b2b
 kata_kunci: lead form google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Lead form Google Ads, atau aset formulir prospek, adalah formulir yang bisa diisi calon pembeli langsung di dalam iklan tanpa harus membuka website Anda. Cocok untuk perusahaan yang ingin mengumpulkan permintaan penawaran dari pencarian Google dengan langkah sesingkat mungkin. Agar berguna, ada tiga hal yang perlu diatur sejak awal: syarat akun dan kebijakan privasi, pertanyaan yang menyaring prospek, dan jalur data agar prospek langsung sampai ke tim sales.

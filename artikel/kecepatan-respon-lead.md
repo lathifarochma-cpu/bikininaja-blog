@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: lead, tim sales, sla, notifikasi otomatis, whatsapp
 kata_kunci: kecepatan respon lead
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Kecepatan respon lead adalah jarak waktu antara prospek menghubungi perusahaan, misalnya lewat formulir, WhatsApp, atau telepon, sampai tim Anda membalas dengan jawaban yang berarti. Semakin lama jarak ini, semakin besar kemungkinan prospek sudah mendapat jawaban dari pesaing, lupa kebutuhannya, atau berubah pikiran. Kabar baiknya, kecepatan respon bisa diukur, diberi target, dan dipercepat dengan aturan kerja yang jelas serta notifikasi otomatis.

@@ -7,7 +7,7 @@ kategori: Website
 tag: wordpress, website perusahaan, situs statis, keamanan website, pemeliharaan website
 kata_kunci: wordpress atau website custom
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Memilih WordPress atau website custom untuk perusahaan pada dasarnya soal siapa yang akan mengurus website setelah jadi. WordPress unggul kalau tim internal sering mengubah konten sendiri dan siap menjalankan pembaruan rutin. Website custom, termasuk situs statis, unggul kalau kontennya jarang berubah, Anda ingin bagian yang perlu dirawat sesedikit mungkin, dan ingin kode sepenuhnya mengikuti kebutuhan bisnis.

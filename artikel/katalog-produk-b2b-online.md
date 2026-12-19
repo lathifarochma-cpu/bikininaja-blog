@@ -7,7 +7,7 @@ kategori: Website
 tag: website perusahaan, pabrik, distributor, data terstruktur, seo
 kata_kunci: katalog produk b2b
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Katalog produk B2B online adalah kumpulan halaman produk di website perusahaan yang memuat spesifikasi teknis, foto, dokumen pendukung, dan tombol minta penawaran untuk setiap produk. Untuk pabrik dan distributor, bentuk terbaiknya adalah satu halaman HTML per produk atau per seri produk, bukan hanya satu file PDF besar. Halaman HTML lebih mudah dicari, diperbarui, dibagikan oleh tim sales, dan diberi data terstruktur agar Google memahami isinya.

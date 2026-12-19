@@ -7,7 +7,7 @@ kategori: Website
 tag: seo, konten bermanfaat, website perusahaan, kepercayaan, google search
 kata_kunci: e-e-a-t
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 E-E-A-T adalah singkatan dari Experience, Expertise, Authoritativeness, dan Trustworthiness, atau pengalaman, keahlian, otoritas, dan kepercayaan. Google memakai konsep ini untuk menggambarkan konten yang layak dipercaya. Menurut Google sendiri, E-E-A-T bukan faktor peringkat tertentu. Jadi tugas website perusahaan bukan "mengejar skor", melainkan menunjukkan dengan jelas siapa Anda, apa yang sudah Anda kerjakan, dan kenapa pengunjung bisa percaya.

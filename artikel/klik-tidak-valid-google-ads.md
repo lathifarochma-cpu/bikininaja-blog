@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, invalid traffic, klik palsu, pengecualian ip, anggaran iklan
 kata_kunci: klik tidak valid google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Klik tidak valid Google Ads adalah klik pada iklan yang tidak mewakili minat sungguhan terhadap bisnis Anda, misalnya klik dari bot, klik tidak sengaja, atau klik yang sengaja dilakukan untuk menghabiskan anggaran. Google menyaring sebagian besar klik seperti ini secara otomatis sehingga tidak ditagihkan, dan memberi kredit bila klik tidak valid baru terdeteksi setelah tagihan keluar. Tugas Anda adalah memantau datanya, memasang pengecualian IP bila perlu, dan mengajukan penyelidikan bila menemukan pola yang mencurigakan.

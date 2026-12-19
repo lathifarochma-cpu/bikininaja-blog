@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: whatsapp business api, chatbot ai, layanan pelanggan, kualifikasi prospek, otomatisasi
 kata_kunci: chatbot whatsapp ai
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Chatbot WhatsApp AI adalah asisten otomatis di nomor WhatsApp perusahaan yang memakai model bahasa untuk menjawab pertanyaan pelanggan dan menyaring prospek sebelum diteruskan ke tim. Untuk perusahaan, chatbot seperti ini boleh dipakai di WhatsApp Business Platform selama AI menjadi pendukung layanan bisnis Anda, bukan produk asisten AI serba guna yang ditawarkan ke publik. Syarat lainnya: selalu ada jalan ke agen manusia, jawaban dibatasi pada topik bisnis Anda, dan data pribadi pelanggan dijaga.

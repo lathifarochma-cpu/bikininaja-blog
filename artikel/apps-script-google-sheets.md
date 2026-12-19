@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: google sheets, google apps script, otomatisasi, notifikasi email, google form
 kata_kunci: apps script google sheets
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Apps Script Google Sheets adalah cara menambahkan otomatisasi ke spreadsheet dengan kode JavaScript yang berjalan di server Google, tanpa perlu server sendiri. Contoh paling umum: setiap ada permintaan penawaran baru dari Google Form yang masuk ke sheet, Apps Script langsung mengirim email ke tim sales berisi detail permintaan tersebut. Untuk tim kecil sampai menengah, ini sering cukup sebelum perusahaan membutuhkan CRM atau sistem khusus.
