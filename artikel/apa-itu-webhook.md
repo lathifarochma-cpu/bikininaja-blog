@@ -2,12 +2,12 @@
 judul: Apa Itu Webhook? Penjelasan untuk Pemilik Bisnis
 ringkas: Apa itu webhook dan kenapa penting agar lead iklan langsung masuk ke CRM atau WhatsApp sales? Penjelasan tanpa istilah rumit, plus soal keamanan.
 slug: apa-itu-webhook
-tanggal: 2026-12-20 12:00
+tanggal: 2026-12-19 12:00
 kategori: Otomatisasi
 tag: otomatisasi, integrasi, crm, lead iklan, keamanan data
 kata_kunci: apa itu webhook
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Apa itu webhook? Webhook adalah cara sebuah aplikasi mengirim kabar otomatis ke aplikasi lain begitu sesuatu terjadi. Misalnya, saat calon pembeli mengisi formulir iklan, platform iklan langsung mengirim data prospek itu ke alamat milik sistem Anda, lalu sistem meneruskannya ke CRM atau WhatsApp tim sales. Tidak ada yang perlu mengunduh file atau mengecek dashboard setiap jam.

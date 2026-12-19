@@ -2,7 +2,7 @@
 judul: Strategi Bidding Google Ads untuk Lead B2B: Mana yang Cocok
 ringkas: Strategi bidding Google Ads menentukan cara iklan menawar di lelang. Kenali CPC manual sampai CPA target, dan kapan perusahaan B2B sebaiknya berpindah.
 slug: strategi-bidding-google-ads
-tanggal: 2026-12-21 10:00
+tanggal: 2026-12-20 10:00
 kategori: Iklan
 tag: google ads, smart bidding, cpa target, roas target, lead b2b
 kata_kunci: strategi bidding google ads

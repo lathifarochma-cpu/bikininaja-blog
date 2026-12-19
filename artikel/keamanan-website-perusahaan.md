@@ -2,7 +2,7 @@
 judul: Keamanan Website Perusahaan: Daftar Periksa Bulanan
 ringkas: Keamanan website perusahaan bukan urusan IT saja. Pelajari HTTPS, pembaruan, akun admin, cadangan, dan daftar periksa bulanan yang bisa dijalankan.
 slug: keamanan-website-perusahaan
-tanggal: 2026-12-24 08:00
+tanggal: 2026-12-23 08:00
 kategori: Website
 tag: website perusahaan, owasp, autentikasi dua langkah, backup website, cms
 kata_kunci: keamanan website perusahaan

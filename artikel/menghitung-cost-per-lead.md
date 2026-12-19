@@ -2,7 +2,7 @@
 judul: Cara Menghitung Cost per Lead dan Kapan Angkanya Menyesatkan
 ringkas: Cost per lead adalah biaya iklan dibagi jumlah prospek. Pelajari rumusnya, bedanya dengan biaya per prospek berkualitas dan per penjualan, dan data CRM.
 slug: menghitung-cost-per-lead
-tanggal: 2026-12-31 17:00
+tanggal: 2026-12-30 17:00
 kategori: Iklan
 tag: google ads, meta ads, cpl, crm, b2b
 kata_kunci: cost per lead

@@ -2,7 +2,7 @@
 judul: Lookalike Audience Meta: Cara Kerja dan Sumber yang Tepat
 ringkas: Lookalike audience Meta mencari orang yang mirip pelanggan terbaik Anda. Pelajari syarat sumber, pilihan persentase, dan hubungannya dengan Advantage+.
 slug: lookalike-audience-meta
-tanggal: 2026-12-24 15:00
+tanggal: 2026-12-23 15:00
 kategori: Iklan
 tag: meta ads, audiens serupa, advantage+ audience, custom audience, meta pixel
 kata_kunci: lookalike audience meta

@@ -2,7 +2,7 @@
 judul: Formulir Keamanan Data Play Store: Panduan Mengisi
 ringkas: Formulir keamanan data wajib diisi untuk aplikasi di Google Play. Pahami isinya, data dari SDK pihak ketiga, dan risiko bila jawabannya tidak akurat.
 slug: formulir-keamanan-data-play-store
-tanggal: 2026-12-28 17:00
+tanggal: 2026-12-27 17:00
 kategori: Aplikasi
 tag: google play, play console, data safety, kebijakan privasi, aplikasi android
 kata_kunci: formulir keamanan data

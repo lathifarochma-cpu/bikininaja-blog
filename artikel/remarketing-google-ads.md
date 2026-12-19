@@ -2,7 +2,7 @@
 judul: Remarketing Google Ads untuk Siklus Penjualan B2B
 ringkas: Remarketing Google Ads menjangkau lagi orang yang pernah mengunjungi situs atau menonton video Anda. Ini jenis segmen, syarat ukuran, dan ide untuk B2B.
 slug: remarketing-google-ads
-tanggal: 2026-12-24 10:00
+tanggal: 2026-12-23 10:00
 kategori: Iklan
 tag: google ads, segmen data, youtube, b2b, kebijakan iklan
 kata_kunci: remarketing google ads

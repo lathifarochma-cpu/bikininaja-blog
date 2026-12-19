@@ -2,12 +2,12 @@
 judul: Migrasi Website Tanpa Kehilangan SEO: Panduan Perusahaan
 ringkas: Migrasi website bisa menggerus trafik dari Google kalau URL lama hilang. Ini langkah peta URL, redirect 301, Search Console, dan pemantauannya.
 slug: migrasi-website-tanpa-kehilangan-seo
-tanggal: 2026-12-20 08:00
+tanggal: 2026-12-19 08:00
 kategori: Website
 tag: seo, redirect 301, google search console, ganti domain, sitemap
 kata_kunci: migrasi website
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Migrasi website yang aman untuk SEO bertumpu pada satu prinsip: setiap URL lama yang punya nilai harus diarahkan secara permanen ke URL baru yang isinya setara. Caranya dengan membuat peta URL lama ke baru, memasang redirect 301 di server, memperbarui tautan internal dan sitemap, memberi tahu Google lewat Search Console, lalu memantau hasilnya selama berminggu-minggu. Kalau langkah ini dilewati, halaman yang selama ini mendatangkan calon pembeli bisa berubah menjadi halaman error.

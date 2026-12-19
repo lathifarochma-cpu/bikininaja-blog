@@ -2,7 +2,7 @@
 judul: Iklan Google Ditolak: Penyebab, Cara Perbaiki, dan Banding
 ringkas: Iklan Google ditolak bisa karena halaman tujuan error, merek dagang, atau klaim berlebihan. Ini cara membaca status, memperbaiki, dan mengajukan banding.
 slug: iklan-google-ditolak
-tanggal: 2026-12-30 15:00
+tanggal: 2026-12-29 15:00
 kategori: Iklan
 tag: google ads, kebijakan iklan, disapproved, banding iklan, verifikasi pengiklan
 kata_kunci: iklan google ditolak

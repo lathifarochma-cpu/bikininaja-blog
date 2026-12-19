@@ -2,7 +2,7 @@
 judul: AppSheet untuk Perusahaan: Aplikasi Tanpa Kode dari Sheets
 ringkas: AppSheet mengubah Google Sheets jadi aplikasi kerja tanpa kode. Lihat contoh pemakaian perusahaan, keamanan, batasan, dan kapan perlu aplikasi kustom.
 slug: appsheet-untuk-perusahaan
-tanggal: 2026-12-23 17:00
+tanggal: 2026-12-22 17:00
 kategori: Aplikasi
 tag: no-code, google sheets, google workspace, aplikasi internal, otomatisasi
 kata_kunci: appsheet

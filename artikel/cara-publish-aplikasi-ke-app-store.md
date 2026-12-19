@@ -2,7 +2,7 @@
 judul: Cara Publish Aplikasi ke App Store untuk Perusahaan
 ringkas: Cara publish aplikasi ke App Store atas nama perusahaan: daftar Apple Developer Program, siapkan D-U-N-S, uji di TestFlight, dan hindari penolakan umum.
 slug: cara-publish-aplikasi-ke-app-store
-tanggal: 2026-12-21 17:00
+tanggal: 2026-12-20 17:00
 kategori: Aplikasi
 tag: app store, apple developer program, testflight, d-u-n-s, aplikasi ios
 kata_kunci: cara publish aplikasi ke app store

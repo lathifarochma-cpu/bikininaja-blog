@@ -2,7 +2,7 @@
 judul: Formulir Instan Meta: Volume vs Niat Tinggi untuk B2B
 ringkas: Formulir instan Meta mengumpulkan prospek di Facebook dan Instagram. Pelajari tipe formulir, pertanyaan kualifikasi, privasi, dan alur ke CRM.
 slug: formulir-instan-meta
-tanggal: 2026-12-26 15:00
+tanggal: 2026-12-25 15:00
 kategori: Iklan
 tag: meta ads, iklan prospek, lead ads, crm, b2b
 kata_kunci: formulir instan meta

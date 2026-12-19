@@ -2,7 +2,7 @@
 judul: WordPress atau Website Custom: Mana untuk Perusahaan?
 ringkas: WordPress atau website custom untuk perusahaan? Bandingkan kemudahan edit, pembaruan plugin, keamanan, kecepatan, dan kepemilikan kode sebelum memutuskan.
 slug: wordpress-atau-website-custom
-tanggal: 2026-12-29 08:00
+tanggal: 2026-12-28 08:00
 kategori: Website
 tag: wordpress, website perusahaan, situs statis, keamanan website, pemeliharaan website
 kata_kunci: wordpress atau website custom

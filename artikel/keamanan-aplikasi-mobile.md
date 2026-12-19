@@ -2,7 +2,7 @@
 judul: Keamanan Aplikasi Mobile Perusahaan: Panduan OWASP MASVS
 ringkas: Keamanan aplikasi mobile perusahaan bisa diukur dengan standar OWASP MASVS. Ini area yang diperiksa, uji sebelum rilis, dan yang perlu diminta dari vendor.
 slug: keamanan-aplikasi-mobile
-tanggal: 2026-12-24 17:00
+tanggal: 2026-12-23 17:00
 kategori: Aplikasi
 tag: owasp masvs, mastg, android, aplikasi perusahaan, vendor aplikasi
 kata_kunci: keamanan aplikasi mobile

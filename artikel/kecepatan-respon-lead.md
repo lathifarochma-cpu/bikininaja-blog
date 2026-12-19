@@ -2,7 +2,7 @@
 judul: Kecepatan Respon Lead: Cara Mengukur dan Mempercepatnya
 ringkas: Kecepatan respon lead menentukan apakah prospek masih tertarik saat dihubungi. Pelajari cara mengukurnya, menyusun SLA sales, dan memasang notifikasi.
 slug: kecepatan-respon-lead
-tanggal: 2026-12-21 12:00
+tanggal: 2026-12-20 12:00
 kategori: Otomatisasi
 tag: lead, tim sales, sla, notifikasi otomatis, whatsapp
 kata_kunci: kecepatan respon lead

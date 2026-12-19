@@ -2,7 +2,7 @@
 judul: Lead Scoring B2B: Cara Memilah Prospek untuk Tim Sales
 ringkas: Lead scoring membantu tim sales B2B mendahulukan prospek paling potensial. Pelajari skor kecocokan, skor perilaku, contoh tabel, dan cara memulainya.
 slug: lead-scoring-b2b
-tanggal: 2026-12-23 12:00
+tanggal: 2026-12-22 12:00
 kategori: Otomatisasi
 tag: crm, kualifikasi prospek, tim sales, otomatisasi marketing, b2b
 kata_kunci: lead scoring

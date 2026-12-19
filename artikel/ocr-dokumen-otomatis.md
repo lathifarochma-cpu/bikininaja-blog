@@ -2,7 +2,7 @@
 judul: OCR Dokumen: Ubah Faktur dan PO Hasil Scan Jadi Data
 ringkas: OCR dokumen mengubah faktur, surat jalan, dan PO hasil scan menjadi data di spreadsheet. Ini pilihan alat Google, tinjauan manusia, dan alurnya.
 slug: ocr-dokumen-otomatis
-tanggal: 2026-12-29 12:00
+tanggal: 2026-12-28 12:00
 kategori: Otomatisasi
 tag: otomatisasi dokumen, google document ai, google drive, faktur, spreadsheet
 kata_kunci: ocr dokumen

@@ -2,7 +2,7 @@
 judul: Quality Score Google Ads: Cara Membaca dan Memperbaikinya
 ringkas: Quality score google ads bernilai 1-10 dan terdiri dari tiga komponen. Pahami cara membacanya sebagai alat diagnosis dan perbaikan per komponen.
 slug: quality-score-google-ads
-tanggal: 2026-12-22 15:00
+tanggal: 2026-12-21 15:00
 kategori: Iklan
 tag: google ads, kualitas iklan, landing page, ctr, iklan penelusuran
 kata_kunci: quality score google ads

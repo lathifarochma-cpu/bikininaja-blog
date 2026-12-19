@@ -2,7 +2,7 @@
 judul: Google Tag Manager untuk Perusahaan: Rapi dan Terkendali
 ringkas: Google Tag Manager memudahkan pengelolaan tag di website perusahaan. Pahami container, tag, pemicu, pratinjau, izin, versi, dan aturan agar tidak liar.
 slug: google-tag-manager-untuk-perusahaan
-tanggal: 2026-12-23 15:00
+tanggal: 2026-12-22 15:00
 kategori: Website
 tag: gtm, tag website, pelacakan konversi, governance, google analytics
 kata_kunci: google tag manager

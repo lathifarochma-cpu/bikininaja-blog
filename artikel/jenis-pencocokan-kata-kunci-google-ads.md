@@ -2,12 +2,12 @@
 judul: Jenis Pencocokan Kata Kunci Google Ads untuk B2B
 ringkas: Jenis pencocokan kata kunci Google Ads menentukan pencarian mana yang memunculkan iklan. Ini beda luas, frasa, persis, dan kapan dipakai di B2B.
 slug: jenis-pencocokan-kata-kunci-google-ads
-tanggal: 2026-12-20 15:00
+tanggal: 2026-12-19 15:00
 kategori: Iklan
 tag: google ads, pencocokan kata kunci, smart bidding, iklan b2b, varian dekat
 kata_kunci: jenis pencocokan kata kunci google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Ada tiga jenis pencocokan kata kunci Google Ads: luas (broad), frasa (phrase), dan persis (exact). Pencocokan luas menjangkau pencarian paling banyak, termasuk yang hanya terkait dengan kata kunci Anda. Pencocokan persis paling ketat dan memberi kendali terbesar atas siapa yang melihat iklan. Pencocokan frasa ada di tengah. Pilihan yang tepat bergantung pada strategi tawaran yang Anda pakai, seberapa jelas istilah produk Anda, dan seberapa ketat Anda menyaring pencarian yang tidak relevan.

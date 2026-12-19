@@ -2,7 +2,7 @@
 judul: Aplikasi Absensi Karyawan: Lokasi, Foto, dan Data Pribadi
 ringkas: Aplikasi absensi karyawan berbasis lokasi dan foto perlu izin Android yang tepat, cek lokasi palsu, dan pengelolaan data pribadi. Ini yang perlu dipahami.
 slug: aplikasi-absensi-karyawan
-tanggal: 2026-12-30 17:00
+tanggal: 2026-12-29 17:00
 kategori: Aplikasi
 tag: absensi, android, izin lokasi, play integrity, data pribadi
 kata_kunci: aplikasi absensi karyawan

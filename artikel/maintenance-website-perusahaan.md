@@ -2,7 +2,7 @@
 judul: Maintenance Website Perusahaan: Daftar Cek dan Jadwal
 ringkas: Maintenance website perusahaan mencakup pembaruan, cadangan, keamanan, kecepatan, dan domain. Ini daftar cek, jadwal, dan isi kontrak dengan vendor.
 slug: maintenance-website-perusahaan
-tanggal: 2026-12-25 17:00
+tanggal: 2026-12-24 17:00
 kategori: Website
 tag: website perusahaan, keamanan website, backup, domain, kontrak vendor
 kata_kunci: maintenance website

@@ -2,7 +2,7 @@
 judul: Chatbot WhatsApp AI untuk Perusahaan: Aturan Meta dan Alur
 ringkas: Chatbot WhatsApp AI bisa melayani pelanggan dan menyaring prospek. Pahami aturan Meta untuk penyedia AI, serah terima ke manusia, dan data pribadi.
 slug: chatbot-whatsapp-ai-perusahaan
-tanggal: 2026-12-26 12:00
+tanggal: 2026-12-25 12:00
 kategori: Otomatisasi
 tag: whatsapp business api, chatbot ai, layanan pelanggan, kualifikasi prospek, otomatisasi
 kata_kunci: chatbot whatsapp ai

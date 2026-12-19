@@ -2,7 +2,7 @@
 judul: SEO B2B: Cara Website Perusahaan Ditemukan Pembeli
 ringkas: SEO B2B membantu website perusahaan ditemukan pembeli bisnis di Google. Pelajari kata kunci per tahap pembelian, halaman layanan, dan cara mengukurnya.
 slug: seo-b2b-perusahaan
-tanggal: 2026-12-25 08:00
+tanggal: 2026-12-24 08:00
 kategori: Website
 tag: seo, website perusahaan, search console, konten b2b, tautan internal
 kata_kunci: seo b2b

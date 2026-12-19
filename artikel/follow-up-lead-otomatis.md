@@ -2,7 +2,7 @@
 judul: Follow Up Lead Otomatis: Urutan, Aturan, dan Batasnya
 ringkas: Follow up lead otomatis menjaga prospek tidak terlupa. Ini cara menyusun urutan email, WhatsApp, dan tugas CRM tanpa melanggar aturan atau terkesan spam.
 slug: follow-up-lead-otomatis
-tanggal: 2026-12-22 12:00
+tanggal: 2026-12-21 12:00
 kategori: Otomatisasi
 tag: crm, whatsapp business platform, email sales, otomatisasi sales, lead
 kata_kunci: follow up lead otomatis

@@ -2,7 +2,7 @@
 judul: Push Notification Aplikasi: Cara Kerja, Izin, dan Etika
 ringkas: Push notification aplikasi lewat Firebase Cloud Messaging dan APNs, aturan izin di Android 13 ke atas dan iOS, serta contoh notifikasi yang berguna.
 slug: push-notification-aplikasi
-tanggal: 2026-12-26 17:00
+tanggal: 2026-12-25 17:00
 kategori: Aplikasi
 tag: firebase cloud messaging, android, ios, aplikasi internal, notifikasi
 kata_kunci: push notification aplikasi

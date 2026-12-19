@@ -2,7 +2,7 @@
 judul: TikTok Ads untuk Perusahaan: Kapan Cocok untuk B2B
 ringkas: TikTok Ads untuk perusahaan: kenali Business Center, tujuan perolehan prospek, Pixel dan Events API, serta kapan cocok atau tidak untuk bisnis B2B.
 slug: tiktok-ads-untuk-perusahaan
-tanggal: 2026-12-29 10:00
+tanggal: 2026-12-28 10:00
 kategori: Iklan
 tag: tiktok ads, b2b, perolehan prospek, events api, rekrutmen
 kata_kunci: tiktok ads untuk perusahaan

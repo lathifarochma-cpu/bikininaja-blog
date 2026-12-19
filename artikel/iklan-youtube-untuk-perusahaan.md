@@ -2,7 +2,7 @@
 judul: Iklan YouTube untuk Perusahaan: Format, Tujuan, Pengukuran
 ringkas: Iklan YouTube bisa dipakai perusahaan B2B untuk menjelaskan produk dan menjangkau ulang prospek. Pahami format, tujuan kampanye, dan cara mengukurnya.
 slug: iklan-youtube-untuk-perusahaan
-tanggal: 2026-12-28 10:00
+tanggal: 2026-12-27 10:00
 kategori: Iklan
 tag: google ads, youtube, video marketing, remarketing, b2b
 kata_kunci: iklan youtube

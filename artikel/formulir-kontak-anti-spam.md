@@ -2,7 +2,7 @@
 judul: Formulir Kontak Anti Spam: Blokir Bot Tanpa Ganggu Klien
 ringkas: Formulir kontak anti spam melindungi tim sales dari kiriman bot. Bandingkan reCAPTCHA, Turnstile, honeypot, validasi server, dan batas laju.
 slug: formulir-kontak-anti-spam
-tanggal: 2026-12-29 15:00
+tanggal: 2026-12-28 15:00
 kategori: Website
 tag: recaptcha, cloudflare turnstile, keamanan website, formulir kontak, lead
 kata_kunci: formulir kontak anti spam

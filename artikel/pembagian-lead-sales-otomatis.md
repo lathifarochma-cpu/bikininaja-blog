@@ -2,7 +2,7 @@
 judul: Pembagian Lead Sales Otomatis: Round Robin sampai Wilayah
 ringkas: Pembagian lead sales yang manual memperlambat respon ke calon pembeli. Pelajari metode round robin, wilayah, berbobot, dan aturan saat sales cuti.
 slug: pembagian-lead-sales-otomatis
-tanggal: 2026-12-24 12:00
+tanggal: 2026-12-23 12:00
 kategori: Otomatisasi
 tag: crm, round robin, tim sales, lead management, whatsapp
 kata_kunci: pembagian lead sales

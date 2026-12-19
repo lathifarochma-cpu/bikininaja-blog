@@ -2,7 +2,7 @@
 judul: Apps Script Google Sheets: Notifikasi Email Otomatis
 ringkas: Apps Script Google Sheets bisa mengirim email otomatis saat ada data baru dari formulir. Pelajari pemicu, contoh kode, kuota resmi, dan batasannya.
 slug: apps-script-google-sheets
-tanggal: 2026-12-28 12:00
+tanggal: 2026-12-27 12:00
 kategori: Otomatisasi
 tag: google sheets, google apps script, otomatisasi, notifikasi email, google form
 kata_kunci: apps script google sheets

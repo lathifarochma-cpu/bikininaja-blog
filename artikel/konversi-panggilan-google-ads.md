@@ -2,7 +2,7 @@
 judul: Konversi Panggilan Google Ads: Ukur Telepon dari Iklan
 ringkas: Konversi panggilan google ads membantu perusahaan B2B tahu iklan mana yang menghasilkan telepon. Ini jenis, syarat, dan cara menyiapkannya.
 slug: konversi-panggilan-google-ads
-tanggal: 2026-12-27 10:00
+tanggal: 2026-12-26 10:00
 kategori: Iklan
 tag: google ads, aset panggilan, nomor penerusan google, b2b, pelacakan konversi
 kata_kunci: konversi panggilan google ads

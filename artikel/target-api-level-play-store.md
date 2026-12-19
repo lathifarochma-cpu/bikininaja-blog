@@ -2,7 +2,7 @@
 judul: Target API Level Google Play: Syarat dan Tenggatnya
 ringkas: Target API level menentukan apakah aplikasi bisa diperbarui dan tetap ditemukan di Google Play. Ini syarat saat ini dan cara menyiapkannya.
 slug: target-api-level-play-store
-tanggal: 2026-12-27 17:00
+tanggal: 2026-12-26 17:00
 kategori: Aplikasi
 tag: google play, play console, aplikasi android, pemeliharaan aplikasi, targetsdkversion
 kata_kunci: target api level

@@ -2,7 +2,7 @@
 judul: Memilih CRM untuk Perusahaan: Kriteria dan Cara Uji
 ringkas: Panduan memilih CRM untuk perusahaan B2B: kriteria alur penjualan, integrasi iklan dan WhatsApp, hak akses, keamanan data, dan cara uji coba.
 slug: memilih-crm-untuk-perusahaan
-tanggal: 2026-12-25 12:00
+tanggal: 2026-12-24 12:00
 kategori: Otomatisasi
 tag: crm, tim sales, integrasi lead, keamanan data, b2b
 kata_kunci: memilih crm

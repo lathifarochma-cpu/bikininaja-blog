@@ -2,7 +2,7 @@
 judul: Email Domain Perusahaan: Pilihan Layanan dan Cara Mengelola
 ringkas: Email domain perusahaan membuat tim tampil profesional dan data tetap milik kantor. Bandingkan Google Workspace, Microsoft 365, dan email hosting.
 slug: email-domain-perusahaan
-tanggal: 2026-12-21 15:00
+tanggal: 2026-12-20 15:00
 kategori: Website
 tag: email bisnis, google workspace, microsoft 365, record mx, offboarding
 kata_kunci: email domain perusahaan

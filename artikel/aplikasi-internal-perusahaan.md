@@ -2,7 +2,7 @@
 judul: Aplikasi Internal Perusahaan: Bikin Sendiri atau Pakai SaaS
 ringkas: Aplikasi internal perusahaan bisa dibuat sendiri atau memakai SaaS. Pelajari cara memilih, contoh kebutuhan, dan cara distribusi tanpa tampil publik.
 slug: aplikasi-internal-perusahaan
-tanggal: 2026-12-22 17:00
+tanggal: 2026-12-21 17:00
 kategori: Aplikasi
 tag: managed google play, apple business, pwa, aplikasi karyawan, saas
 kata_kunci: aplikasi internal perusahaan

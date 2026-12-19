@@ -2,7 +2,7 @@
 judul: Advantage+ Meta: Kapan Cocok untuk Iklan Perusahaan B2B
 ringkas: Advantage+ Meta mengotomatiskan audiens, penempatan, anggaran, dan kreatif. Pahami cara kerjanya, kapan cocok untuk B2B, dan kontrol yang perlu dijaga.
 slug: advantage-plus-meta-ads
-tanggal: 2026-12-25 15:00
+tanggal: 2026-12-24 15:00
 kategori: Iklan
 tag: meta ads, facebook ads, instagram ads, conversions api, b2b
 kata_kunci: advantage+ meta

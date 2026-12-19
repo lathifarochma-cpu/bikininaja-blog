@@ -2,7 +2,7 @@
 judul: E-E-A-T untuk Website Perusahaan: Panduan Praktis
 ringkas: E-E-A-T adalah cara Google memandang pengalaman, keahlian, otoritas, dan kepercayaan konten. Ini cara website perusahaan menunjukkannya.
 slug: eeat-google-website-perusahaan
-tanggal: 2026-12-27 08:00
+tanggal: 2026-12-26 08:00
 kategori: Website
 tag: seo, konten bermanfaat, website perusahaan, kepercayaan, google search
 kata_kunci: e-e-a-t

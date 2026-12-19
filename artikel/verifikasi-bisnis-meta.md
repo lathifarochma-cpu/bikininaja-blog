@@ -2,7 +2,7 @@
 judul: Verifikasi Bisnis Meta: Dokumen, Langkah, dan Kesalahan Umum
 ringkas: Verifikasi bisnis Meta dibutuhkan untuk fitur tertentu, termasuk WhatsApp Business Platform. Ini dokumen yang diterima, langkahnya, dan penyebab ditolak.
 slug: verifikasi-bisnis-meta
-tanggal: 2026-12-31 10:00
+tanggal: 2026-12-30 10:00
 kategori: Iklan
 tag: meta business suite, business portfolio, whatsapp business platform, meta ads, keamanan akun
 kata_kunci: verifikasi bisnis meta

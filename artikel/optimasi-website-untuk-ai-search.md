@@ -2,7 +2,7 @@
 judul: Optimasi Website untuk AI Search: Panduan Perusahaan
 ringkas: Optimasi website untuk AI search menurut dokumentasi resmi Google dan OpenAI: syarat teknis, robots.txt, llms.txt, dan konten yang mudah dikutip.
 slug: optimasi-website-untuk-ai-search
-tanggal: 2026-12-26 08:00
+tanggal: 2026-12-25 08:00
 kategori: Website
 tag: ai overviews, seo, robots.txt, llms.txt, website perusahaan
 kata_kunci: optimasi website untuk ai

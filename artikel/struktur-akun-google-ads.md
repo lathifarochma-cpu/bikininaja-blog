@@ -2,12 +2,12 @@
 judul: Struktur Akun Google Ads untuk Perusahaan B2B
 ringkas: Struktur akun Google Ads yang rapi memudahkan atur anggaran per lini produk dan area. Ini cara memecah kampanye, grup iklan, dan penamaannya.
 slug: struktur-akun-google-ads
-tanggal: 2026-12-20 10:00
+tanggal: 2026-12-19 10:00
 kategori: Iklan
 tag: google ads, kampanye, grup iklan, iklan b2b, manajemen akun
 kata_kunci: struktur akun google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Struktur akun Google Ads terdiri dari tiga lapis: akun, kampanye, dan grup iklan. Akun memegang login dan penagihan, kampanye memegang anggaran dan pengaturan seperti lokasi, sedangkan grup iklan berisi kata kunci dan iklan dengan satu tema. Untuk perusahaan B2B, aturan praktisnya sederhana: pisahkan kampanye hanya kalau anggaran, area, atau targetnya memang berbeda, lalu pisahkan grup iklan berdasarkan tema produk atau layanan yang punya halaman tujuan sendiri.

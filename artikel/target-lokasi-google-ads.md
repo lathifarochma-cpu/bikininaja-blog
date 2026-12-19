@@ -2,7 +2,7 @@
 judul: Target Lokasi Google Ads: Kehadiran, Radius, Pengecualian
 ringkas: Target lokasi Google Ads menentukan siapa yang melihat iklan Anda. Pahami opsi kehadiran dan minat, radius, pengecualian, dan laporan lokasinya.
 slug: target-lokasi-google-ads
-tanggal: 2026-12-28 15:00
+tanggal: 2026-12-27 15:00
 kategori: Iklan
 tag: google ads, penargetan geografis, radius, laporan lokasi, b2b
 kata_kunci: target lokasi google ads

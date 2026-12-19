@@ -2,7 +2,7 @@
 judul: Google Analytics 4 untuk Perusahaan: Penyiapan yang Benar
 ringkas: Panduan Google Analytics 4 untuk website perusahaan: properti, aliran data, peristiwa utama lead, retensi data, tautan Google Ads, dan akses pengguna.
 slug: google-analytics-4-untuk-perusahaan
-tanggal: 2026-12-23 08:00
+tanggal: 2026-12-22 08:00
 kategori: Website
 tag: ga4, analitik website, key events, google ads, akses pengguna
 kata_kunci: google analytics 4

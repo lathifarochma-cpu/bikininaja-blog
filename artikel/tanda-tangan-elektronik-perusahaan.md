@@ -2,7 +2,7 @@
 judul: Tanda Tangan Elektronik untuk Perusahaan: Jenis dan Alurnya
 ringkas: Tanda tangan elektronik ada yang tersertifikasi dan tidak. Pahami bedanya menurut PP 71/2019, alur persetujuan dokumen, dan cara menyimpan jejak audit.
 slug: tanda-tangan-elektronik-perusahaan
-tanggal: 2026-12-30 12:00
+tanggal: 2026-12-29 12:00
 kategori: Otomatisasi
 tag: dokumen digital, alur persetujuan, psre, jejak audit, legal
 kata_kunci: tanda tangan elektronik

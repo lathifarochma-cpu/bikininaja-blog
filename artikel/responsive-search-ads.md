@@ -2,7 +2,7 @@
 judul: Responsive Search Ads: Cara Menulis Iklan untuk B2B
 ringkas: Responsive search ads memakai hingga 15 judul dan 4 deskripsi. Pelajari aturan pin, kekuatan iklan, dan cara menulis judul untuk pembeli B2B.
 slug: responsive-search-ads
-tanggal: 2026-12-22 10:00
+tanggal: 2026-12-21 10:00
 kategori: Iklan
 tag: google ads, iklan penelusuran, copywriting iklan, kekuatan iklan, b2b
 kata_kunci: responsive search ads

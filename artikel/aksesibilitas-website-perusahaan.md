@@ -2,7 +2,7 @@
 judul: Aksesibilitas Website Perusahaan: Panduan Dasar WCAG
 ringkas: Aksesibilitas website membuat situs perusahaan bisa dipakai semua orang. Pelajari prinsip WCAG, hal dasar yang dicek, dan cara cek cepatnya.
 slug: aksesibilitas-website-perusahaan
-tanggal: 2026-12-28 08:00
+tanggal: 2026-12-27 08:00
 kategori: Website
 tag: wcag, desain web, ux, website perusahaan, lighthouse
 kata_kunci: aksesibilitas website

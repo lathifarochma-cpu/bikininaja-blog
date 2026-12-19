@@ -2,7 +2,7 @@
 judul: Hak Cipta Source Code Aplikasi: Siapa Pemiliknya?
 ringkas: Hak cipta source code aplikasi buatan vendor tidak otomatis milik perusahaan. Pahami UU Hak Cipta, klausul pengalihan, akses repositori, dan pencatatan.
 slug: hak-cipta-source-code-aplikasi
-tanggal: 2026-12-29 17:00
+tanggal: 2026-12-28 17:00
 kategori: Aplikasi
 tag: hak cipta, program komputer, kontrak vendor, pencatatan ciptaan, djki
 kata_kunci: hak cipta source code

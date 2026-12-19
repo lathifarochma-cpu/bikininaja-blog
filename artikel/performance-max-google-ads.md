@@ -2,7 +2,7 @@
 judul: Performance Max Google Ads untuk Prospek B2B
 ringkas: Performance Max menjalankan iklan di banyak saluran Google dari satu kampanye. Pahami grup aset, sinyal audiens, dan syarat agar prospeknya berkualitas.
 slug: performance-max-google-ads
-tanggal: 2026-12-25 10:00
+tanggal: 2026-12-24 10:00
 kategori: Iklan
 tag: google ads, kampanye otomatis, smart bidding, konversi offline, b2b
 kata_kunci: performance max

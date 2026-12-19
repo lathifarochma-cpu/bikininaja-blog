@@ -2,7 +2,7 @@
 judul: Model Atribusi Google Ads: Berbasis Data vs Klik Terakhir
 ringkas: Model atribusi Google Ads menentukan iklan mana yang dapat kredit konversi. Pahami berbasis data vs klik terakhir dan dampaknya ke bidding B2B.
 slug: model-atribusi-google-ads
-tanggal: 2026-12-23 10:00
+tanggal: 2026-12-22 10:00
 kategori: Iklan
 tag: google ads, atribusi, data-driven attribution, smart bidding, b2b
 kata_kunci: model atribusi google ads

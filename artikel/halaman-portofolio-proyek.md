@@ -2,7 +2,7 @@
 judul: Halaman Portofolio Proyek untuk Perusahaan B2B
 ringkas: Halaman portofolio proyek yang baik membantu calon klien B2B menilai rekam jejak Anda. Ini struktur, foto, izin klien, dan tautan ke layanan.
 slug: halaman-portofolio-proyek
-tanggal: 2026-12-27 15:00
+tanggal: 2026-12-26 15:00
 kategori: Website
 tag: portofolio, website perusahaan, studi kasus, seo gambar, kontraktor
 kata_kunci: halaman portofolio proyek

@@ -2,7 +2,7 @@
 judul: Katalog Produk B2B Online untuk Pabrik dan Distributor
 ringkas: Katalog produk B2B di website memudahkan pembeli mencari spesifikasi dan minta penawaran. Ini soal HTML vs PDF, isi halaman produk, dan data terstruktur.
 slug: katalog-produk-b2b-online
-tanggal: 2026-12-31 15:00
+tanggal: 2026-12-30 15:00
 kategori: Website
 tag: website perusahaan, pabrik, distributor, data terstruktur, seo
 kata_kunci: katalog produk b2b

@@ -2,7 +2,7 @@
 judul: Domain co.id untuk Perusahaan: Syarat dan Kepemilikan
 ringkas: Domain co.id khusus badan usaha di Indonesia. Pelajari syarat dokumen menurut PANDI, bedanya dengan .com dan .id, serta cara menjaga kepemilikannya.
 slug: domain-co-id-perusahaan
-tanggal: 2026-12-21 08:00
+tanggal: 2026-12-20 08:00
 kategori: Website
 tag: domain, pandi, website perusahaan, nama domain, identitas bisnis
 kata_kunci: domain co.id

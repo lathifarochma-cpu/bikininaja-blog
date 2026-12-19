@@ -2,7 +2,7 @@
 judul: SPF DKIM DMARC: Agar Email Perusahaan Tidak Masuk Spam
 ringkas: SPF DKIM DMARC menentukan apakah email perusahaan dipercaya Gmail. Pahami artinya, persyaratan pengirim Google, dan cara menerapkannya bertahap.
 slug: spf-dkim-dmarc-email-perusahaan
-tanggal: 2026-12-22 08:00
+tanggal: 2026-12-21 08:00
 kategori: Website
 tag: email perusahaan, deliverability, google workspace, gmail, keamanan domain
 kata_kunci: spf dkim dmarc

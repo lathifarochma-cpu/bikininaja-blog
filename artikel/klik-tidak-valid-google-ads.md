@@ -2,7 +2,7 @@
 judul: Klik Tidak Valid Google Ads: Cara Cek dan Menanganinya
 ringkas: Klik tidak valid Google Ads tidak ditagihkan, tetapi perlu dipantau. Ini cara Google memfilternya, membaca laporannya, dan kapan minta penyelidikan.
 slug: klik-tidak-valid-google-ads
-tanggal: 2026-12-30 10:00
+tanggal: 2026-12-29 10:00
 kategori: Iklan
 tag: google ads, invalid traffic, klik palsu, pengecualian ip, anggaran iklan
 kata_kunci: klik tidak valid google ads

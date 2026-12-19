@@ -2,7 +2,7 @@
 judul: Halaman Karier di Website Perusahaan: Isi dan Cara Kerjanya
 ringkas: Halaman karier membantu lowongan Anda ditemukan di Google dan menyaring pelamar. Ini isi wajibnya, data terstruktur JobPosting, dan urusan data pelamar.
 slug: halaman-karier-website-perusahaan
-tanggal: 2026-12-31 08:00
+tanggal: 2026-12-30 08:00
 kategori: Website
 tag: website perusahaan, lowongan kerja, data terstruktur, google search, rekrutmen
 kata_kunci: halaman karier

@@ -2,7 +2,7 @@
 judul: Akun Developer Google Play Organisasi: Syarat dan Bedanya
 ringkas: Akun developer Google Play organisasi butuh D-U-N-S dan verifikasi perusahaan. Ini bedanya dengan akun pribadi dan yang perlu disiapkan PT Anda.
 slug: akun-developer-google-play-organisasi
-tanggal: 2026-12-20 17:00
+tanggal: 2026-12-19 17:00
 kategori: Aplikasi
 tag: google play console, d-u-n-s, aplikasi android, play store, verifikasi developer
 kata_kunci: akun developer google play organisasi

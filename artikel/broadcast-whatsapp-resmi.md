@@ -2,7 +2,7 @@
 judul: Broadcast WhatsApp Resmi: Templat, Opt-in, dan Biaya
 ringkas: Broadcast WhatsApp resmi memakai templat pemasaran WhatsApp Business Platform. Pahami syarat opt-in, biaya, batas pesan, dan risiko alat tidak resmi.
 slug: broadcast-whatsapp-resmi
-tanggal: 2026-12-31 12:00
+tanggal: 2026-12-30 12:00
 kategori: Otomatisasi
 tag: whatsapp business platform, templat pemasaran, opt-in, pesan massal, lead router
 kata_kunci: broadcast whatsapp resmi

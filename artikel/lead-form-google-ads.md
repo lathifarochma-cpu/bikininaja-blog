@@ -2,7 +2,7 @@
 judul: Lead Form Google Ads: Syarat, Pertanyaan, dan Alur Data
 ringkas: Lead form Google Ads mengumpulkan prospek langsung dari iklan. Pelajari syaratnya, pertanyaan kualifikasi, dan cara data masuk ke CRM lewat webhook.
 slug: lead-form-google-ads
-tanggal: 2026-12-26 10:00
+tanggal: 2026-12-25 10:00
 kategori: Iklan
 tag: google ads, aset formulir prospek, webhook, crm, b2b
 kata_kunci: lead form google ads
