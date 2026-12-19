@@ -155,10 +155,22 @@ footer{background:var(--soft);color:var(--mut);margin-top:48px;padding:30px 0;fo
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 @media(max-width:980px){.burger{display:flex}header.top nav{display:none;position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 16px;margin:0;font-size:16px}header.top.open nav{display:flex}header.top nav a{padding:12px 0;border-bottom:1px solid var(--line);border-radius:0}header.top nav a.btn{margin:12px 0 0;text-align:center;border:0;padding:12px 16px;border-radius:12px}}
 @media(max-width:640px){body{font-size:16.5px}.hero{padding:34px 22px;border-radius:22px}.hero h1{font-size:36px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}"""
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.st{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;font-size:13px;color:#64748b;min-height:20px}.st span{display:inline-flex;align-items:center;gap:5px}.st svg{flex:0 0 auto}
+.eng{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:18px 0 6px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--soft);font-size:14px;color:#475569}
+.eng .sts{display:flex;flex-wrap:wrap;gap:4px 16px}.eng .sts span{display:inline-flex;align-items:center;gap:6px}
+.eng .acts{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.eng button,.eng .sh{font:600 13px/1 'Plus Jakarta Sans',system-ui,sans-serif;display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;text-decoration:none}
+.eng button:hover,.eng .sh:hover{border-color:#ffc99a;box-shadow:0 0 0 3px rgba(255,138,43,.12)}
+.eng button.on{background:#fff1e6;border-color:var(--or);color:var(--or2)}.eng button.on svg{fill:var(--or2)}
+.eng b{font-weight:600}
+@media(max-width:560px){.eng .acts{margin-left:0}}
+"""
 
 import hashlib
+STATS_JS = '(function(){\nvar U=\'https://vrltgixuokzuoykjfyoe.supabase.co\',K=\'sb_publishable_6iiwwcUYaFgghihxp4_LtA_puIOkEcG\';\nvar bot=!!navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview/i.test(navigator.userAgent||\'\');\nvar H={apikey:K,Authorization:\'Bearer \'+K};\nvar ST={},nf=function(n){try{return Number(n||0).toLocaleString(\'id-ID\')}catch(e){return String(n||0)}};\nvar IC={v:\'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>\',\nl:\'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>\',\ns:\'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>\',\nc:\'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6l5 1a2 2 0 0 1 2 2v3a5 5 0 0 1-5 5h-3a5 5 0 0 1-4-2l-4-5a2 2 0 0 1 3-2l2 2"/></svg>\'};\nfunction line(x){x=x||{};return \'<span title="Dilihat">\'+IC.v+nf(x.views)+\'</span><span title="Klik">\'+IC.c+nf(x.clicks)+\'</span><span title="Disukai">\'+IC.l+nf(x.likes)+\'</span><span title="Dibagikan">\'+IC.s+nf(x.shares)+\'</span>\'}\nfunction paint(){\n document.querySelectorAll(\'.st[data-slug]\').forEach(function(e){e.innerHTML=line(ST[e.getAttribute(\'data-slug\')])});\n document.querySelectorAll(\'.eng[data-slug]\').forEach(function(e){var sl=e.getAttribute(\'data-slug\'),x=ST[sl]||{};\n  var set=function(k,v){var n=e.querySelector(\'[data-n="\'+k+\'"]\');if(n)n.textContent=nf(v)};\n  set(\'views\',x.views);set(\'clicks\',x.clicks);set(\'likes\',x.likes);set(\'shares\',x.shares);\n  var lb=e.querySelector(\'[data-like]\');if(lb){var on=liked(sl);lb.setAttribute(\'aria-pressed\',on);lb.classList.toggle(\'on\',on)}});\n}\nfunction liked(sl){try{return localStorage.getItem(\'bl_like_\'+sl)===\'1\'}catch(e){return false}}\nfunction once(k){try{if(sessionStorage.getItem(k))return false;sessionStorage.setItem(k,\'1\')}catch(e){}return true}\nfunction hit(sl,kind){\n var x=ST[sl]=ST[sl]||{views:0,likes:0,shares:0,clicks:0};\n if(kind===\'view\')x.views++;else if(kind===\'click\')x.clicks++;else if(kind===\'share\')x.shares++;else if(kind===\'like\')x.likes++;else if(kind===\'unlike\')x.likes=Math.max(0,x.likes-1);\n paint();if(bot)return;\n try{fetch(U+\'/rest/v1/rpc/blog_hit\',{method:\'POST\',keepalive:true,headers:{apikey:K,Authorization:\'Bearer \'+K,\'Content-Type\':\'application/json\'},body:JSON.stringify({p_slug:sl,p_kind:kind})}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.slug){ST[d.slug]=d;paint()}}).catch(function(){})}catch(e){}\n}\nfunction load(){\n return fetch(U+\'/rest/v1/blog_stats?select=slug,views,likes,shares,clicks\',{headers:H}).then(function(r){return r.ok?r.json():[]}).then(function(a){a.forEach(function(d){ST[d.slug]=d})}).catch(function(){});\n}\nfunction init(){\n var eng=document.querySelector(\'.eng[data-slug]\');\n load().then(function(){\n  if(eng){var sl=eng.getAttribute(\'data-slug\');if(once(\'bl_v_\'+sl))hit(sl,\'view\');else paint()}else paint();\n });\n document.addEventListener(\'click\',function(ev){\n  var t=ev.target.closest?ev.target.closest(\'a.card[data-slug],[data-like],[data-share]\'):null;if(!t)return;\n  var sl=t.getAttribute(\'data-slug\')||(t.closest(\'.eng\')||{getAttribute:function(){}}).getAttribute(\'data-slug\');if(!sl)return;\n  if(t.matches(\'a.card\')){if(once(\'bl_c_\'+sl))hit(sl,\'click\');return}\n  if(t.hasAttribute(\'data-like\')){var on=liked(sl);try{localStorage.setItem(\'bl_like_\'+sl,on?\'0\':\'1\')}catch(e){}hit(sl,on?\'unlike\':\'like\');return}\n  if(t.hasAttribute(\'data-share\')){\n   var kind=t.getAttribute(\'data-share\'),eg=t.closest(\'.eng\'),url=eg.getAttribute(\'data-url\'),title=eg.getAttribute(\'data-title\');\n   if(kind===\'copy\'){ev.preventDefault();var done=function(){t.querySelector(\'b\').textContent=\'Tersalin\';setTimeout(function(){t.querySelector(\'b\').textContent=\'Salin tautan\'},1800);hit(sl,\'share\')};\n    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,function(){});else{var i=document.createElement(\'input\');i.value=url;document.body.appendChild(i);i.select();try{document.execCommand(\'copy\');done()}catch(e){}i.remove()}return}\n   if(kind===\'native\'){ev.preventDefault();if(navigator.share)navigator.share({title:title,url:url}).then(function(){hit(sl,\'share\')}).catch(function(){});return}\n   hit(sl,\'share\');\n  }\n });\n var nb=document.querySelector(\'[data-share="native"]\');if(nb&&!navigator.share)nb.remove();\n}\nif(document.readyState===\'loading\')document.addEventListener(\'DOMContentLoaded\',init);else init();\n})();\n'
 CSS_V = hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8]
+STATS_V = hashlib.md5(STATS_JS.encode("utf-8")).hexdigest()[:8]
 
 def head(title, desc, canon, og_type="website", extra="", img=None):
     img = img or f"{BASE}/aset/og.png"
@@ -178,11 +190,11 @@ def head(title, desc, canon, og_type="website", extra="", img=None):
 
 def foot():
     y = datetime.now(WIB).year
-    return f"""<footer><div class="wrap"><div>© {y} {BRAND}. {TAGLINE}.</div><div><a href="{MAIN}/">bikininaja.com</a> · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Peta situs</a></div></div></footer></body></html>"""
+    return f"""<footer><div class="wrap"><div>© {y} {BRAND}. {TAGLINE}.</div><div><a href="{MAIN}/">bikininaja.com</a> · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Peta situs</a></div></div></footer><script defer src="/aset/stats.js?v={STATS_V}"></script></body></html>"""
 
 def card(a, h="h2"):
     m = a["meta"]
-    return f"""<a class="card" href="/{a['slug']}/"><div class="meta"><span class="pill">{esc(m['kategori'])}</span><span>{tgl_id(a['dt'])}</span><span>{max(1, round(a['n']/200))} menit baca</span></div><{h}>{esc(m['judul'])}</{h}><p>{esc(m['ringkas'])}</p></a>"""
+    return f"""<a class="card" data-slug="{a['slug']}" href="/{a['slug']}/"><div class="meta"><span class="pill">{esc(m['kategori'])}</span><span>{tgl_id(a['dt'])}</span><span>{max(1, round(a['n']/200))} menit baca</span></div><{h}>{esc(m['judul'])}</{h}><p>{esc(m['ringkas'])}</p><div class="st" data-slug="{a['slug']}"></div></a>"""
 
 def page_title(j): return j if len(j) > 47 else f"{j} | {BRAND}"
 
@@ -226,10 +238,19 @@ def article_page(a, arts):
     if rel: rel_html = '<section class="rel"><h2>Baca juga</h2><div class="grid">' + "".join(card(b, "h3") for b in rel) + "</div></section>"
     upd = f' · diperbarui {tgl_id(a["upd"])}' if a["upd"].date() != a["dt"].date() else ""
     cta = f"""<aside class="cta"><div><h3>Mau dibikinin langsung?</h3><p>Ceritakan kebutuhan Anda, kami kerjakan sampai jalan dan rawat setelahnya. Chat dulu, harga disesuaikan kebutuhan Anda.</p></div><a class="btn" href="{MAIN}/">Pesan sekarang</a></aside>"""
+    sh = "https://blog.bikininaja.com/" + slug + "/"
+    from urllib.parse import quote as _q
+    eng_tpl = f'''<div class="eng" data-slug="{slug}" data-url="{canon}" data-title="{esc(m['judul'])}"><div class="sts"><span title="Dilihat">__V__<b data-n="views">0</b> dilihat</span><span title="Dibuka dari daftar artikel">__C__<b data-n="clicks">0</b> klik</span><span title="Disukai">__L__<b data-n="likes">0</b> suka</span><span title="Dibagikan">__S__<b data-n="shares">0</b> dibagikan</span></div><div class="acts"><button type="button" data-like aria-pressed="false">__L__<span>Suka</span></button><a class="sh" data-share="wa" target="_blank" rel="noopener" href="https://wa.me/?text={_q(m['judul'] + ' ' + canon)}">WhatsApp</a><a class="sh" data-share="fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={_q(canon)}">Facebook</a><a class="sh" data-share="li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url={_q(canon)}">LinkedIn</a><button type="button" data-share="copy"><b>Salin tautan</b></button><button type="button" data-share="native">Bagikan</button></div></div>'''
+    ICV = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>'
+    ICL = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>'
+    ICS = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>'
+    ICC = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a2 2 0 0 1 4 0v6l5 1a2 2 0 0 1 2 2v3a5 5 0 0 1-5 5h-3a5 5 0 0 1-4-2l-4-5a2 2 0 0 1 3-2l2 2"/></svg>'
+    eng = eng_tpl.replace("__V__", ICV).replace("__C__", ICC).replace("__L__", ICL).replace("__S__", ICS)
+    eng2 = ""
     body = f"""{head(page_title(m['judul']), m['ringkas'], canon, 'article', extra)}
 <article><p class="crumb"><a href="/">Blog</a> › <a href="/kategori/{slugify(m['kategori'])}/">{esc(m['kategori'])}</a></p>
 <h1>{esc(m['judul'])}</h1><div class="meta"><span>{tgl_id(a['dt'])}{upd}</span><span>{max(1, round(a['n']/200))} menit baca</span><span>Oleh {BRAND}</span></div>
-{toc_html}{h}{cta}</article>{rel_html}{foot()}"""
+{eng}{toc_html}{h}{eng2}{cta}</article>{rel_html}{foot()}"""
     return body
 
 def list_page(arts, title, desc, canon_path, heading, sub, page=1, pages=1, base_path="/"):
@@ -258,6 +279,7 @@ def main():
     (OUT / "aset" / "favicon.png").write_bytes(base64.b64decode(FAV_B64))
     (OUT / "aset" / "og.png").write_bytes(base64.b64decode(OG_B64))
     (OUT / "aset" / "blog.css").write_text(CSS, encoding="utf-8")
+    (OUT / "aset" / "stats.js").write_text(STATS_JS, encoding="utf-8")
     if (ROOT / "CNAME").exists(): shutil.copy(ROOT / "CNAME", OUT / "CNAME")
     arts, skipped = load()
     for a in arts: write(f"{a['slug']}/index.html", article_page(a, arts))
