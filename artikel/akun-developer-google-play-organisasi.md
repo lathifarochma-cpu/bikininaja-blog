@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: google play console, d-u-n-s, aplikasi android, play store, verifikasi developer
 kata_kunci: akun developer google play organisasi
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Akun developer Google Play organisasi adalah jenis akun Play Console untuk perusahaan atau lembaga, dan Google menyarankan jenis ini bila akun dibuat untuk organisasi atau bisnis. Bedanya dengan akun pribadi ada di identitas: akun organisasi wajib punya nomor D-U-N-S, data nama dan alamat perusahaan harus sama persis dengan profil di Dun & Bradstreet, dan perlu website serta nomor telepon resmi organisasi. Sebagai gantinya, aplikasi tayang atas nama perusahaan, bukan atas nama pribadi karyawan atau vendor.
