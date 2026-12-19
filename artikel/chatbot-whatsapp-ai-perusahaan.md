@@ -16,18 +16,22 @@ Artikel ini untuk pemilik dan manajer perusahaan yang menerima banyak pertanyaan
 
 ## Aturan Meta tentang penyedia AI di WhatsApp
 
-Sejak 15 Januari 2026, ketentuan WhatsApp Business Solution berubah untuk pihak yang disebut "AI Providers". Menurut [halaman Meta tentang kebijakan untuk AI Providers di WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers), yang dimaksud adalah penyedia dan pengembang teknologi kecerdasan buatan atau machine learning, seperti model bahasa besar, platform AI generatif, dan asisten AI serba guna. Halaman yang sama menyebut AI Providers hanya diizinkan menawarkan asisten AI serba guna di WhatsApp Business Platform di wilayah yang secara hukum mewajibkan Meta mengizinkannya.
+Sejak 15 Januari 2026, ketentuan WhatsApp Business Platform membatasi pihak yang disebut "AI Providers". Menurut [halaman Meta tentang kebijakan untuk AI Providers di WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers), yang dimaksud adalah penyedia dan pengembang teknologi kecerdasan buatan atau machine learning, seperti model bahasa besar, platform AI generatif, dan asisten AI serba guna. Halaman yang sama menyebut AI Providers hanya boleh menawarkan asisten AI serba guna di WhatsApp Business Platform di negara yang secara hukum mewajibkan Meta mengizinkannya.
 
-Lalu bagaimana dengan perusahaan biasa yang memakai AI untuk melayani pelanggannya sendiri? Menurut kutipan ketentuan yang dimuat TechCrunch, larangan itu berlaku ketika teknologi AI menjadi fungsi utama yang ditawarkan, bukan fungsi pendukung atau tambahan. Dalam laporan yang sama, Meta menyatakan perubahan ini tidak memengaruhi bisnis yang memakai AI untuk melayani pelanggan di WhatsApp, dengan contoh perusahaan perjalanan yang menjalankan bot layanan pelanggan.
+Lalu bagaimana dengan perusahaan biasa yang memakai AI untuk melayani pelanggannya sendiri? Jawabannya ada di pasal 4.7 [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform) (versi yang diubah terakhir 23 September 2026). Larangan bagi AI Providers berlaku ketika teknologi AI itu menjadi fungsi utama yang ditawarkan, bukan fungsi tambahan atau pendukung, dan penilaiannya sepenuhnya di tangan Meta. Pasal yang sama juga menyebut perusahaan boleh memakai AI Provider sebagai Solution Provider, yaitu vendor yang menjalankan WhatsApp Business Platform atas nama perusahaan.
 
-| Jenis penggunaan | Gambaran | Posisi menurut sumber di atas |
+| Jenis penggunaan | Gambaran | Posisi menurut ketentuan Meta |
 |---|---|---|
 | Asisten AI serba guna | Nomor WhatsApp yang menawarkan AI untuk menjawab apa saja, sebagai produknya sendiri | Dibatasi sejak 15 Januari 2026 |
-| AI untuk keperluan bisnis | Bot yang menjawab soal produk, pesanan, jadwal, atau penawaran perusahaan Anda | Menurut Meta tidak terdampak |
+| AI untuk keperluan bisnis | Bot yang menjawab soal produk, pesanan, jadwal, atau penawaran perusahaan Anda | AI hanya fungsi pendukung, bukan produk utama |
 
 Halaman Meta juga mengatur harga khusus pesan service untuk AI Providers di sejumlah negara yang tercantum di sana. Untuk biaya pesan WhatsApp secara umum, lihat artikel [WhatsApp Business API untuk perusahaan](/whatsapp-business-api-untuk-perusahaan/).
 
-Catatan penting: ketentuan ini bisa berubah. Baca langsung WhatsApp Business Solution Terms di situs WhatsApp dan halaman Meta di atas sebelum memutuskan, dan diskusikan dengan konsultan hukum bila penggunaan Anda berada di wilayah abu-abu, misalnya bot yang juga menjawab pertanyaan umum di luar bisnis Anda.
+### Data percakapan tidak boleh dipakai melatih AI lain
+
+Bagian ini sering terlewat. Menurut pasal 4.7 yang sama, bila vendor Anda adalah AI Provider, Anda tidak boleh membiarkan data dari WhatsApp Business Platform, termasuk bentuk anonim, agregat, atau turunannya, dipakai untuk membuat, melatih, atau meningkatkan model AI. Pengecualiannya: data boleh dipakai untuk fine-tuning model AI yang khusus dipakai perusahaan Anda sendiri, selama data itu tidak ikut melatih model AI lain. Tanyakan hal ini ke vendor dan tuangkan di kontrak.
+
+Catatan penting: ketentuan ini bisa berubah. Baca langsung kedua halaman Meta di atas sebelum memutuskan, dan diskusikan dengan konsultan hukum bila penggunaan Anda berada di wilayah abu-abu, misalnya bot yang juga menjawab pertanyaan umum di luar bisnis Anda.
 
 ## Aturan otomatisasi di Kebijakan Pesan Bisnis WhatsApp
 
@@ -95,7 +99,7 @@ Kerangka hukumnya di Indonesia dibahas di artikel [UU PDP untuk website perusaha
 
 ## Pertanyaan yang sering muncul
 
-**Apakah perusahaan masih boleh memakai chatbot WhatsApp AI setelah aturan 15 Januari 2026?** Menurut laporan TechCrunch, Meta menyatakan perubahan itu tidak memengaruhi bisnis yang memakai AI untuk melayani pelanggannya. Pembatasan ditujukan pada penyedia asisten AI serba guna. Tetap baca ketentuan resminya karena bisa berubah.
+**Apakah perusahaan masih boleh memakai chatbot WhatsApp AI setelah aturan 15 Januari 2026?** Menurut pasal 4.7 Meta Terms for WhatsApp Business Platform, larangan berlaku untuk AI Providers ketika AI menjadi fungsi utama yang ditawarkan. Bot yang hanya mendukung layanan bisnis Anda berada di luar sasaran itu, tetapi penilaian akhirnya ada di tangan Meta.
 
 **Apakah chatbot wajib bisa mengalihkan ke manusia?** Kebijakan Pesan Bisnis WhatsApp mewajibkan jalur eskalasi saat memakai otomatisasi, dan pengalihan ke agen manusia di dalam chat adalah salah satu pilihannya.
 

@@ -20,6 +20,15 @@ Prospek B2B jarang hanya menghubungi satu pemasok. Pembeli yang sedang mencari k
 
 Masalah ini sudah lama diteliti. Artikel [The Short Life of Online Sales Leads di Harvard Business Review](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) (2011) membahas apakah perusahaan menangani pertanyaan calon pelanggan dari internet dengan efektif, dan menyimpulkan bahwa sebagian besar perusahaan tidak merespons cukup cepat.
 
+Data yang lebih baru datang dari [studi waktu respon lead B2B oleh Workato](https://workato.com/the-connector/lead-response-time-study) yang terbit Maret 2026. Tim mereka mengisi formulir permintaan demo di 114 perusahaan B2B, lalu mencatat seberapa cepat tiap perusahaan membalas. Temuan utamanya:
+
+- Lebih dari 99% perusahaan tidak merespons dalam 5 menit. Hanya 1 dari 114 perusahaan yang mengirim email personal dalam 5 menit.
+- Rata-rata balasan email datang setelah 11 jam 54 menit, dan hampir 1 dari 5 perusahaan tidak membalas lewat email sama sekali.
+- Hanya 31% perusahaan yang menelepon prospek, rata-rata setelah 14 jam 29 menit.
+- Perusahaan tanpa alat pembagian lead butuh hampir 13 jam untuk merespons, sedangkan yang memakai alat pembagian lead rata-rata 3 jam 32 menit.
+
+Studi ini dilakukan oleh vendor otomatisasi dengan sampel 114 perusahaan, jadi anggap sebagai gambaran, bukan patokan untuk industri Anda. Pesannya tetap jelas: respon cepat masih jarang, sehingga perusahaan yang membalas dalam hitungan menit punya peluang tampil beda.
+
 Di luar penelitian, logikanya sederhana. Saat prospek mengisi formulir, kebutuhannya sedang hangat dan perhatiannya sedang tertuju pada masalah itu. Beberapa jam kemudian, ia mungkin sudah rapat, menerima penawaran lain, atau menunda keputusan.
 
 Kecepatan juga berdampak ke anggaran iklan. Setiap prospek dari iklan sudah dibayar. Kalau prospek itu dibiarkan menunggu terlalu lama, biaya iklannya terbuang walaupun kampanyenya sendiri berjalan baik.
