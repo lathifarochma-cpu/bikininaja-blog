@@ -12,7 +12,7 @@ status: draf
 
 Gemini untuk perusahaan sebaiknya dipakai lewat akun Google Workspace milik perusahaan, bukan lewat akun Gmail pribadi karyawan. Di edisi Workspace yang memenuhi syarat, Google menyatakan data pelanggan tidak dipakai untuk melatih model tanpa izin, isi kerja tidak ditinjau manusia di luar organisasi, dan admin bisa mengatur siapa yang boleh memakai Gemini. Yang tetap jadi tugas perusahaan: menentukan data apa yang boleh dimasukkan, dan memastikan hasil AI dicek orang sebelum dipakai.
 
-Topik ini sedang dicari banyak orang. "Gemini AI" masuk urutan ketiga daftar Tren Teratas [Google Year in Search 2026 Indonesia](https://ppc.land/dollar-exchange-rate-ranks-second-in-indonesias-2026-google-trends/). Artikel ini untuk pemilik dan manajer perusahaan yang karyawannya sudah memakai Gemini, atau sedang menimbang untuk mulai.
+Topik ini sedang dicari banyak orang. "Gemini AI" masuk urutan ketiga daftar Tren Teratas [Google Year in Search 2026 Indonesia](https://ppc.land/dollar-exchange-rate-ranks-second-in-indonesias-2026-google-trends/). Minatnya belum turun: di Google Trends, "gemini" masih masuk daftar Sedang Trending Indonesia dengan lebih dari 20 ribu penelusuran dalam tujuh hari terakhir (dilihat 23 Desember 2026). Artikel ini untuk pemilik dan manajer perusahaan yang karyawannya sudah memakai Gemini, atau sedang menimbang untuk mulai.
 
 ## Gemini untuk perusahaan: akun pribadi dan akun kantor berbeda
 
