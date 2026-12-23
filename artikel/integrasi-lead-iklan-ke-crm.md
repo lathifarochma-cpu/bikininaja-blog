@@ -57,7 +57,7 @@ Integrasi bukan hanya soal memindahkan nama dan nomor telepon. Simpan juga infor
 - **Status penjualan.** Prospek baru, sudah dihubungi, lolos kualifikasi, penawaran, kontrak, atau tidak cocok.
 - **Pemilik prospek.** Siapa di tim sales yang bertanggung jawab.
 
-Dengan data ini, laporan bisa menunjukkan bukan hanya berapa prospek yang masuk, tetapi berapa yang menjadi penjualan. Untuk Google Ads, data status ini bisa dikirim kembali lewat [konversi offline Google Ads](/konversi-offline-google-ads/), dan untuk laporan manajemen bisa ditampilkan di [dashboard laporan marketing](/dashboard-laporan-marketing-looker-studio/).
+Dengan data ini, laporan bisa menunjukkan bukan hanya berapa prospek yang masuk, tetapi berapa yang menjadi penjualan. Untuk Google Ads, data status ini bisa dikirim kembali lewat [konversi offline Google Ads](/konversi-offline-google-ads/), dan untuk laporan manajemen bisa ditampilkan di [dashboard laporan marketing](/dashboard-laporan-marketing-looker-studio/). Daftar pelanggan di CRM yang dikumpulkan dengan izin juga bisa dipakai di Google Ads lewat [Customer Match](/customer-match-google-ads/).
 
 ## Kalau belum punya CRM
 

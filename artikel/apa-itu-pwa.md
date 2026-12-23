@@ -1,16 +1,17 @@
 ---
-judul: Apa Itu PWA? Aplikasi Web yang Bisa Dipasang di HP
-ringkas: Apa itu PWA, kapan cocok untuk UMKM, syarat agar bisa dipasang di HP, dan bedanya dengan aplikasi Play Store. Panduan singkat sebelum bikin aplikasi.
+judul: Apa Itu PWA? Arti PWA App dan Bedanya dengan Aplikasi Biasa
+ringkas: Apa itu PWA app, kapan cocok dipakai usaha, syarat agar bisa dipasang di HP, dan bedanya dengan aplikasi Play Store. Panduan sebelum bikin aplikasi.
 slug: apa-itu-pwa
 tanggal: 2026-12-16 15:00
 kategori: Aplikasi
 tag: pwa, progressive web app, aplikasi umkm, aplikasi web, play store
 kata_kunci: apa itu pwa
 penulis: BikininAja
+diperbarui: 2026-12-23 21:30
 status: terbit
 ---
 
-PWA (Progressive Web App) adalah aplikasi yang dibuat dengan teknologi web, tapi bisa dipasang di HP atau laptop dan dipakai seperti aplikasi biasa: punya ikon di layar utama, terbuka di jendela sendiri tanpa bilah alamat browser, dan bisa tetap berjalan saat sinyal lemah atau tanpa internet bila dirancang untuk itu. Satu PWA bisa dipakai di Android, iPhone, dan komputer dari satu kode yang sama. Untuk banyak UMKM, PWA adalah cara paling hemat untuk punya aplikasi sendiri sebelum memutuskan masuk Play Store.
+PWA (Progressive Web App) adalah aplikasi yang dibuat dengan teknologi web, tapi bisa dipasang di HP atau laptop dan dipakai seperti aplikasi biasa: punya ikon di layar utama, terbuka di jendela sendiri tanpa bilah alamat browser, dan bisa tetap berjalan saat sinyal lemah atau tanpa internet bila dirancang untuk itu. Satu PWA bisa dipakai di Android, iPhone, dan komputer dari satu kode yang sama. Untuk banyak usaha, PWA adalah cara paling hemat untuk punya aplikasi sendiri sebelum memutuskan masuk Play Store.
 
 Artikel ini menjelaskan apa itu PWA dengan bahasa sederhana, kapan pilihan ini masuk akal, syarat teknisnya, dan bedanya dengan aplikasi yang dipasang lewat Play Store.
 
@@ -24,7 +25,7 @@ Panduan [web.dev tentang Progressive Web Apps](https://web.dev/articles/what-are
 - **Andal (reliable):** tetap cepat dan bisa diandalkan walau koneksi lambat, dan memberi tahu pengguna kalau ada permintaan yang gagal.
 - **Bisa dipasang (installable):** setelah dipasang, aplikasi terbuka di jendela sendiri dan bisa dibuka dari layar utama, dock, atau taskbar.
 
-## Contoh pemakaian PWA untuk UMKM
+## Contoh PWA app untuk usaha dan tim kerja
 
 PWA cocok untuk alat kerja sehari-hari yang dipakai tim kecil atau pelanggan setia. Beberapa contoh yang umum:
 

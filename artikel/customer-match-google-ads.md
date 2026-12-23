@@ -5,12 +5,13 @@ slug: customer-match-google-ads
 tanggal: 2026-12-18 17:00
 kategori: Iklan
 tag: customer match, google ads, data pihak pertama, retargeting, b2b
-kata_kunci: customer match google ads
+kata_kunci: customer match
 penulis: BikininAja
+diperbarui: 2026-12-23 21:30
 status: terbit
 ---
 
-Customer Match Google Ads adalah fitur untuk mengunggah daftar data pelanggan yang Anda kumpulkan sendiri, misalnya email dari CRM, lalu memakainya untuk menampilkan iklan kepada pelanggan yang cocok saat mereka masuk ke akun Google, atau justru mengecualikan mereka dari kampanye. Semua pengiklan yang patuh kebijakan bisa memakainya untuk pengamatan (observation) dan pengecualian. Untuk penargetan dan penyesuaian tawaran manual, Google mensyaratkan riwayat akun 90 hari dan total belanja seumur akun lebih dari 50.000 dolar AS.
+Customer Match adalah fitur Google Ads untuk mengunggah daftar data pelanggan yang Anda kumpulkan sendiri, misalnya email dari CRM, lalu memakainya untuk menampilkan iklan kepada pelanggan yang cocok saat mereka masuk ke akun Google, atau justru mengecualikan mereka dari kampanye. Semua pengiklan yang patuh kebijakan bisa memakainya untuk pengamatan (observation) dan pengecualian. Untuk penargetan dan penyesuaian tawaran manual, Google mensyaratkan riwayat akun 90 hari dan total belanja seumur akun lebih dari 50.000 dolar AS.
 
 Artikel ini untuk perusahaan yang sudah punya basis pelanggan atau daftar prospek yang cukup besar dan ingin memakainya dengan benar di Google Ads.
 
@@ -99,6 +100,8 @@ Tentukan juga siapa di perusahaan yang boleh mengunggah daftar, karena file ini 
 - **Materi iklan terlalu personal.** Iklan tidak boleh terkesan mengetahui data pribadi penontonnya.
 
 ## Pertanyaan yang sering muncul
+
+**Apa itu Customer Match?** Customer Match adalah fitur Google Ads yang memakai daftar data pelanggan milik Anda sendiri, misalnya email dari CRM, untuk menampilkan iklan kepada pelanggan yang cocok atau mengecualikan mereka dari kampanye.
 
 **Apakah boleh mengunggah daftar yang dibeli dari pihak lain?** Tidak. Itu bertentangan dengan aturan data pihak pertama. Pakai data pelanggan yang Anda kumpulkan sendiri.
 

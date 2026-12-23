@@ -1,12 +1,13 @@
 ---
-judul: Pesan Otomatis WhatsApp Business: Cara Setel untuk UMKM
-ringkas: Pesan otomatis WhatsApp Business bisa disetel tanpa aplikasi tambahan: sambutan, di luar jam kerja, dan balasan cepat. Ini langkah dan contohnya.
+judul: Pesan Otomatis WhatsApp Business di Luar Jam Kerja
+ringkas: Pesan otomatis WhatsApp Business di luar jam kerja, pesan sambutan, dan balasan cepat bisa disetel tanpa aplikasi tambahan. Ini langkah dan contohnya.
 slug: pesan-otomatis-whatsapp-business
 tanggal: 2026-12-14 13:10
 kategori: Otomatisasi
 tag: whatsapp business, otomatisasi, balasan cepat, layanan pelanggan
 kata_kunci: pesan otomatis whatsapp business
 penulis: BikininAja
+diperbarui: 2026-12-23 21:30
 status: terbit
 ---
 
@@ -104,6 +105,10 @@ Aplikasi WhatsApp Business cukup untuk banyak usaha yang dibalas oleh satu atau 
 Untuk kebutuhan seperti ini, biasanya dipakai WhatsApp Business Platform (API) lewat penyedia layanan atau aplikasi inbox. Perlu diingat, platform ini punya aturan biaya sendiri. Menurut halaman harga resmi WhatsApp Business Platform di situs pengembang Meta (per Desember 2026), sejak 1 Juli 2025 Meta menagih per pesan templat sesuai kategori dan negara, sementara pesan non-templat di dalam jendela 24 jam setelah pelanggan mengirim pesan tidak dikenai biaya. Cek halaman resminya sebelum memutuskan, karena aturan ini bisa berubah.
 
 ## Pertanyaan yang sering muncul
+
+**Bagaimana cara membuat chat otomatis di WA bisnis?** Buka menu Alat Bisnis (Tools) di aplikasi WhatsApp Business, lalu setel pesan sambutan, pesan di luar jam kerja, dan balasan cepat. Langkah lengkapnya ada di bagian cara menyetel di atas.
+
+**Kapan pesan di luar jam kerja dikirim?** Sesuai jadwal yang Anda pilih saat menyetelnya. Pilih jadwal di luar jam buka supaya pelanggan yang menghubungi saat jam kerja tidak menerima pesan bahwa Anda sedang tutup.
 
 **Berapa panjang pesan sambutan yang baik?** Cukup dua sampai tiga kalimat. Pelanggan ingin bertanya, bukan membaca brosur.
 

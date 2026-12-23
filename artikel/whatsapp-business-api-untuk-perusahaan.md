@@ -1,12 +1,13 @@
 ---
-judul: WhatsApp Business API untuk Perusahaan: Cara Kerja dan Biaya
+judul: WhatsApp Business API di Indonesia: Cara Kerja dan Biaya
 ringkas: WhatsApp Business API untuk perusahaan memungkinkan banyak agen, integrasi CRM, dan pesan template. Ini cara kerja, kategori biaya, dan kapan beralih.
 slug: whatsapp-business-api-untuk-perusahaan
 tanggal: 2026-12-17 12:00
 kategori: Otomatisasi
 tag: whatsapp business api, whatsapp business platform, cloud api, crm, layanan pelanggan
-kata_kunci: whatsapp business api untuk perusahaan
+kata_kunci: whatsapp business api
 penulis: BikininAja
+diperbarui: 2026-12-23 21:30
 status: terbit
 ---
 
@@ -91,6 +92,8 @@ Sebelum memilih, siapkan:
 - **Tanpa aturan penanganan.** Banyak agen di satu nomor tetap butuh pembagian tugas dan standar waktu respons.
 
 ## Pertanyaan yang sering muncul
+
+**Berapa biaya WhatsApp Business API di Indonesia?** Biaya dihitung per pesan yang terkirim, menurut kategori pesan dan kode negara nomor penerima. Untuk penerima bernomor Indonesia (+62), lihat tarif Indonesia di halaman harga resmi Meta, karena angkanya bisa berubah.
 
 **Kapan perusahaan perlu pindah ke WhatsApp Business API?** Saat aplikasi WhatsApp Business di ponsel tidak lagi cukup untuk volume, tim pembalas, atau otomatisasi. Tanda-tandanya dibahas di bagian awal artikel.
 
