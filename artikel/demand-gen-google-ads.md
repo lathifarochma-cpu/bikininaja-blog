@@ -2,7 +2,7 @@
 judul: Demand Gen Google Ads: Kapan Cocok untuk Perusahaan B2B
 ringkas: Demand Gen Google Ads menayangkan iklan gambar dan video di YouTube, Discover, dan Gmail. Pahami penempatan, audiens, dan bedanya dengan Performance Max.
 slug: demand-gen-google-ads
-tanggal: 2026-12-31 15:00
+tanggal: 2027-01-01 08:00
 kategori: Iklan
 tag: google ads, youtube ads, audiens serupa, performance max, b2b
 kata_kunci: demand gen google ads

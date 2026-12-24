@@ -2,7 +2,7 @@
 judul: Mobile First Indexing: Daftar Periksa Website Perusahaan
 ringkas: Mobile first indexing berarti Google menilai versi seluler website Anda. Pakai daftar periksa ini agar konten dan metadata seluler tidak dipangkas.
 slug: mobile-first-indexing
-tanggal: 2026-12-31 08:00
+tanggal: 2026-12-31 12:00
 kategori: Website
 tag: seo teknis, website seluler, desain responsif, data terstruktur, search console
 kata_kunci: mobile first indexing

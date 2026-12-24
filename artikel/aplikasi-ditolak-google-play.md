@@ -2,7 +2,7 @@
 judul: Aplikasi Ditolak Google Play: Penyebab dan Cara Banding
 ringkas: Aplikasi ditolak Google Play biasanya karena metadata, izin, data safety, fungsi minim, atau akses peninjau. Ini cara membaca dan memperbaikinya.
 slug: aplikasi-ditolak-google-play
-tanggal: 2026-12-31 17:00
+tanggal: 2027-01-01 10:00
 kategori: Aplikasi
 tag: google play console, kebijakan google play, keamanan data, izin aplikasi, banding
 kata_kunci: aplikasi ditolak google play

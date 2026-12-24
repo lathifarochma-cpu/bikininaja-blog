@@ -2,7 +2,7 @@
 judul: Template Utility WhatsApp: Notifikasi Pesanan Otomatis
 ringkas: Template utility WhatsApp dipakai untuk notifikasi pesanan, pengiriman, tagihan, dan servis. Pahami aturan kategori Meta, cara biaya, dan contoh alurnya.
 slug: template-utility-whatsapp
-tanggal: 2026-12-31 12:00
+tanggal: 2026-12-31 17:00
 kategori: Otomatisasi
 tag: whatsapp business platform, templat pesan, notifikasi pesanan, otomatisasi, cloud api
 kata_kunci: template utility whatsapp

@@ -2,7 +2,7 @@
 judul: Cara Membuat UTM yang Rapi untuk Iklan dan Kampanye
 ringkas: Cara membuat UTM yang konsisten untuk iklan Meta, LinkedIn, email, dan WhatsApp, plus aturan penamaan tim dan cara melihat hasilnya di GA4.
 slug: cara-membuat-utm
-tanggal: 2026-12-31 10:00
+tanggal: 2026-12-31 15:00
 kategori: Iklan
 tag: utm, google analytics 4, pelacakan kampanye, auto-tagging, laporan marketing
 kata_kunci: cara membuat utm

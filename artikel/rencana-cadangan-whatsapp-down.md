@@ -2,12 +2,12 @@
 judul: WhatsApp Down: Rencana Cadangan agar Lead Tetap Masuk
 ringkas: WhatsApp down bisa memutus lead dari iklan dan website. Rencana cadangan untuk perusahaan: jalur kontak kedua, pencatatan lead, dan langkah saat gangguan.
 slug: rencana-cadangan-whatsapp-down
-tanggal: 2027-01-07 08:00
+tanggal: 2026-12-24 10:00
 kategori: Otomatisasi
 tag: whatsapp down, whatsapp business api, lead, rencana cadangan, iklan ke whatsapp
 kata_kunci: whatsapp down
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Saat WhatsApp down, perusahaan yang semua lead-nya masuk lewat WhatsApp kehilangan calon pembeli tanpa sadar: iklan tetap berjalan dan menghabiskan anggaran, tombol chat di website tetap diklik, tetapi pesannya tidak sampai atau tidak bisa dibalas. Rencana cadangannya sederhana dan sebaiknya disiapkan sebelum gangguan berikutnya: sediakan jalur kontak kedua yang tidak bergantung pada WhatsApp, pastikan setiap lead tercatat di satu tempat, pantau status layanan Meta, dan siapkan langkah tim untuk satu sampai dua jam pertama gangguan.
@@ -53,7 +53,7 @@ Formulir paling penting, karena datanya tersimpan di sistem Anda sendiri, bukan 
 
 ### 2. Semua lead tercatat di satu tempat
 
-Lead dari WhatsApp, formulir website, formulir iklan Google, dan formulir instan Meta sebaiknya masuk ke satu daftar yang sama, entah spreadsheet atau CRM. Dengan begitu, saat WhatsApp kembali normal, tim tahu siapa saja yang menghubungi selama gangguan dan siapa yang belum dibalas. Cara menghubungkan formulir iklan ke CRM dibahas di artikel [integrasi lead iklan ke CRM](/integrasi-lead-iklan-ke-crm/), dan pilihan formulir di dalam iklan ada di [lead form Google Ads](/lead-form-google-ads/) dan [formulir instan Meta](/formulir-instan-meta/).
+Lead dari WhatsApp, formulir website, formulir iklan Google, dan formulir instan Meta sebaiknya masuk ke satu daftar yang sama, entah spreadsheet atau CRM. Dengan begitu, saat WhatsApp kembali normal, tim tahu siapa saja yang menghubungi selama gangguan dan siapa yang belum dibalas. Cara menghubungkan formulir iklan ke CRM dibahas di artikel [integrasi lead iklan ke CRM](/integrasi-lead-iklan-ke-crm/), dan pilihan formulir di dalam iklan ada di lead form Google Ads dan formulir instan Meta.
 
 ### 3. Notifikasi internal tidak lewat WhatsApp saja
 

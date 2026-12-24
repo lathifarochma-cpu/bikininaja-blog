@@ -2,12 +2,12 @@
 judul: AI Agent untuk Perusahaan: Beda dengan Chatbot dan Risikonya
 ringkas: AI agent untuk perusahaan bukan sekadar chatbot: AI yang menjalankan langkah kerja. Pahami bedanya, contoh pemakaian, dan risiko yang perlu dijaga.
 slug: ai-agent-untuk-perusahaan
-tanggal: 2027-01-06 17:00
+tanggal: 2026-12-24 12:00
 kategori: Otomatisasi
 tag: ai agent, otomatisasi, kecerdasan buatan, chatbot, keamanan data
 kata_kunci: ai agent untuk perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 AI agent untuk perusahaan adalah sistem AI yang tidak hanya menjawab pertanyaan, tetapi juga menjalankan langkah kerja: membaca data, memakai alat seperti spreadsheet, email, atau CRM, lalu mengambil tindakan untuk mencapai tujuan yang Anda tetapkan. Bedanya dengan chatbot ada di situ. Chatbot menunggu pertanyaan lalu membalas, sedangkan AI agent bisa memecah tugas menjadi beberapa langkah dan mengerjakannya. Karena bisa bertindak, AI agent juga perlu batas akses dan persetujuan manusia untuk tindakan yang berdampak besar.
@@ -36,7 +36,7 @@ Banyak perusahaan sudah memakai salah satu dari tiga hal ini tanpa membedakannya
 
 Baris "Hasil" paling penting untuk dipahami. Otomatisasi berbasis aturan bisa ditebak: data yang sama menghasilkan tindakan yang sama. AI agent tidak selalu begitu. Itu yang membuatnya fleksibel, sekaligus yang membuatnya perlu diawasi.
 
-Kalau Anda ingin memahami dua kolom pertama lebih dalam, baca artikel [chatbot WhatsApp AI untuk perusahaan](/chatbot-whatsapp-ai-perusahaan/) dan [perbandingan Zapier atau Make](/zapier-atau-make/). Cara aplikasi saling mengirim data secara otomatis dijelaskan di artikel [apa itu webhook](/apa-itu-webhook/).
+Kalau Anda ingin memahami dua kolom pertama lebih dalam, pelajari dulu cara kerja chatbot WhatsApp AI dan alat otomatisasi seperti Zapier atau Make. Cara aplikasi saling mengirim data secara otomatis dijelaskan di artikel [apa itu webhook](/apa-itu-webhook/).
 
 ## Contoh pemakaian AI agent untuk perusahaan yang realistis
 
@@ -48,7 +48,7 @@ AI agent paling masuk akal dipakai untuk pekerjaan yang butuh membaca teks tidak
 
 Perhatikan polanya: agen menyiapkan, manusia memutuskan. Pola ini cocok untuk tahap awal karena kesalahan agen berhenti di draf, bukan sampai ke pelanggan.
 
-Kalau perusahaan Anda sudah memakai Google Workspace, sebagian kemampuan ini mulai hadir di Gemini. Pembahasan pengaturan dan perlindungan datanya ada di artikel [Gemini untuk perusahaan](/gemini-untuk-perusahaan/).
+Kalau perusahaan Anda sudah memakai Google Workspace, sebagian kemampuan ini mulai hadir di Gemini.
 
 ## Kenapa topik ini makin sering dibahas di Indonesia
 
