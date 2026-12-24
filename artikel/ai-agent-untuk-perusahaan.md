@@ -71,6 +71,18 @@ Dari panduan OWASP tersebut, ada beberapa pengaman yang bisa langsung diterapkan
 
 Agen yang membaca data calon pembeli atau karyawan memproses data pribadi. UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi memberi pemilik data hak mengajukan keberatan atas keputusan yang hanya didasarkan pada pemrosesan otomatis, termasuk profiling, yang punya akibat hukum atau dampak signifikan (Pasal 10). Pengambilan keputusan otomatis semacam itu juga termasuk pemrosesan berisiko tinggi yang mewajibkan penilaian dampak pelindungan data pribadi (Pasal 34). Bahas dengan tim legal sebelum agen dipakai untuk keputusan yang menyangkut orang. Daftar periksa yang lebih lengkap ada di artikel [UU PDP untuk website perusahaan](/uu-pdp-untuk-website-perusahaan/).
 
+## Contoh terbaru: platform iklan Google mulai membatasi AI agent
+
+Pembatasan juga datang dari pemilik platform. Menurut [laporan The Decoder tanggal 18 Desember 2026](https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/), mulai Januari 2027 Google mewajibkan izin eksplisit untuk AI agent dan browser otonom yang mengakses alat iklannya. Larangan itu mencakup akses otomatis untuk membaca atau mengubah akun, kampanye, atau data iklan. Produk yang disebut adalah Google Ad Manager, platform untuk pemilik media yang menjual ruang iklan, dan Google menyarankan API resmi sebagai gantinya.
+
+Yang perlu dicatat:
+
+- **Google Ads tidak disebut** dalam laporan tersebut.
+- **Halaman resmi belum kami temukan.** Saat artikel ini disusun (24 Desember 2026), kami belum menemukan teks aturan barunya di halaman kebijakan Google yang kami buka. Cek kebijakan resmi Google sebelum mengubah alur kerja tim.
+- **Google Ads punya aturan sendiri untuk integrasi.** Pada 31 Agustus 2026, Google [memperbarui Google Ads Developer Policies](https://developers.google.com/ads/blog/posts/2026/08/making-google-ads-more-secure-with): integrasi harus terhubung langsung ke layanan Google Ads lewat proyek Google Cloud miliknya sendiri.
+
+Pelajarannya: kalau AI agent akan mengelola iklan atau sistem pihak lain, rencanakan lewat API resmi, bukan agen yang mengklik antarmuka web atas nama akun Anda. Jalur resmi lebih aman dan lebih kecil kemungkinannya diblokir saat aturan platform berubah.
+
 ## Kapan otomatisasi biasa sudah cukup
 
 Tidak semua proses butuh AI agent. Otomatisasi berbasis aturan biasanya lebih tepat kalau:
