@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: gemini, google workspace, ai, keamanan data, admin console
 kata_kunci: gemini untuk perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Gemini untuk perusahaan sebaiknya dipakai lewat akun Google Workspace milik perusahaan, bukan lewat akun Gmail pribadi karyawan. Di edisi Workspace yang memenuhi syarat, Google menyatakan data pelanggan tidak dipakai untuk melatih model tanpa izin, isi kerja tidak ditinjau manusia di luar organisasi, dan admin bisa mengatur siapa yang boleh memakai Gemini. Yang tetap jadi tugas perusahaan: menentukan data apa yang boleh dimasukkan, dan memastikan hasil AI dicek orang sebelum dipakai.

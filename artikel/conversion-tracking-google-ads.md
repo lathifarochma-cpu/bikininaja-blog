@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, pelacakan konversi, google tag, enhanced conversions, lead b2b
 kata_kunci: conversion tracking google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Conversion tracking Google Ads adalah cara memberi tahu Google Ads tindakan apa yang dianggap berhasil di website Anda, misalnya formulir permintaan penawaran terkirim, tombol WhatsApp diklik, atau nomor telepon ditekan. Untuk situs yang tujuannya mencari lead, penyiapannya ada tiga bagian: pasang Google tag di semua halaman, buat aksi konversi untuk setiap tindakan penting, lalu tandai mana yang jadi konversi utama untuk bidding. Setelah itu, cek statusnya dengan Tag Assistant sebelum anggaran dinaikkan.

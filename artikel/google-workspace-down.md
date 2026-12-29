@@ -7,7 +7,7 @@ kategori: Website
 tag: google workspace, gmail, gangguan layanan, rencana cadangan, it perusahaan
 kata_kunci: google workspace down
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Saat Google Workspace down, perusahaan yang semua emailnya di Gmail dan semua dokumennya di Drive bisa berhenti bekerja dalam hitungan menit. Gangguan seperti ini tidak bisa dicegah dari sisi Anda, tetapi dampaknya bisa diperkecil: tahu di mana mengecek status resmi, mengaktifkan Gmail offline sebelum dibutuhkan, menyiapkan jalur kontak di luar Google, dan menentukan siapa melakukan apa selama gangguan berlangsung.

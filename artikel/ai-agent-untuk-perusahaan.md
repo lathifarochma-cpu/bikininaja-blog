@@ -7,6 +7,7 @@ kategori: Otomatisasi
 tag: ai agent, otomatisasi, kecerdasan buatan, chatbot, keamanan data
 kata_kunci: ai agent untuk perusahaan
 penulis: BikininAja
+diperbarui: 2026-12-29 09:00
 status: terbit
 ---
 
@@ -73,12 +74,14 @@ Agen yang membaca data calon pembeli atau karyawan memproses data pribadi. UU No
 
 ## Contoh terbaru: platform iklan Google mulai membatasi AI agent
 
-Pembatasan juga datang dari pemilik platform. Menurut [laporan The Decoder tanggal 18 Desember 2026](https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/), mulai Januari 2027 Google mewajibkan izin eksplisit untuk AI agent dan browser otonom yang mengakses alat iklannya. Larangan itu mencakup akses otomatis untuk membaca atau mengubah akun, kampanye, atau data iklan. Produk yang disebut adalah Google Ad Manager, platform untuk pemilik media yang menjual ruang iklan, dan Google menyarankan API resmi sebagai gantinya.
+Pembatasan juga datang dari pemilik platform. Menurut [laporan The Decoder tanggal 18 Desember 2026](https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/), mulai Januari 2027 Google mewajibkan izin eksplisit untuk AI agent dan browser otonom yang mengakses alat iklannya. Larangan itu mencakup akses otomatis untuk membaca atau mengubah akun, kampanye, atau data iklan, dan Google menyarankan API resmi sebagai gantinya.
+
+Pemberitahuan Google kepada pengguna Display & Video 360, seperti [dilaporkan PPC Land](https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/), menyebut aturan ini berlaku untuk enam produk platform Google: Google Ad Manager, Ad Manager 360, Search Ads 360, Display & Video 360, Campaign Manager 360, dan Authorized Buyers.
 
 Yang perlu dicatat:
 
-- **Google Ads tidak disebut** dalam laporan tersebut.
-- **Halaman resmi belum kami temukan.** Saat artikel ini disusun (24 Desember 2026), kami belum menemukan teks aturan barunya di halaman kebijakan Google yang kami buka. Cek kebijakan resmi Google sebelum mengubah alur kerja tim.
+- **Google Ads tidak termasuk** dalam daftar produk itu.
+- **Halaman resmi belum diperbarui.** Per 29 Desember 2026, halaman kebijakan platform Google yang dirujuk pemberitahuan itu belum memuat teks aturan barunya, dan tanggal pastinya di Januari belum disebut. Cek kebijakan resmi Google sebelum mengubah alur kerja tim.
 - **Google Ads punya aturan sendiri untuk integrasi.** Pada 31 Agustus 2026, Google [memperbarui Google Ads Developer Policies](https://developers.google.com/ads/blog/posts/2026/08/making-google-ads-more-secure-with): integrasi harus terhubung langsung ke layanan Google Ads lewat proyek Google Cloud miliknya sendiri.
 
 Pelajarannya: kalau AI agent akan mengelola iklan atau sistem pihak lain, rencanakan lewat API resmi, bukan agen yang mengklik antarmuka web atas nama akun Anda. Jalur resmi lebih aman dan lebih kecil kemungkinannya diblokir saat aturan platform berubah.

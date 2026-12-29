@@ -7,7 +7,7 @@ kategori: Website
 tag: google search console, seo, sitemap, pengindeksan, website perusahaan
 kata_kunci: google search console
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Google Search Console adalah alat gratis dari Google untuk melihat bagaimana website perusahaan tampil di hasil pencarian: berapa kali muncul, berapa kali diklik, untuk kata kunci apa, dan halaman mana yang belum masuk indeks Google. Cara memakainya ada lima langkah: verifikasi properti, kirim sitemap, baca laporan Performa, periksa laporan pengindeksan, lalu pakai Inspeksi URL untuk halaman tertentu. Setelah itu, cukup luangkan waktu singkat setiap minggu untuk memeriksa beberapa angka.

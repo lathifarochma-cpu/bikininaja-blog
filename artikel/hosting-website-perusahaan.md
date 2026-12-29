@@ -7,7 +7,7 @@ kategori: Website
 tag: hosting website perusahaan, vps, cloud hosting, ssl, kecepatan website
 kata_kunci: hosting website perusahaan
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Hosting website perusahaan dipilih berdasarkan jenis website dan siapa yang akan merawatnya, bukan berdasarkan paket termurah atau paling mahal. Company profile yang isinya jarang berubah bisa jalan di hosting statis dengan CDN. Website dengan CMS seperti WordPress cocok di shared hosting yang layak atau VPS. Aplikasi web dengan banyak pengguna dan data biasanya butuh cloud atau server sendiri. Apa pun jenisnya, pastikan ada cadangan otomatis, SSL, dukungan teknis yang bisa dihubungi, dan akun yang terdaftar atas nama perusahaan.

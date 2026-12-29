@@ -7,7 +7,7 @@ kategori: Iklan
 tag: audit akun google ads, google ads, pelacakan konversi, keamanan akun, checklist iklan
 kata_kunci: audit akun google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Audit akun Google Ads di awal tahun cukup dimulai dari delapan pemeriksaan: status pelacakan konversi, riwayat perubahan, laporan istilah penelusuran, kata kunci negatif, aset iklan, pengaturan lokasi, rekomendasi di balik skor pengoptimalan, serta akses pengguna dan data penagihan. Urutannya penting. Kalau pelacakan konversi rusak, semua angka lain ikut tidak bisa dipercaya, jadi periksa itu lebih dulu sebelum menilai kampanye.

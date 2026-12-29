@@ -7,7 +7,7 @@ kategori: Website
 tag: jasa pembuatan website, vendor website, website perusahaan, kontrak website, domain
 kata_kunci: jasa pembuatan website
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Memilih jasa pembuatan website untuk perusahaan sebaiknya tidak dimulai dari harga atau contoh desain, tetapi dari tiga pertanyaan: apa yang harus dicapai website, siapa yang akan memegang domain, hosting, dan kode sumbernya, serta siapa yang merawat website setelah tayang. Vendor yang baik bisa menjawab ketiganya dengan jelas dan menuliskannya di kontrak. Vendor yang menghindar dari pertanyaan kepemilikan atau menjanjikan peringkat pertama di Google adalah tanda untuk berhati-hati.

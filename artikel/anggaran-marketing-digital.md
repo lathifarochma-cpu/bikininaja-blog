@@ -7,7 +7,7 @@ kategori: Iklan
 tag: anggaran marketing digital, budget iklan, google ads, meta ads, perencanaan 2027
 kata_kunci: anggaran marketing digital
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Anggaran marketing digital yang masuk akal untuk perusahaan B2B dihitung mundur dari target penjualan, bukan dari angka bulat yang "kira-kira cukup". Mulai dari berapa transaksi yang ingin dicapai, ubah menjadi jumlah lead yang dibutuhkan memakai tingkat closing tim sales Anda sendiri, lalu kalikan dengan biaya per lead dari data iklan tahun lalu. Hasilnya dibagi ke beberapa kanal, disisihkan sebagian untuk uji coba, lalu ditinjau setiap bulan.

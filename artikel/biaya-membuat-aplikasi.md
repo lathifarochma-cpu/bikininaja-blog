@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: biaya aplikasi, aplikasi perusahaan, google play, app store, penawaran vendor
 kata_kunci: biaya membuat aplikasi
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Biaya membuat aplikasi untuk perusahaan tidak bisa dijawab dengan satu angka, karena ditentukan oleh beberapa komponen: platform yang dituju (Android, iPhone, atau web), jumlah dan kerumitan fitur, integrasi dengan sistem lain, server dan database, desain, pengujian, akun toko aplikasi, dan perawatan setelah rilis. Dari semua komponen itu, hanya biaya akun toko yang angkanya tetap dan diumumkan resmi oleh Google dan Apple. Sisanya bergantung pada ruang lingkup, jadi cara paling aman adalah meminta penawaran yang dirinci per komponen, lalu membandingkannya dengan daftar kebutuhan yang sama.

@@ -7,7 +7,7 @@ kategori: Iklan
 tag: kalender marketing, libur nasional 2027, cuti bersama 2027, google ads, jadwal iklan
 kata_kunci: kalender marketing 2027
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Kalender marketing 2027 untuk perusahaan sebaiknya dimulai dari daftar resmi libur nasional dan cuti bersama, karena di tanggal-tanggal itulah kantor tutup, calon pembeli cuti, dan tim sales tidak siaga. Pemerintah menetapkan 18 hari libur nasional dan 8 hari cuti bersama untuk 2027. Dari daftar itu ada beberapa periode libur panjang, dan yang terpanjang ada di sekitar Idulfitri pada Maret 2027. Rencanakan anggaran iklan, jadwal tayang, dan siapa yang membalas lead sebelum tanggal-tanggal itu tiba.

@@ -7,7 +7,7 @@ kategori: Otomatisasi
 tag: digitalisasi, otomatisasi, google sheets, appsheet, uu pdp
 kata_kunci: digitalisasi proses bisnis
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Digitalisasi proses bisnis sebaiknya dimulai dari satu proses, bukan seluruh perusahaan sekaligus. Pilih proses yang banyak pekerjaan manual berulang dan punya penanggung jawab yang jelas, catat berapa lama dan seberapa sering salah prosesnya sekarang, lalu pilih alat paling sederhana yang cukup: Google Sheets dengan Apps Script, AppSheet, Zapier atau Make, atau aplikasi kustom. Uji coba di satu tim, ukur hasilnya, baru perluas. Sejak awal, perhitungkan juga data pribadi yang ikut diproses.

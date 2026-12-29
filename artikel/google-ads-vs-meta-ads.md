@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, meta ads, iklan b2b, strategi iklan, perencanaan anggaran
 kata_kunci: google ads vs meta ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Dalam perbandingan Google Ads vs Meta Ads, perbedaan paling mendasar ada di cara iklan bertemu calon pembeli. Google Ads (khususnya iklan pencarian) muncul saat seseorang sedang mencari sesuatu, jadi Anda menangkap kebutuhan yang sudah ada. Meta Ads muncul saat orang sedang membuka Facebook atau Instagram, jadi Anda memperkenalkan penawaran kepada orang yang cocok profilnya tetapi belum tentu sedang mencari. Untuk perusahaan B2B, Google Ads biasanya jadi tempat pertama untuk menangkap permintaan, sedangkan Meta Ads berguna untuk membangun kebutuhan dan mengingatkan ulang. Mana yang lebih cocok tergantung apakah pembeli Anda sudah aktif mencari solusi.

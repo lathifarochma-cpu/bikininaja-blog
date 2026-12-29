@@ -7,7 +7,7 @@ kategori: Iklan
 tag: kpi, laporan marketing, cost per lead, roas, perencanaan 2027
 kata_kunci: kpi marketing digital
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 KPI marketing digital untuk perusahaan B2B sebaiknya mengikuti perjalanan dari iklan sampai penjualan: jumlah lead, jumlah lead berkualitas, biaya per lead, biaya per lead berkualitas, nilai pipeline, close rate, dan bila datanya ada, pendapatan atau ROAS. Angka seperti tayangan, klik, dan pengikut tetap dicatat, tetapi bukan untuk menilai berhasil atau tidaknya marketing. Awal tahun adalah waktu yang pas untuk menyepakati daftar ini, karena target 2027 bisa disusun dari data 2026 yang baru saja selesai.

@@ -7,7 +7,7 @@ kategori: Aplikasi
 tag: aplikasi gudang, manajemen stok, appsheet, barcode, stock opname
 kata_kunci: aplikasi stok gudang
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Aplikasi stok gudang mulai dibutuhkan ketika pencatatan lewat spreadsheet sering selisih dengan barang fisik, banyak orang mengubah file yang sama, stok tersebar di beberapa lokasi, atau tim gudang harus mencatat di kertas lalu menyalin ulang ke komputer. Fitur intinya adalah data master barang (SKU), pencatatan barang masuk dan keluar, stok per lokasi, stock opname, pemindaian barcode atau QR, pembagian hak akses, dan laporan. Pilihannya ada tiga: membeli software yang sudah jadi, membangun aplikasi sendiri, atau memakai alat tanpa kode seperti AppSheet di atas data yang sudah ada.

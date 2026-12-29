@@ -7,7 +7,7 @@ kategori: Website
 tag: redesign website, website perusahaan, seo, redirect 301, core web vitals
 kata_kunci: redesign website
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Redesign website perusahaan perlu dilakukan ketika masalahnya ada di struktur, teknologi, atau pesan website secara keseluruhan, misalnya tidak nyaman dibuka di ponsel, lambat, sulit diperbarui, atau isinya sudah tidak menggambarkan layanan perusahaan. Kalau masalahnya hanya di satu-dua halaman, perbaikan kecil biasanya cukup. Saat redesign dilakukan, kunci agar trafik dari Google tidak hilang adalah mendata semua URL lama, mempertahankan konten yang mendatangkan pengunjung, memasang redirect 301 untuk URL yang berubah, menguji sebelum tayang, dan memantau Search Console sesudahnya.

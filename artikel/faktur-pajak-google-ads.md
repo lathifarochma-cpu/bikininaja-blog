@@ -7,7 +7,7 @@ kategori: Iklan
 tag: faktur pajak google ads, dokumen penagihan, npwp, tutup buku, meta ads
 kata_kunci: faktur pajak google ads
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Faktur pajak Google Ads untuk akun dengan alamat penagihan di Indonesia diterbitkan oleh PT Google Indonesia, dan dokumennya diunduh dari menu Penagihan, lalu Dokumen, di akun Google Ads. Syarat utamanya: data pajak di profil pembayaran harus valid. Untuk akun organisasi, artinya NPWP 16 digit untuk kantor pusat atau NITKU 22 digit untuk kantor cabang, dengan nama dan alamat yang sesuai data terdaftar. Kalau data ini salah atau kosong, Google menyatakan tidak bisa menerbitkan Faktur Pajak yang valid.

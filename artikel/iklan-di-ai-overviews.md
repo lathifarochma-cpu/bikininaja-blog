@@ -7,7 +7,7 @@ kategori: Iklan
 tag: google ads, ai overviews, ai mode, ai max, performance max
 kata_kunci: iklan di ai overviews
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Iklan di AI Overviews sudah berlaku untuk pengiklan di Indonesia, tapi dengan batasan. Menurut bantuan resmi Google Ads, iklan di dalam kotak AI Overviews di Indonesia hanya untuk pencarian berbahasa Inggris, dan Indonesia belum termasuk negara yang mendapat iklan di AI Mode. Iklan di atas atau di bawah AI Overviews berlaku di semua bahasa. Kampanye Search, Shopping, dan Performance Max yang sudah berjalan otomatis memenuhi syarat, tanpa kampanye atau anggaran baru.
