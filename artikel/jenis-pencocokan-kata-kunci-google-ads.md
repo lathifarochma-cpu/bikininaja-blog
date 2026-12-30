@@ -10,7 +10,9 @@ penulis: BikininAja
 status: terbit
 ---
 
-Ada tiga jenis pencocokan kata kunci Google Ads: luas (broad), frasa (phrase), dan persis (exact). Pencocokan luas menjangkau pencarian paling banyak, termasuk yang hanya terkait dengan kata kunci Anda. Pencocokan persis paling ketat dan memberi kendali terbesar atas siapa yang melihat iklan. Pencocokan frasa ada di tengah. Pilihan yang tepat bergantung pada strategi tawaran yang Anda pakai, seberapa jelas istilah produk Anda, dan seberapa ketat Anda menyaring pencarian yang tidak relevan.
+Ada tiga jenis pencocokan kata kunci Google Ads: luas (broad) dengan jangkauan terbanyak, frasa (phrase) di tengah, dan persis (exact) yang paling ketat. Makin luas pencocokannya, makin banyak pencarian yang terjangkau, tetapi makin sedikit kendali Anda atas siapa yang melihat iklan.
+
+Pilihan yang tepat bergantung pada strategi tawaran yang Anda pakai, seberapa jelas istilah produk Anda, dan seberapa ketat Anda menyaring pencarian yang tidak relevan.
 
 Artikel ini untuk perusahaan B2B, seperti pabrik, distributor, kontraktor, dan penyedia jasa, yang ingin memahami kenapa iklannya muncul untuk pencarian tertentu dan bagaimana mengaturnya.
 

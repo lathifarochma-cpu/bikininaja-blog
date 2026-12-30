@@ -10,7 +10,7 @@ penulis: BikininAja
 status: terbit
 ---
 
-Hosting website perusahaan dipilih berdasarkan jenis website dan siapa yang akan merawatnya, bukan berdasarkan paket termurah atau paling mahal. Company profile yang isinya jarang berubah bisa jalan di hosting statis dengan CDN. Website dengan CMS seperti WordPress cocok di shared hosting yang layak atau VPS. Aplikasi web dengan banyak pengguna dan data biasanya butuh cloud atau server sendiri. Apa pun jenisnya, pastikan ada cadangan otomatis, SSL, dukungan teknis yang bisa dihubungi, dan akun yang terdaftar atas nama perusahaan.
+Hosting website perusahaan dipilih berdasarkan jenis websitenya: hosting statis dengan CDN untuk company profile, shared hosting yang layak atau VPS untuk website dengan CMS seperti WordPress, dan cloud untuk aplikasi web dengan banyak pengguna. Apa pun jenisnya, pastikan ada cadangan otomatis, SSL, dan dukungan teknis yang bisa dihubungi. Akunnya juga harus terdaftar atas nama perusahaan.
 
 Artikel ini untuk pemilik dan manajer perusahaan yang sedang memilih hosting untuk website baru, atau merasa website yang ada lambat dan sering bermasalah.
 
