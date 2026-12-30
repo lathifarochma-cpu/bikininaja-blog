@@ -1,6 +1,7 @@
 """Memberi tahu Bing dan mesin pencari lain (IndexNow) tentang halaman baru.
-- Saat ada perubahan di repo (push) atau dijalankan manual: semua alamat di sitemap blog dan website utama.
-- Saat jadwal rutin: hanya artikel yang baru tayang dalam 60 menit terakhir.
+- Saat ada perubahan di repo (push): semua alamat di sitemap blog dan website utama.
+- Saat jadwal rutin atau dijalankan manual: hanya artikel yang tayang dalam 9 jam terakhir
+  (jadwal GitHub kadang telat beberapa jam, jadi jendelanya sengaja dibuat longgar).
 Kalau gagal, blog tetap tayang seperti biasa.
 """
 import datetime as dt, glob, json, os, re, urllib.request
@@ -15,7 +16,7 @@ def sitemap(host):
         return re.findall(r"<loc>\s*([^<\s]+)", r.read().decode("utf-8"))
 
 
-def baru_tayang(menit=60):
+def baru_tayang(menit=540):
     kini = dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).replace(tzinfo=None)
     hasil = []
     for f in glob.glob("artikel/*.md"):
@@ -43,7 +44,7 @@ def kirim(host, daftar):
 
 
 if __name__ == "__main__":
-    semua = os.environ.get("GITHUB_EVENT_NAME") != "schedule"
+    semua = os.environ.get("GITHUB_EVENT_NAME") == "push"
     for host in (BLOG, UTAMA):
         try:
             kirim(host, sitemap(host) if semua else (baru_tayang() if host == BLOG else []))
