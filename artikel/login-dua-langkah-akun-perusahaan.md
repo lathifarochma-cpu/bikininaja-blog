@@ -7,7 +7,7 @@ kategori: Website
 tag: login dua langkah, verifikasi dua langkah, keamanan akun, google workspace, meta business
 kata_kunci: login dua langkah
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Login dua langkah (sering disebut verifikasi dua langkah, 2FA, atau MFA) berarti akun tidak cukup dibuka dengan kata sandi saja: setelah sandi, pengguna harus mengonfirmasi lewat langkah kedua, misalnya kunci keamanan, notifikasi di ponsel, atau kode dari aplikasi autentikator. Untuk perusahaan, mulailah dari akun yang paling berbahaya kalau dibobol: email perusahaan, akun admin website dan hosting, akun iklan, serta akun domain. Wajibkan dulu untuk admin, lalu untuk semua karyawan yang memegang data penting.

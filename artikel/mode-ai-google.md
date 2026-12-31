@@ -7,7 +7,7 @@ kategori: Website
 tag: mode ai google, ai mode, google search, seo, perilaku pencarian
 kata_kunci: mode ai google
 penulis: BikininAja
-status: draf
+status: terbit
 ---
 
 Mode AI Google membuat orang mencari dengan cara bertanya, bukan lagi mengetik dua tiga kata kunci. Menurut Google Indonesia, pencarian orang Indonesia kini lebih panjang dan personal, dan banyak kebutuhan digabung dalam satu pertanyaan. Untuk perusahaan, artinya calon pembeli datang dengan pertanyaan yang lebih spesifik, dan website yang menjawab pertanyaan itu dengan jelas punya peluang lebih besar untuk dirujuk.
